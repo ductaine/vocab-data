@@ -1,0 +1,1602 @@
+[
+  {
+    "word": "Campaign",
+    "phonetic": "/kæmˈpeɪn/",
+    "meaning": "Chiến dịch quảng cáo",
+    "example": "Our autumn campaign doubled website visits in two weeks.",
+    "example_vi": "Chiến dịch mùa thu của chúng tôi đã tăng gấp đôi lượt truy cập web trong hai tuần.",
+    "learned": false
+  },
+  {
+    "word": "Advertisement",
+    "phonetic": "/ˌæd.vəˈtaɪz.mənt/",
+    "meaning": "Quảng cáo, mẫu quảng cáo",
+    "example": "The new television advertisement attracted thousands of viewers.",
+    "example_vi": "Mẫu quảng cáo truyền hình mới đã thu hút hàng nghìn người xem.",
+    "learned": false
+  },
+  {
+    "word": "Commercial",
+    "phonetic": "/kəˈmɜː.ʃəl/",
+    "meaning": "Quảng cáo truyền hình/radio; thuộc thương mại",
+    "example": "They filmed a short commercial to introduce the electric bike.",
+    "example_vi": "Họ đã quay một đoạn quảng cáo ngắn để giới thiệu xe đạp điện.",
+    "learned": false
+  },
+  {
+    "word": "Billboard",
+    "phonetic": "/ˈbɪl.bɔːd/",
+    "meaning": "Biển quảng cáo ngoài trời cỡ lớn",
+    "example": "A bright billboard near the highway promotes our summer sale.",
+    "example_vi": "Một biển quảng cáo lớn gần đường cao tốc quảng bá đợt giảm giá mùa hè của chúng tôi.",
+    "learned": false
+  },
+  {
+    "word": "Brochure",
+    "phonetic": "/ˈbrəʊ.ʃər/",
+    "meaning": "Tờ gấp quảng cáo, cuốn giới thiệu",
+    "example": "Please pick up a free brochure at the reception desk.",
+    "example_vi": "Vui lòng lấy một cuốn giới thiệu miễn phí tại quầy lễ tân.",
+    "learned": false
+  },
+  {
+    "word": "Flyer",
+    "phonetic": "/ˈflaɪ.ər/",
+    "meaning": "Tờ rơi quảng cáo",
+    "example": "Staff handed out colorful flyers outside the train station.",
+    "example_vi": "Nhân viên đã phát những tờ rơi nhiều màu sắc bên ngoài nhà ga.",
+    "learned": false
+  },
+  {
+    "word": "Pamphlet",
+    "phonetic": "/ˈpæm.flət/",
+    "meaning": "Sách mỏng giới thiệu sản phẩm/dịch vụ",
+    "example": "This pamphlet explains all features of our travel insurance.",
+    "example_vi": "Cuốn sách mỏng này giải thích mọi tính năng của bảo hiểm du lịch.",
+    "learned": false
+  },
+  {
+    "word": "Catalog",
+    "phonetic": "/ˈkæt.əl.ɒɡ/",
+    "meaning": "Danh mục sản phẩm",
+    "example": "Customers can browse the winter collection in our online catalog.",
+    "example_vi": "Khách hàng có thể xem bộ sưu tập mùa đông trong danh mục trực tuyến của chúng tôi.",
+    "learned": false
+  },
+  {
+    "word": "Slogan",
+    "phonetic": "/ˈsləʊ.ɡən/",
+    "meaning": "Khẩu hiệu quảng cáo",
+    "example": "A memorable slogan helps shoppers recall the brand quickly.",
+    "example_vi": "Một khẩu hiệu dễ nhớ giúp người mua nhớ tới thương hiệu nhanh chóng.",
+    "learned": false
+  },
+  {
+    "word": "Headline",
+    "phonetic": "/ˈhed.laɪn/",
+    "meaning": "Tiêu đề quảng cáo nổi bật",
+    "example": "The agency tested three headlines for the email newsletter.",
+    "example_vi": "Công ty quảng cáo đã thử nghiệm ba tiêu đề cho bản tin email.",
+    "learned": false
+  },
+  {
+    "word": "Copywriting",
+    "phonetic": "/ˈkɒp.iˌraɪ.tɪŋ/",
+    "meaning": "Viết nội dung quảng cáo",
+    "example": "Clear copywriting turns casual readers into paying buyers.",
+    "example_vi": "Nội dung quảng cáo rõ ràng biến người đọc thông thường thành khách hàng trả tiền.",
+    "learned": false
+  },
+  {
+    "word": "Publicity",
+    "phonetic": "/pʌbˈlɪs.ə.ti/",
+    "meaning": "Sự chú ý của công chúng, truyền thông",
+    "example": "The charity event generated positive publicity for the store.",
+    "example_vi": "Sự kiện từ thiện đã mang lại hiệu ứng truyền thông tích cực cho cửa hàng.",
+    "learned": false
+  },
+  {
+    "word": "Sponsorship",
+    "phonetic": "/ˈspɒn.sə.ʃɪp/",
+    "meaning": "Hoạt động tài trợ",
+    "example": "Sports sponsorship raised brand visibility among young adults.",
+    "example_vi": "Hoạt động tài trợ thể thao giúp tăng độ nhận diện thương hiệu với giới trẻ.",
+    "learned": false
+  },
+  {
+    "word": "Endorsement",
+    "phonetic": "/ɪnˈdɔːs.mənt/",
+    "meaning": "Sự quảng bá/đại diện của người nổi tiếng",
+    "example": "The athlete signed a two-year endorsement deal with our company.",
+    "example_vi": "Vận động viên đã ký hợp đồng đại diện thương hiệu hai năm với công ty chúng tôi.",
+    "learned": false
+  },
+  {
+    "word": "Influencer",
+    "phonetic": "/ˈɪn.flu.ən.sər/",
+    "meaning": "Người có sức ảnh hưởng trên mạng xã hội",
+    "example": "We partnered with a tech influencer to review the headphones.",
+    "example_vi": "Chúng tôi hợp tác với một người có sức ảnh hưởng về công nghệ để đánh giá tai nghe.",
+    "learned": false
+  },
+  {
+    "word": "Press release",
+    "phonetic": "/ˈpres rɪˌliːs/",
+    "meaning": "Thông cáo báo chí",
+    "example": "The PR team issued a press release before the product launch.",
+    "example_vi": "Đội ngũ PR đã phát hành thông cáo báo chí trước lễ ra mắt sản phẩm.",
+    "learned": false
+  },
+  {
+    "word": "Media",
+    "phonetic": "/ˈmiː.di.ə/",
+    "meaning": "Phương tiện truyền thông",
+    "example": "Social media remains our most cost-effective marketing channel.",
+    "example_vi": "Mạng xã hội vẫn là kênh tiếp thị tiết kiệm chi phí nhất của chúng tôi.",
+    "learned": false
+  },
+  {
+    "word": "Broadcast",
+    "phonetic": "/ˈbrɔːd.kɑːst/",
+    "meaning": "Phát sóng quảng bá",
+    "example": "The radio station will broadcast our announcement every morning.",
+    "example_vi": "Đài phát thanh sẽ phát sóng thông báo của chúng tôi mỗi buổi sáng.",
+    "learned": false
+  },
+  {
+    "word": "Banner",
+    "phonetic": "/ˈbæn.ər/",
+    "meaning": "Biểu ngữ quảng cáo (web/sự kiện)",
+    "example": "A clickable banner at the top of the page highlights free shipping.",
+    "example_vi": "Biểu ngữ có thể bấm ở đầu trang làm nổi bật ưu đãi miễn phí vận chuyển.",
+    "learned": false
+  },
+  {
+    "word": "Newsletter",
+    "phonetic": "/ˈnjuːzˌlet.ər/",
+    "meaning": "Bản tin email định kỳ",
+    "example": "Subscribers receive weekly style tips in our newsletter.",
+    "example_vi": "Người đăng ký nhận được mẹo phối đồ hằng tuần trong bản tin của chúng tôi.",
+    "learned": false
+  },
+  {
+    "word": "Subscriber",
+    "phonetic": "/səbˈskraɪ.bər/",
+    "meaning": "Người đăng ký theo dõi/nhận tin",
+    "example": "Every new subscriber gets a ten percent welcome coupon.",
+    "example_vi": "Mỗi người đăng ký mới nhận được mã giảm giá chào mừng mười phần trăm.",
+    "learned": false
+  },
+  {
+    "word": "Audience",
+    "phonetic": "/ˈɔː.di.əns/",
+    "meaning": "Khán giả, đối tượng tiếp cận",
+    "example": "Tailor your presentation to match a business audience.",
+    "example_vi": "Hãy điều chỉnh bài thuyết trình cho phù hợp với nhóm khán giả doanh nghiệp.",
+    "learned": false
+  },
+  {
+    "word": "Reach",
+    "phonetic": "/riːtʃ/",
+    "meaning": "Độ phủ, số người tiếp cận",
+    "example": "Short video clips expanded our organic reach by forty percent.",
+    "example_vi": "Các đoạn video ngắn đã mở rộng độ phủ tự nhiên thêm bốn mươi phần trăm.",
+    "learned": false
+  },
+  {
+    "word": "Exposure",
+    "phonetic": "/ɪkˈspəʊ.ʒər/",
+    "meaning": "Mức độ xuất hiện, phơi bày thương hiệu",
+    "example": "Hosting a booth at the expo gives startups valuable exposure.",
+    "example_vi": "Mở gian hàng tại triển lãm mang lại độ phủ quý giá cho các công ty khởi nghiệp.",
+    "learned": false
+  },
+  {
+    "word": "Visibility",
+    "phonetic": "/ˌvɪz.əˈbɪl.ə.ti/",
+    "meaning": "Khả năng hiển thị, độ nhận diện",
+    "example": "Better search rankings improved our online visibility.",
+    "example_vi": "Thứ hạng tìm kiếm tốt hơn đã cải thiện khả năng hiển thị trực tuyến của chúng tôi.",
+    "learned": false
+  },
+  {
+    "word": "Awareness",
+    "phonetic": "/əˈweə.nəs/",
+    "meaning": "Nhận thức thương hiệu",
+    "example": "The spring video series built strong awareness in new cities.",
+    "example_vi": "Loạt video mùa xuân đã xây dựng nhận diện mạnh mẽ tại các thành phố mới.",
+    "learned": false
+  },
+  {
+    "word": "Engagement",
+    "phonetic": "/ɪnˈɡeɪdʒ.mənt/",
+    "meaning": "Mức độ tương tác",
+    "example": "Interactive polls sparked high engagement on our brand page.",
+    "example_vi": "Các cuộc bình chọn tương tác đã tạo ra lượng tương tác cao trên trang thương hiệu.",
+    "learned": false
+  },
+  {
+    "word": "Viral",
+    "phonetic": "/ˈvaɪə.rəl/",
+    "meaning": "Lan truyền mạnh trên mạng",
+    "example": "Their funny coffee ad went viral overnight.",
+    "example_vi": "Quảng cáo cà phê hài hước của họ đã lan truyền chóng mặt chỉ sau một đêm.",
+    "learned": false
+  },
+  {
+    "word": "Buzz",
+    "phonetic": "/bʌz/",
+    "meaning": "Sự bàn tán sôi nổi, tiếng vang",
+    "example": "Early teaser photos created plenty of buzz before release day.",
+    "example_vi": "Những bức ảnh hé lộ sớm đã tạo ra nhiều tiếng vang trước ngày ra mắt.",
+    "learned": false
+  },
+  {
+    "word": "Teaser",
+    "phonetic": "/ˈtiː.zər/",
+    "meaning": "Nội dung hé lộ gây tò mò",
+    "example": "We posted a fifteen-second teaser to introduce the new watch.",
+    "example_vi": "Chúng tôi đăng đoạn hé lộ mười lăm giây để giới thiệu chiếc đồng hồ mới.",
+    "learned": false
+  },
+  {
+    "word": "Launch",
+    "phonetic": "/lɔːntʃ/",
+    "meaning": "Ra mắt, tung ra thị trường",
+    "example": "The company plans to launch its eco-friendly line in April.",
+    "example_vi": "Công ty dự định tung ra dòng sản phẩm thân thiện môi trường vào tháng Tư.",
+    "learned": false
+  },
+  {
+    "word": "Rollout",
+    "phonetic": "/ˈrəʊl.aʊt/",
+    "meaning": "Đợt triển khai rộng rãi",
+    "example": "A phased rollout lets us collect feedback in each region.",
+    "example_vi": "Việc triển khai theo từng giai đoạn giúp chúng tôi thu thập phản hồi ở từng khu vực.",
+    "learned": false
+  },
+  {
+    "word": "Showcase",
+    "phonetic": "/ˈʃəʊ.keɪs/",
+    "meaning": "Trưng bày, giới thiệu nổi bật",
+    "example": "The trade fair will showcase our latest smart kitchen tools.",
+    "example_vi": "Hội chợ thương mại sẽ trưng bày các thiết bị bếp thông minh mới nhất của chúng tôi.",
+    "learned": false
+  },
+  {
+    "word": "Exhibition",
+    "phonetic": "/ˌek.sɪˈbɪʃ.ən/",
+    "meaning": "Triển lãm thương mại",
+    "example": "Over two hundred vendors attended the annual design exhibition.",
+    "example_vi": "Hơn hai trăm nhà cung cấp đã tham dự triển lãm thiết kế thường niên.",
+    "learned": false
+  },
+  {
+    "word": "Booth",
+    "phonetic": "/buːð/",
+    "meaning": "Gian hàng triển lãm",
+    "example": "Visitors stopped by our booth to try free skincare samples.",
+    "example_vi": "Khách tham quan ghé gian hàng của chúng tôi để dùng thử mẫu chăm sóc da miễn phí.",
+    "learned": false
+  },
+  {
+    "word": "Brand",
+    "phonetic": "/brænd/",
+    "meaning": "Thương hiệu",
+    "example": "Consistent quality helped the brand earn nationwide trust.",
+    "example_vi": "Chất lượng ổn định đã giúp thương hiệu giành được niềm tin trên toàn quốc.",
+    "learned": false
+  },
+  {
+    "word": "Logo",
+    "phonetic": "/ˈləʊ.ɡəʊ/",
+    "meaning": "Biểu trưng thương hiệu",
+    "example": "The redesigned logo looks clean on both packaging and mobile apps.",
+    "example_vi": "Logo thiết kế lại trông sắc nét trên cả bao bì lẫn ứng dụng di động.",
+    "learned": false
+  },
+  {
+    "word": "Identity",
+    "phonetic": "/aɪˈden.tə.ti/",
+    "meaning": "Bản sắc thương hiệu",
+    "example": "Warm colors form the core of our visual identity.",
+    "example_vi": "Các tông màu ấm tạo nên cốt lõi trong bản sắc hình ảnh của chúng tôi.",
+    "learned": false
+  },
+  {
+    "word": "Reputation",
+    "phonetic": "/ˌrep.jəˈteɪ.ʃən/",
+    "meaning": "Danh tiếng, uy tín",
+    "example": "Fast delivery built a solid reputation among online shoppers.",
+    "example_vi": "Giao hàng nhanh đã xây dựng uy tín vững chắc với người mua trực tuyến.",
+    "learned": false
+  },
+  {
+    "word": "Credibility",
+    "phonetic": "/ˌkred.əˈbɪl.ə.ti/",
+    "meaning": "Độ tin cậy",
+    "example": "Verified customer reviews add credibility to product pages.",
+    "example_vi": "Đánh giá đã xác thực của khách hàng tăng độ tin cậy cho trang sản phẩm.",
+    "learned": false
+  },
+  {
+    "word": "Positioning",
+    "phonetic": "/pəˈzɪʃ.ən.ɪŋ/",
+    "meaning": "Định vị thương hiệu",
+    "example": "Clear positioning separates our service from low-cost rivals.",
+    "example_vi": "Định vị rõ ràng tách biệt dịch vụ của chúng tôi khỏi các đối thủ giá rẻ.",
+    "learned": false
+  },
+  {
+    "word": "Differentiate",
+    "phonetic": "/ˌdɪf.əˈren.ʃi.eɪt/",
+    "meaning": "Tạo sự khác biệt",
+    "example": "Lifetime support helps differentiate our laptops in a crowded market.",
+    "example_vi": "Hỗ trợ trọn đời giúp tạo khác biệt cho máy tính xách tay của chúng tôi trên thị trường đông đúc.",
+    "learned": false
+  },
+  {
+    "word": "Niche",
+    "phonetic": "/niːʃ/",
+    "meaning": "Thị trường ngách",
+    "example": "The bakery found a profitable niche in gluten-free pastries.",
+    "example_vi": "Tiệm bánh đã tìm thấy một thị trường ngách sinh lời với bánh không gluten.",
+    "learned": false
+  },
+  {
+    "word": "Segment",
+    "phonetic": "/ˈseɡ.mənt/",
+    "meaning": "Phân khúc thị trường",
+    "example": "Young professionals represent our fastest-growing customer segment.",
+    "example_vi": "Người đi làm trẻ là phân khúc khách hàng tăng trưởng nhanh nhất của chúng tôi.",
+    "learned": false
+  },
+  {
+    "word": "Demographic",
+    "phonetic": "/ˌdem.əˈɡræf.ɪk/",
+    "meaning": "Nhân khẩu học, nhóm đối tượng mục tiêu",
+    "example": "The survey analyzed spending habits across every age demographic.",
+    "example_vi": "Cuộc khảo sát phân tích thói quen chi tiêu ở mọi nhóm tuổi mục tiêu.",
+    "learned": false
+  },
+  {
+    "word": "Target",
+    "phonetic": "/ˈtɑː.ɡɪt/",
+    "meaning": "Mục tiêu, nhắm tới",
+    "example": "These concise ads specifically target first-time homebuyers.",
+    "example_vi": "Những quảng cáo ngắn gọn này nhắm trực tiếp tới người mua nhà lần đầu.",
+    "learned": false
+  },
+  {
+    "word": "Appeal",
+    "phonetic": "/əˈpiːl/",
+    "meaning": "Sức hấp dẫn, thu hút",
+    "example": "Minimalist packaging increased the product's shelf appeal.",
+    "example_vi": "Bao bì tối giản đã tăng sức hấp dẫn của sản phẩm trên kệ hàng.",
+    "learned": false
+  },
+  {
+    "word": "Prestige",
+    "phonetic": "/presˈtiːʒ/",
+    "meaning": "Uy tín cao cấp, đẳng cấp",
+    "example": "Limited editions enhance the prestige of luxury watchmakers.",
+    "example_vi": "Các phiên bản giới hạn nâng cao đẳng cấp cho các hãng đồng hồ xa xỉ.",
+    "learned": false
+  },
+  {
+    "word": "Premium",
+    "phonetic": "/ˈpriː.mi.əm/",
+    "meaning": "Cao cấp, chất lượng thượng hạng",
+    "example": "Shoppers willingly pay extra for premium organic ingredients.",
+    "example_vi": "Người mua sẵn sàng trả thêm tiền cho nguyên liệu hữu cơ cao cấp.",
+    "learned": false
+  },
+  {
+    "word": "Flagship",
+    "phonetic": "/ˈflæɡ.ʃɪp/",
+    "meaning": "Sản phẩm/cửa hàng chủ lực",
+    "example": "Our flagship store opens on Main Street this Saturday.",
+    "example_vi": "Cửa hàng chủ lực của chúng tôi khai trương trên phố Main vào thứ Bảy này.",
+    "learned": false
+  },
+  {
+    "word": "Trademark",
+    "phonetic": "/ˈtreɪd.mɑːk/",
+    "meaning": "Nhãn hiệu đã đăng ký bảo hộ",
+    "example": "The legal department registered our new trademark last month.",
+    "example_vi": "Phòng pháp chế đã đăng ký nhãn hiệu mới của chúng tôi vào tháng trước.",
+    "learned": false
+  },
+  {
+    "word": "Rebrand",
+    "phonetic": "/ˌriːˈbrænd/",
+    "meaning": "Tái định vị thương hiệu",
+    "example": "The hotel chain decided to rebrand to attract younger travelers.",
+    "example_vi": "Chuỗi khách sạn quyết định tái định vị thương hiệu để thu hút du khách trẻ.",
+    "learned": false
+  },
+  {
+    "word": "Authentic",
+    "phonetic": "/ɔːˈθen.tɪk/",
+    "meaning": "Chân thực, chính hãng",
+    "example": "Consumers appreciate authentic stories behind handmade goods.",
+    "example_vi": "Người tiêu dùng đánh giá cao những câu chuyện chân thực đằng sau hàng thủ công.",
+    "learned": false
+  },
+  {
+    "word": "Distinctive",
+    "phonetic": "/dɪˈstɪŋk.tɪv/",
+    "meaning": "Đặc trưng, dễ nhận biết",
+    "example": "The bottle has a distinctive shape that stands out immediately.",
+    "example_vi": "Chai sản phẩm có hình dáng đặc trưng nổi bật ngay lập tức.",
+    "learned": false
+  },
+  {
+    "word": "Innovative",
+    "phonetic": "/ˈɪn.ə.və.tɪv/",
+    "meaning": "Sáng tạo, đổi mới",
+    "example": "Innovative features kept the brand ahead of industry trends.",
+    "example_vi": "Những tính năng sáng tạo giúp thương hiệu dẫn đầu xu hướng ngành.",
+    "learned": false
+  },
+  {
+    "word": "Versatile",
+    "phonetic": "/ˈvɜː.sə.taɪl/",
+    "meaning": "Đa năng, linh hoạt",
+    "example": "This versatile backpack works well for both office and travel.",
+    "example_vi": "Chiếc ba lô đa năng này phù hợp cho cả công sở lẫn du lịch.",
+    "learned": false
+  },
+  {
+    "word": "Durable",
+    "phonetic": "/ˈdʒʊə.rə.bəl/",
+    "meaning": "Bền bỉ, sử dụng lâu dài",
+    "example": "Outdoor gear must be lightweight yet highly durable.",
+    "example_vi": "Đồ dã ngoại phải nhẹ nhưng vẫn cực kỳ bền bỉ.",
+    "learned": false
+  },
+  {
+    "word": "Eco-friendly",
+    "phonetic": "/ˌiː.kəʊˈfrend.li/",
+    "meaning": "Thân thiện với môi trường",
+    "example": "More shoppers now choose eco-friendly refillable bottles.",
+    "example_vi": "Ngày càng nhiều người mua chọn các chai nạp lại thân thiện với môi trường.",
+    "learned": false
+  },
+  {
+    "word": "Packaging",
+    "phonetic": "/ˈpæk.ɪ.dʒɪŋ/",
+    "meaning": "Bao bì đóng gói",
+    "example": "Recyclable packaging lowered shipping weight and waste.",
+    "example_vi": "Bao bì tái chế giúp giảm trọng lượng vận chuyển và rác thải.",
+    "learned": false
+  },
+  {
+    "word": "Label",
+    "phonetic": "/ˈleɪ.bəl/",
+    "meaning": "Nhãn mác sản phẩm",
+    "example": "Every nutrition label must list ingredients clearly.",
+    "example_vi": "Mọi nhãn dinh dưỡng đều phải liệt kê thành phần rõ ràng.",
+    "learned": false
+  },
+  {
+    "word": "Prototype",
+    "phonetic": "/ˈprəʊ.tə.taɪp/",
+    "meaning": "Mẫu thử nghiệm đầu tiên",
+    "example": "Focus groups tested a working prototype before mass production.",
+    "example_vi": "Các nhóm khảo sát đã thử nghiệm mẫu đầu tiên trước khi sản xuất hàng loạt.",
+    "learned": false
+  },
+  {
+    "word": "Lineup",
+    "phonetic": "/ˈlaɪn.ʌp/",
+    "meaning": "Dòng sản phẩm giới thiệu",
+    "example": "Our fall lineup includes three new waterproof jackets.",
+    "example_vi": "Dòng sản phẩm mùa thu gồm ba mẫu áo khoác chống nước mới.",
+    "learned": false
+  },
+  {
+    "word": "Assortment",
+    "phonetic": "/əˈsɔːt.mənt/",
+    "meaning": "Bộ sưu tập đa dạng các mặt hàng",
+    "example": "The boutique carries a wide assortment of leather wallets.",
+    "example_vi": "Cửa hàng có bộ sưu tập đa dạng các loại ví da.",
+    "learned": false
+  },
+  {
+    "word": "Portfolio",
+    "phonetic": "/pɔːtˈfəʊ.li.əʊ/",
+    "meaning": "Danh mục sản phẩm/dịch vụ của công ty",
+    "example": "Acquiring the tea brand strengthened our beverage portfolio.",
+    "example_vi": "Việc mua lại thương hiệu trà đã củng cố danh mục đồ uống của chúng tôi.",
+    "learned": false
+  },
+  {
+    "word": "Competitor",
+    "phonetic": "/kəmˈpet.ɪ.tər/",
+    "meaning": "Đối thủ cạnh tranh",
+    "example": "We monitor every major competitor before adjusting prices.",
+    "example_vi": "Chúng tôi theo dõi mọi đối thủ lớn trước khi điều chỉnh giá.",
+    "learned": false
+  },
+  {
+    "word": "Promotion",
+    "phonetic": "/prəˈməʊ.ʃən/",
+    "meaning": "Chương trình khuyến mãi, xúc tiến bán",
+    "example": "The holiday promotion runs through the end of December.",
+    "example_vi": "Chương trình khuyến mãi dịp lễ kéo dài đến hết tháng Mười hai.",
+    "learned": false
+  },
+  {
+    "word": "Promote",
+    "phonetic": "/prəˈməʊt/",
+    "meaning": "Quảng bá, đẩy mạnh tiêu thụ",
+    "example": "We hired local bloggers to promote the grand opening.",
+    "example_vi": "Chúng tôi thuê các blogger địa phương để quảng bá lễ khai trương.",
+    "learned": false
+  },
+  {
+    "word": "Discount",
+    "phonetic": "/ˈdɪs.kaʊnt/",
+    "meaning": "Giảm giá, chiết khấu",
+    "example": "Students receive a fifteen percent discount with valid ID.",
+    "example_vi": "Sinh viên được giảm giá mười lăm phần trăm khi xuất trình thẻ hợp lệ.",
+    "learned": false
+  },
+  {
+    "word": "Markdown",
+    "phonetic": "/ˈmɑːk.daʊn/",
+    "meaning": "Đợt hạ giá thanh lý",
+    "example": "Seasonal markdowns helped clear remaining winter coats.",
+    "example_vi": "Các đợt hạ giá theo mùa giúp bán hết số áo khoác mùa đông còn lại.",
+    "learned": false
+  },
+  {
+    "word": "Rebate",
+    "phonetic": "/ˈriː.beɪt/",
+    "meaning": "Tiền hoàn lại sau khi mua",
+    "example": "Buyers can claim a fifty-dollar rebate by submitting the receipt.",
+    "example_vi": "Người mua có thể nhận hoàn tiền năm mươi đô la bằng cách gửi biên lai.",
+    "learned": false
+  },
+  {
+    "word": "Coupon",
+    "phonetic": "/ˈkuː.pɒn/",
+    "meaning": "Phiếu giảm giá",
+    "example": "Enter this digital coupon at checkout to save ten dollars.",
+    "example_vi": "Nhập mã phiếu giảm giá này khi thanh toán để tiết kiệm mười đô la.",
+    "learned": false
+  },
+  {
+    "word": "Voucher",
+    "phonetic": "/ˈvaʊ.tʃər/",
+    "meaning": "Phiếu quà tặng / mua hàng",
+    "example": "Each VIP guest received a dining voucher worth thirty dollars.",
+    "example_vi": "Mỗi khách VIP nhận được phiếu ăn uống trị giá ba mươi đô la.",
+    "learned": false
+  },
+  {
+    "word": "Bundle",
+    "phonetic": "/ˈbʌn.dəl/",
+    "meaning": "Gói bán kèm nhiều sản phẩm",
+    "example": "Buying the camera bundle saves more than buying items separately.",
+    "example_vi": "Mua gói máy ảnh bán kèm tiết kiệm hơn mua lẻ từng món.",
+    "learned": false
+  },
+  {
+    "word": "Bargain",
+    "phonetic": "/ˈbɑː.ɡɪn/",
+    "meaning": "Món hời, giá hời",
+    "example": "Shoppers lined up early to find a bargain at the outlet.",
+    "example_vi": "Người mua xếp hàng sớm để săn món hời tại cửa hàng giảm giá.",
+    "learned": false
+  },
+  {
+    "word": "Clearance",
+    "phonetic": "/ˈklɪə.rəns/",
+    "meaning": "Bán xả hàng tồn kho",
+    "example": "Everything in the back aisle is part of our clearance sale.",
+    "example_vi": "Tất cả sản phẩm ở dãy sau đều nằm trong đợt xả kho của chúng tôi.",
+    "learned": false
+  },
+  {
+    "word": "Giveaway",
+    "phonetic": "/ˈɡɪv.ə.weɪ/",
+    "meaning": "Chương trình tặng quà miễn phí",
+    "example": "Our social media giveaway attracted five thousand new followers.",
+    "example_vi": "Chương trình tặng quà trên mạng xã hội thu hút năm nghìn người theo dõi mới.",
+    "learned": false
+  },
+  {
+    "word": "Sample",
+    "phonetic": "/ˈsæm.pəl/",
+    "meaning": "Mẫu dùng thử",
+    "example": "Free coffee samples encouraged shoppers to buy whole beans.",
+    "example_vi": "Các mẫu cà phê dùng thử miễn phí khuyến khích khách mua hạt nguyên chất.",
+    "learned": false
+  },
+  {
+    "word": "Trial",
+    "phonetic": "/ˈtraɪ.əl/",
+    "meaning": "Gói dùng thử",
+    "example": "Sign up today for a fourteen-day free trial of the software.",
+    "example_vi": "Đăng ký hôm nay để dùng thử phần mềm miễn phí mười bốn ngày.",
+    "learned": false
+  },
+  {
+    "word": "Incentive",
+    "phonetic": "/ɪnˈsen.tɪv/",
+    "meaning": "Ưu đãi khuyến khích mua/bán",
+    "example": "Free installation served as a strong incentive to upgrade.",
+    "example_vi": "Lắp đặt miễn phí là ưu đãi hấp dẫn để khách hàng nâng cấp.",
+    "learned": false
+  },
+  {
+    "word": "Offer",
+    "phonetic": "/ˈɒf.ər/",
+    "meaning": "Ưu đãi, lời chào bán",
+    "example": "This introductory offer applies only to first-time customers.",
+    "example_vi": "Ưu đãi ra mắt này chỉ áp dụng cho khách hàng mua lần đầu.",
+    "learned": false
+  },
+  {
+    "word": "Pricing",
+    "phonetic": "/ˈpraɪ.sɪŋ/",
+    "meaning": "Chính sách định giá",
+    "example": "Transparent pricing prevents unpleasant surprises at checkout.",
+    "example_vi": "Chính sách giá minh bạch giúp tránh những bất ngờ khó chịu khi thanh toán.",
+    "learned": false
+  },
+  {
+    "word": "Affordable",
+    "phonetic": "/əˈfɔː.də.bəl/",
+    "meaning": "Giá cả phải chăng",
+    "example": "The brand makes ergonomic chairs affordable for home offices.",
+    "example_vi": "Thương hiệu giúp ghế công thái học có giá phải chăng cho văn phòng tại nhà.",
+    "learned": false
+  },
+  {
+    "word": "Competitive",
+    "phonetic": "/kəmˈpet.ɪ.tɪv/",
+    "meaning": "Có tính cạnh tranh cao",
+    "example": "We keep our shipping fees highly competitive.",
+    "example_vi": "Chúng tôi giữ mức phí vận chuyển rất cạnh tranh.",
+    "learned": false
+  },
+  {
+    "word": "Markup",
+    "phonetic": "/ˈmɑːk.ʌp/",
+    "meaning": "Phần chênh lệch giá bán so với giá vốn",
+    "example": "Retailers apply a standard markup to cover store expenses.",
+    "example_vi": "Nhà bán lẻ áp dụng mức cộng thêm tiêu chuẩn để bù chi phí cửa hàng.",
+    "learned": false
+  },
+  {
+    "word": "Margin",
+    "phonetic": "/ˈmɑː.dʒɪn/",
+    "meaning": "Biên lợi nhuận",
+    "example": "Direct online sales gave the company a higher profit margin.",
+    "example_vi": "Bán hàng trực tuyến trực tiếp mang lại biên lợi nhuận cao hơn cho công ty.",
+    "learned": false
+  },
+  {
+    "word": "Wholesale",
+    "phonetic": "/ˈhəʊl.seɪl/",
+    "meaning": "Bán sỉ, bán buôn",
+    "example": "Cafes can order roasted coffee beans at wholesale rates.",
+    "example_vi": "Các quán cà phê có thể đặt hạt cà phê rang với giá sỉ.",
+    "learned": false
+  },
+  {
+    "word": "Retail",
+    "phonetic": "/ˈriː.teɪl/",
+    "meaning": "Bán lẻ",
+    "example": "Suggested retail price is printed on the back of the box.",
+    "example_vi": "Giá bán lẻ đề xuất được in ở mặt sau hộp.",
+    "learned": false
+  },
+  {
+    "word": "Quote",
+    "phonetic": "/kwəʊt/",
+    "meaning": "Bảng báo giá",
+    "example": "Our sales rep will send a custom quote by this afternoon.",
+    "example_vi": "Nhân viên kinh doanh sẽ gửi bảng báo giá riêng trong chiều nay.",
+    "learned": false
+  },
+  {
+    "word": "Estimate",
+    "phonetic": "/ˈes.tɪ.mət/",
+    "meaning": "Ước tính chi phí",
+    "example": "We provide a free written estimate before starting any repair.",
+    "example_vi": "Chúng tôi cung cấp bản ước tính chi phí miễn phí trước khi sửa chữa.",
+    "learned": false
+  },
+  {
+    "word": "Bulk",
+    "phonetic": "/bʌlk/",
+    "meaning": "Số lượng lớn (mua sỉ)",
+    "example": "Schools save twenty percent when ordering notebooks in bulk.",
+    "example_vi": "Các trường học tiết kiệm hai mươi phần trăm khi đặt vở số lượng lớn.",
+    "learned": false
+  },
+  {
+    "word": "Complimentary",
+    "phonetic": "/ˌkɒm.plɪˈmen.tər.i/",
+    "meaning": "Miễn phí (tặng kèm)",
+    "example": "All orders over fifty dollars include complimentary gift wrapping.",
+    "example_vi": "Mọi đơn hàng trên năm mươi đô la đều được gói quà miễn phí.",
+    "learned": false
+  },
+  {
+    "word": "Redeem",
+    "phonetic": "/rɪˈdiːm/",
+    "meaning": "Đổi điểm / sử dụng phiếu ưu đãi",
+    "example": "Members can redeem reward points for travel accessories.",
+    "example_vi": "Thành viên có thể đổi điểm thưởng lấy phụ kiện du lịch.",
+    "learned": false
+  },
+  {
+    "word": "Expire",
+    "phonetic": "/ɪkˈspaɪər/",
+    "meaning": "Hết hạn sử dụng/hiệu lực",
+    "example": "Please use your store credit before it expires on Friday.",
+    "example_vi": "Vui lòng dùng điểm tích lũy trước khi hết hạn vào thứ Sáu.",
+    "learned": false
+  },
+  {
+    "word": "Eligible",
+    "phonetic": "/ˈel.ɪ.dʒə.bəl/",
+    "meaning": "Đủ điều kiện hưởng ưu đãi",
+    "example": "Newsletter members are eligible for early holiday access.",
+    "example_vi": "Thành viên nhận bản tin đủ điều kiện mua sớm dịp lễ.",
+    "learned": false
+  },
+  {
+    "word": "Exclusive",
+    "phonetic": "/ɪkˈskluː.sɪv/",
+    "meaning": "Độc quyền, dành riêng",
+    "example": "App users enjoy exclusive flash deals every Wednesday.",
+    "example_vi": "Người dùng ứng dụng được hưởng ưu đãi chớp nhoáng độc quyền mỗi thứ Tư.",
+    "learned": false
+  },
+  {
+    "word": "Prospect",
+    "phonetic": "/ˈprɒs.pekt/",
+    "meaning": "Khách hàng tiềm năng",
+    "example": "Each salesperson calls ten new prospects every morning.",
+    "example_vi": "Mỗi nhân viên bán hàng gọi cho mười khách hàng tiềm năng mỗi sáng.",
+    "learned": false
+  },
+  {
+    "word": "Lead",
+    "phonetic": "/liːd/",
+    "meaning": "Đầu mối khách hàng tiềm năng",
+    "example": "The webinar generated over three hundred qualified leads.",
+    "example_vi": "Hội thảo trực tuyến đã tạo ra hơn ba trăm đầu mối chất lượng.",
+    "learned": false
+  },
+  {
+    "word": "Pitch",
+    "phonetic": "/pɪtʃ/",
+    "meaning": "Bài chào hàng, thuyết trình bán hàng",
+    "example": "She delivered a persuasive five-minute pitch to the buyers.",
+    "example_vi": "Cô ấy đã trình bày bài chào hàng dài năm phút đầy thuyết phục.",
+    "learned": false
+  },
+  {
+    "word": "Persuade",
+    "phonetic": "/pəˈsweɪd/",
+    "meaning": "Thuyết phục",
+    "example": "Clear cost savings helped persuade the client to sign.",
+    "example_vi": "Mức tiết kiệm chi phí rõ ràng đã giúp thuyết phục khách hàng ký hợp đồng.",
+    "learned": false
+  },
+  {
+    "word": "Convince",
+    "phonetic": "/kənˈvɪns/",
+    "meaning": "Làm cho tin tưởng, thuyết phục",
+    "example": "A live demonstration will convince skeptical buyers faster.",
+    "example_vi": "Buổi trình diễn trực tiếp sẽ thuyết phục khách hàng còn nghi ngờ nhanh hơn.",
+    "learned": false
+  },
+  {
+    "word": "Demonstrate",
+    "phonetic": "/ˈdem.ən.streɪt/",
+    "meaning": "Trình diễn, minh họa cách dùng",
+    "example": "The specialist will demonstrate how the vacuum handles pet hair.",
+    "example_vi": "Chuyên viên sẽ trình diễn cách máy hút bụi xử lý lông thú cưng.",
+    "learned": false
+  },
+  {
+    "word": "Consult",
+    "phonetic": "/kənˈsʌlt/",
+    "meaning": "Tư vấn, trao đổi chuyên môn",
+    "example": "Our stylists consult with clients to choose the right colors.",
+    "example_vi": "Nhà tạo mẫu tư vấn cùng khách hàng để chọn màu sắc phù hợp.",
+    "learned": false
+  },
+  {
+    "word": "Inquiry",
+    "phonetic": "/ɪnˈkwaɪə.ri/",
+    "meaning": "Yêu cầu hỏi thông tin từ khách",
+    "example": "We reply to every sales inquiry within two business hours.",
+    "example_vi": "Chúng tôi phản hồi mọi yêu cầu hỏi thông tin trong vòng hai giờ làm việc.",
+    "learned": false
+  },
+  {
+    "word": "Follow-up",
+    "phonetic": "/ˈfɒl.əʊ.ʌp/",
+    "meaning": "Liên hệ chăm sóc tiếp theo",
+    "example": "A polite follow-up email often closes hesitant buyers.",
+    "example_vi": "Một email chăm sóc lịch sự thường giúp chốt những khách còn phân vân.",
+    "learned": false
+  },
+  {
+    "word": "Negotiation",
+    "phonetic": "/nəˌɡəʊ.ʃiˈeɪ.ʃən/",
+    "meaning": "Quá trình đàm phán",
+    "example": "Both sides reached fair terms after brief negotiation.",
+    "example_vi": "Cả hai bên đã đạt được điều khoản công bằng sau buổi đàm phán ngắn.",
+    "learned": false
+  },
+  {
+    "word": "Deal",
+    "phonetic": "/diːl/",
+    "meaning": "Thương vụ, thỏa thuận mua bán",
+    "example": "The regional manager closed our biggest deal of the quarter.",
+    "example_vi": "Quản lý khu vực đã chốt thương vụ lớn nhất quý của chúng tôi.",
+    "learned": false
+  },
+  {
+    "word": "Contract",
+    "phonetic": "/ˈkɒn.trækt/",
+    "meaning": "Hợp đồng mua bán",
+    "example": "The enterprise client renewed its annual service contract.",
+    "example_vi": "Khách hàng doanh nghiệp đã gia hạn hợp đồng dịch vụ hằng năm.",
+    "learned": false
+  },
+  {
+    "word": "Close",
+    "phonetic": "/kləʊz/",
+    "meaning": "Chốt đơn, hoàn tất thương vụ",
+    "example": "Experienced reps know when to ask directly to close the sale.",
+    "example_vi": "Nhân viên giàu kinh nghiệm biết khi nào nên đề nghị chốt đơn trực tiếp.",
+    "learned": false
+  },
+  {
+    "word": "Conversion",
+    "phonetic": "/kənˈvɜː.ʃən/",
+    "meaning": "Tỷ lệ chuyển đổi thành khách mua",
+    "example": "Simpler checkout steps boosted our mobile conversion rate.",
+    "example_vi": "Các bước thanh toán đơn giản hơn đã tăng tỷ lệ chuyển đổi trên di động.",
+    "learned": false
+  },
+  {
+    "word": "Pipeline",
+    "phonetic": "/ˈpaɪp.laɪn/",
+    "meaning": "Quy trình/nguồn đơn hàng đang theo dõi",
+    "example": "Our Q3 sales pipeline looks stronger than last year.",
+    "example_vi": "Nguồn đơn hàng tiềm năng quý 3 của chúng tôi khả quan hơn năm ngoái.",
+    "learned": false
+  },
+  {
+    "word": "Quota",
+    "phonetic": "/ˈkwəʊ.tə/",
+    "meaning": "Chỉ tiêu doanh số",
+    "example": "Every team member exceeded their monthly sales quota.",
+    "example_vi": "Mọi thành viên trong nhóm đều vượt chỉ tiêu doanh số tháng.",
+    "learned": false
+  },
+  {
+    "word": "Commission",
+    "phonetic": "/kəˈmɪʃ.ən/",
+    "meaning": "Tiền hoa hồng bán hàng",
+    "example": "Sales representatives earn a five percent commission on each order.",
+    "example_vi": "Nhân viên kinh doanh nhận năm phần trăm hoa hồng trên mỗi đơn hàng.",
+    "learned": false
+  },
+  {
+    "word": "Revenue",
+    "phonetic": "/ˈrev.ən.juː/",
+    "meaning": "Doanh thu",
+    "example": "Subscription plans create steady monthly revenue.",
+    "example_vi": "Các gói đăng ký định kỳ tạo ra doanh thu hằng tháng ổn định.",
+    "learned": false
+  },
+  {
+    "word": "Turnover",
+    "phonetic": "/ˈtɜːn.əʊ.vər/",
+    "meaning": "Tổng doanh số bán hàng",
+    "example": "Annual turnover rose by eighteen percent after expansion.",
+    "example_vi": "Tổng doanh số hằng năm tăng mười tám phần trăm sau khi mở rộng.",
+    "learned": false
+  },
+  {
+    "word": "Volume",
+    "phonetic": "/ˈvɒl.juːm/",
+    "meaning": "Sản lượng, khối lượng bán ra",
+    "example": "Holiday ads drove record order volume in November.",
+    "example_vi": "Quảng cáo dịp lễ đã đẩy khối lượng đơn hàng lên mức kỷ lục trong tháng Mười một.",
+    "learned": false
+  },
+  {
+    "word": "Upsell",
+    "phonetic": "/ˈʌp.sel/",
+    "meaning": "Bán nâng cấp lên gói cao hơn",
+    "example": "Cashiers politely upsell extended warranties on electronics.",
+    "example_vi": "Thu ngân lịch sự giới thiệu nâng cấp gói bảo hành mở rộng cho đồ điện tử.",
+    "learned": false
+  },
+  {
+    "word": "Cross-sell",
+    "phonetic": "/ˈkrɒs.sel/",
+    "meaning": "Bán chéo sản phẩm liên quan",
+    "example": "The website cross-sells matching phone cases at checkout.",
+    "example_vi": "Trang web gợi ý bán chéo ốp điện thoại đồng bộ khi thanh toán.",
+    "learned": false
+  },
+  {
+    "word": "Referral",
+    "phonetic": "/rɪˈfɜː.rəl/",
+    "meaning": "Giới thiệu khách hàng mới",
+    "example": "Over thirty percent of our new clients come from referrals.",
+    "example_vi": "Hơn ba mươi phần trăm khách hàng mới đến từ lời giới thiệu.",
+    "learned": false
+  },
+  {
+    "word": "Clientele",
+    "phonetic": "/ˌkliː.ɒnˈtel/",
+    "meaning": "Tệp khách hàng quen thuộc",
+    "example": "The downtown salon serves a loyal corporate clientele.",
+    "example_vi": "Tiệm làm đẹp ở trung tâm phục vụ tệp khách hàng công sở trung thành.",
+    "learned": false
+  },
+  {
+    "word": "Account",
+    "phonetic": "/əˈkaʊnt/",
+    "meaning": "Tài khoản khách hàng doanh nghiệp",
+    "example": "She manages six major retail accounts across the region.",
+    "example_vi": "Cô ấy quản lý sáu khách hàng bán lẻ lớn trong khu vực.",
+    "learned": false
+  },
+  {
+    "word": "Representative",
+    "phonetic": "/ˌrep.rɪˈzen.tə.tɪv/",
+    "meaning": "Nhân viên đại diện kinh doanh",
+    "example": "Contact your local representative for bulk order discounts.",
+    "example_vi": "Hãy liên hệ đại diện khu vực của bạn để nhận chiết khấu đơn lớn.",
+    "learned": false
+  },
+  {
+    "word": "Distributor",
+    "phonetic": "/dɪˈstrɪb.jə.tər/",
+    "meaning": "Nhà phân phối",
+    "example": "We appointed an authorized distributor in Singapore.",
+    "example_vi": "Chúng tôi đã chỉ định một nhà phân phối ủy quyền tại Singapore.",
+    "learned": false
+  },
+  {
+    "word": "Vendor",
+    "phonetic": "/ˈven.dər/",
+    "meaning": "Nhà cung cấp, đơn vị bán hàng",
+    "example": "Each vendor must meet strict delivery timelines.",
+    "example_vi": "Mỗi nhà cung cấp phải đáp ứng tiến độ giao hàng nghiêm ngặt.",
+    "learned": false
+  },
+  {
+    "word": "Broker",
+    "phonetic": "/ˈbrəʊ.kər/",
+    "meaning": "Người môi giới thương mại",
+    "example": "An experienced broker helped arrange the import agreement.",
+    "example_vi": "Một nhà môi giới giàu kinh nghiệm đã giúp sắp xếp thỏa thuận nhập khẩu.",
+    "learned": false
+  },
+  {
+    "word": "Territory",
+    "phonetic": "/ˈter.ɪ.tər.i/",
+    "meaning": "Khu vực kinh doanh phụ trách",
+    "example": "He expanded store coverage across his northern territory.",
+    "example_vi": "Anh ấy đã mở rộng độ phủ cửa hàng khắp khu vực phía Bắc phụ trách.",
+    "learned": false
+  },
+  {
+    "word": "Cold call",
+    "phonetic": "/ˈkəʊld kɔːl/",
+    "meaning": "Cuộc gọi chào hàng khách mới hoàn toàn",
+    "example": "Brief scripts make a cold call sound natural and helpful.",
+    "example_vi": "Kịch bản ngắn gọn giúp cuộc gọi chào hàng nghe tự nhiên và hữu ích.",
+    "learned": false
+  },
+  {
+    "word": "Objection",
+    "phonetic": "/əbˈdʒek.ʃən/",
+    "meaning": "Ý kiến phản đối/băn khoăn của khách",
+    "example": "Listen carefully to a buyer's objection before answering.",
+    "example_vi": "Hãy lắng nghe kỹ băn khoăn của người mua trước khi trả lời.",
+    "learned": false
+  },
+  {
+    "word": "Guarantee",
+    "phonetic": "/ˌɡær.ənˈtiː/",
+    "meaning": "Cam kết bảo đảm chất lượng",
+    "example": "All mattresses carry a hundred-night comfort guarantee.",
+    "example_vi": "Mọi tấm nệm đều có cam kết trải nghiệm êm ái trong một trăm đêm.",
+    "learned": false
+  },
+  {
+    "word": "Warranty",
+    "phonetic": "/ˈwɒr.ən.ti/",
+    "meaning": "Chế độ bảo hành sản phẩm",
+    "example": "Register your appliance online to activate the two-year warranty.",
+    "example_vi": "Đăng ký thiết bị trực tuyến để kích hoạt bảo hành hai năm.",
+    "learned": false
+  },
+  {
+    "word": "Refund",
+    "phonetic": "/ˈriː.fʌnd/",
+    "meaning": "Hoàn tiền cho khách hàng",
+    "example": "Unopened items qualify for a full refund within thirty days.",
+    "example_vi": "Sản phẩm chưa mở hộp được hoàn tiền toàn bộ trong ba mươi ngày.",
+    "learned": false
+  },
+  {
+    "word": "Merchandise",
+    "phonetic": "/ˈmɜː.tʃən.daɪz/",
+    "meaning": "Hàng hóa bày bán",
+    "example": "Staff arrange new merchandise near the front entrance.",
+    "example_vi": "Nhân viên sắp xếp hàng hóa mới gần lối vào phía trước.",
+    "learned": false
+  },
+  {
+    "word": "Display",
+    "phonetic": "/dɪˈspleɪ/",
+    "meaning": "Kệ/khu vực trưng bày sản phẩm",
+    "example": "The colorful window display drew pedestrians into the shop.",
+    "example_vi": "Khu trưng bày cửa kính rực rỡ đã thu hút người đi bộ vào cửa hàng.",
+    "learned": false
+  },
+  {
+    "word": "Aisle",
+    "phonetic": "/aɪl/",
+    "meaning": "Lối đi giữa các quầy kệ",
+    "example": "Organic snacks are located in aisle four.",
+    "example_vi": "Đồ ăn nhẹ hữu cơ nằm ở lối đi số bốn.",
+    "learned": false
+  },
+  {
+    "word": "Shelf",
+    "phonetic": "/ʃelf/",
+    "meaning": "Kệ trưng bày hàng",
+    "example": "Popular items sold off the shelf before noon.",
+    "example_vi": "Các mặt hàng bán chạy đã hết sạch trên kệ trước buổi trưa.",
+    "learned": false
+  },
+  {
+    "word": "Stock",
+    "phonetic": "/stɒk/",
+    "meaning": "Hàng tồn sẵn trong kho/cửa hàng",
+    "example": "The popular beige jacket is finally back in stock.",
+    "example_vi": "Chiếc áo khoác màu be được ưa chuộng cuối cùng đã có hàng trở lại.",
+    "learned": false
+  },
+  {
+    "word": "Out-of-stock",
+    "phonetic": "/ˌaʊt.əvˈstɒk/",
+    "meaning": "Hết hàng tạm thời",
+    "example": "Sign up for alerts when out-of-stock sizes return.",
+    "example_vi": "Đăng ký nhận thông báo khi các kích cỡ tạm hết có hàng lại.",
+    "learned": false
+  },
+  {
+    "word": "Restock",
+    "phonetic": "/ˌriːˈstɒk/",
+    "meaning": "Nhập bổ sung hàng lên kệ",
+    "example": "We restock fresh bakery goods every morning at seven.",
+    "example_vi": "Chúng tôi bổ sung bánh tươi mỗi sáng lúc bảy giờ.",
+    "learned": false
+  },
+  {
+    "word": "Inventory",
+    "phonetic": "/ˈɪn.vən.tər.i/",
+    "meaning": "Hàng tồn kho, danh mục kiểm kê",
+    "example": "Barcode scanners keep store inventory accurate in real time.",
+    "example_vi": "Máy quét mã vạch giữ số liệu tồn kho chính xác theo thời gian thực.",
+    "learned": false
+  },
+  {
+    "word": "Checkout",
+    "phonetic": "/ˈtʃek.aʊt/",
+    "meaning": "Quầy/bước thanh toán",
+    "example": "Express checkout lanes reduce waiting time during weekends.",
+    "example_vi": "Làn thanh toán nhanh giúp giảm thời gian chờ vào cuối tuần.",
+    "learned": false
+  },
+  {
+    "word": "Cart",
+    "phonetic": "/kɑːt/",
+    "meaning": "Giỏ hàng (siêu thị / trực tuyến)",
+    "example": "Reminder emails help recover abandoned shopping carts.",
+    "example_vi": "Email nhắc nhở giúp khôi phục các giỏ hàng bị bỏ quên.",
+    "learned": false
+  },
+  {
+    "word": "Receipt",
+    "phonetic": "/rɪˈsiːt/",
+    "meaning": "Hóa đơn/biên lai mua hàng",
+    "example": "Keep your receipt in case you need an exchange.",
+    "example_vi": "Hãy giữ biên lai phòng trường hợp bạn cần đổi hàng.",
+    "learned": false
+  },
+  {
+    "word": "Exchange",
+    "phonetic": "/ɪksˈtʃeɪndʒ/",
+    "meaning": "Đổi sản phẩm khác",
+    "example": "Customers may exchange sizes free of charge within two weeks.",
+    "example_vi": "Khách hàng có thể đổi kích cỡ miễn phí trong vòng hai tuần.",
+    "learned": false
+  },
+  {
+    "word": "Outlet",
+    "phonetic": "/ˈaʊt.let/",
+    "meaning": "Cửa hàng bán lẻ / cửa hàng giảm giá",
+    "example": "The brand opened three new retail outlets downtown.",
+    "example_vi": "Thương hiệu đã mở thêm ba cửa hàng bán lẻ mới ở trung tâm.",
+    "learned": false
+  },
+  {
+    "word": "Franchise",
+    "phonetic": "/ˈfræn.tʃaɪz/",
+    "meaning": "Nhượng quyền thương hiệu",
+    "example": "They bought a coffee franchise in a busy shopping mall.",
+    "example_vi": "Họ đã mua nhượng quyền một quán cà phê trong trung tâm thương mại đông đúc.",
+    "learned": false
+  },
+  {
+    "word": "Branch",
+    "phonetic": "/brɑːntʃ/",
+    "meaning": "Chi nhánh cửa hàng",
+    "example": "Our westside branch stays open until ten every evening.",
+    "example_vi": "Chi nhánh phía Tây của chúng tôi mở cửa đến mười giờ mỗi tối.",
+    "learned": false
+  },
+  {
+    "word": "Storefront",
+    "phonetic": "/ˈstɔː.frʌnt/",
+    "meaning": "Mặt tiền cửa hàng / gian hàng số",
+    "example": "A clean online storefront makes browsing effortless on phones.",
+    "example_vi": "Gian hàng trực tuyến gọn gàng giúp việc xem hàng trên điện thoại thật dễ dàng.",
+    "learned": false
+  },
+  {
+    "word": "E-commerce",
+    "phonetic": "/ˌiːˈkɒm.ɜːs/",
+    "meaning": "Thương mại điện tử",
+    "example": "E-commerce orders now account for half of total sales.",
+    "example_vi": "Đơn hàng thương mại điện tử hiện chiếm một nửa tổng doanh số.",
+    "learned": false
+  },
+  {
+    "word": "Fulfillment",
+    "phonetic": "/fʊlˈfɪl.mənt/",
+    "meaning": "Quy trình xử lý và giao đơn hàng",
+    "example": "Automated fulfillment centers pack orders within hours.",
+    "example_vi": "Các trung tâm xử lý đơn tự động đóng gói đơn hàng chỉ trong vài giờ.",
+    "learned": false
+  },
+  {
+    "word": "Shipping",
+    "phonetic": "/ˈʃɪp.ɪŋ/",
+    "meaning": "Vận chuyển giao hàng",
+    "example": "Free standard shipping applies to all domestic orders.",
+    "example_vi": "Miễn phí vận chuyển tiêu chuẩn áp dụng cho mọi đơn hàng nội địa.",
+    "learned": false
+  },
+  {
+    "word": "Delivery",
+    "phonetic": "/dɪˈlɪv.ər.i/",
+    "meaning": "Việc giao hàng tận nơi",
+    "example": "Same-day delivery is available in major metropolitan areas.",
+    "example_vi": "Dịch vụ giao hàng trong ngày có sẵn tại các đô thị lớn.",
+    "learned": false
+  },
+  {
+    "word": "Tracking",
+    "phonetic": "/ˈtræk.ɪŋ/",
+    "meaning": "Theo dõi hành trình đơn hàng",
+    "example": "Every buyer receives a tracking link once the parcel ships.",
+    "example_vi": "Mỗi người mua nhận được liên kết theo dõi ngay khi kiện hàng xuất kho.",
+    "learned": false
+  },
+  {
+    "word": "Curbside",
+    "phonetic": "/ˈkɜːb.saɪd/",
+    "meaning": "Nhận hàng tận lề đường/bãi xe",
+    "example": "Curbside pickup lets busy shoppers collect groceries in minutes.",
+    "example_vi": "Nhận hàng tận xe giúp khách bận rộn lấy đồ tạp hóa chỉ trong vài phút.",
+    "learned": false
+  },
+  {
+    "word": "Subscription",
+    "phonetic": "/səbˈskrɪp.ʃən/",
+    "meaning": "Gói mua định kỳ theo tháng/năm",
+    "example": "A monthly coffee subscription guarantees fresh beans at home.",
+    "example_vi": "Gói cà phê định kỳ hằng tháng đảm bảo luôn có hạt tươi tại nhà.",
+    "learned": false
+  },
+  {
+    "word": "Membership",
+    "phonetic": "/ˈmem.bə.ʃɪp/",
+    "meaning": "Thẻ/gói thành viên",
+    "example": "Annual membership includes free delivery and priority support.",
+    "example_vi": "Gói thành viên năm bao gồm giao hàng miễn phí và hỗ trợ ưu tiên.",
+    "learned": false
+  },
+  {
+    "word": "Loyalty",
+    "phonetic": "/ˈlɔɪ.əl.ti/",
+    "meaning": "Lòng trung thành của khách hàng",
+    "example": "Reward points strengthen long-term customer loyalty.",
+    "example_vi": "Điểm thưởng giúp củng cố lòng trung thành lâu dài của khách hàng.",
+    "learned": false
+  },
+  {
+    "word": "Preorder",
+    "phonetic": "/ˌpriːˈɔː.dər/",
+    "meaning": "Đặt hàng trước ngày mở bán",
+    "example": "Fans can preorder the new console starting Monday morning.",
+    "example_vi": "Người hâm mộ có thể đặt trước máy chơi game mới từ sáng thứ Hai.",
+    "learned": false
+  },
+  {
+    "word": "Backorder",
+    "phonetic": "/ˈbækˌɔː.dər/",
+    "meaning": "Đơn đặt chờ hàng về",
+    "example": "The walnut desk is currently on backorder until June.",
+    "example_vi": "Bàn gỗ óc chó hiện đang nhận đặt chờ hàng đến tháng Sáu.",
+    "learned": false
+  },
+  {
+    "word": "Bestseller",
+    "phonetic": "/ˌbestˈsel.ər/",
+    "meaning": "Sản phẩm bán chạy nhất",
+    "example": "This hydrating serum has been our number-one bestseller all year.",
+    "example_vi": "Tinh chất cấp ẩm này là sản phẩm bán chạy số một cả năm của chúng tôi.",
+    "learned": false
+  },
+  {
+    "word": "Seasonal",
+    "phonetic": "/ˈsiː.zən.əl/",
+    "meaning": "Theo mùa vụ",
+    "example": "Retailers hire extra staff for seasonal holiday rushes.",
+    "example_vi": "Các nhà bán lẻ tuyển thêm nhân sự cho mùa cao điểm lễ hội.",
+    "learned": false
+  },
+  {
+    "word": "Impulse",
+    "phonetic": "/ˈɪm.pʌls/",
+    "meaning": "Mua sắm ngẫu hứng",
+    "example": "Small snacks near the register encourage impulse purchases.",
+    "example_vi": "Các món ăn nhẹ gần quầy thu ngân kích thích mua sắm ngẫu hứng.",
+    "learned": false
+  },
+  {
+    "word": "Survey",
+    "phonetic": "/ˈsɜː.veɪ/",
+    "meaning": "Khảo sát ý kiến khách hàng",
+    "example": "Please complete our two-minute customer satisfaction survey.",
+    "example_vi": "Vui lòng hoàn thành bản khảo sát mức độ hài lòng dài hai phút của chúng tôi.",
+    "learned": false
+  },
+  {
+    "word": "Questionnaire",
+    "phonetic": "/ˌkwes.tʃəˈneər/",
+    "meaning": "Bảng câu hỏi khảo sát",
+    "example": "Participants filled out a brief questionnaire after the tasting.",
+    "example_vi": "Người tham gia điền vào bảng câu hỏi ngắn sau buổi dùng thử.",
+    "learned": false
+  },
+  {
+    "word": "Focus group",
+    "phonetic": "/ˈfəʊ.kəs ɡruːp/",
+    "meaning": "Nhóm thảo luận khảo sát thị trường",
+    "example": "The focus group suggested brighter colors for the packaging.",
+    "example_vi": "Nhóm khảo sát đã đề xuất màu sắc tươi sáng hơn cho bao bì.",
+    "learned": false
+  },
+  {
+    "word": "Feedback",
+    "phonetic": "/ˈfiːd.bæk/",
+    "meaning": "Ý kiến phản hồi của khách",
+    "example": "Customer feedback guided every improvement in version two.",
+    "example_vi": "Phản hồi của khách hàng định hướng mọi cải tiến ở phiên bản hai.",
+    "learned": false
+  },
+  {
+    "word": "Testimonial",
+    "phonetic": "/ˌtes.tɪˈməʊ.ni.əl/",
+    "meaning": "Lời chứng thực/đánh giá tích cực",
+    "example": "A short video testimonial from a client builds instant trust.",
+    "example_vi": "Một video đánh giá ngắn từ khách hàng tạo dựng niềm tin ngay lập tức.",
+    "learned": false
+  },
+  {
+    "word": "Review",
+    "phonetic": "/rɪˈvjuː/",
+    "meaning": "Bài đánh giá sản phẩm",
+    "example": "Over ninety percent of buyers left a five-star review.",
+    "example_vi": "Hơn chín mươi phần trăm người mua đã để lại đánh giá năm sao.",
+    "learned": false
+  },
+  {
+    "word": "Rating",
+    "phonetic": "/ˈreɪ.tɪŋ/",
+    "meaning": "Điểm xếp hạng đánh giá",
+    "example": "High store ratings help attract new visitors from map searches.",
+    "example_vi": "Điểm xếp hạng cửa hàng cao giúp thu hút khách mới từ tìm kiếm bản đồ.",
+    "learned": false
+  },
+  {
+    "word": "Satisfaction",
+    "phonetic": "/ˌsæt.ɪsˈfæk.ʃən/",
+    "meaning": "Sự hài lòng của khách hàng",
+    "example": "Prompt after-sales support boosts overall customer satisfaction.",
+    "example_vi": "Hỗ trợ hậu mãi kịp thời nâng cao sự hài lòng chung của khách hàng.",
+    "learned": false
+  },
+  {
+    "word": "Retention",
+    "phonetic": "/rɪˈten.ʃən/",
+    "meaning": "Khả năng giữ chân khách hàng",
+    "example": "Keeping existing buyers costs less than acquiring new ones, so retention matters.",
+    "example_vi": "Giữ chân khách cũ tốn ít chi phí hơn tìm khách mới, nên tỷ lệ giữ chân rất quan trọng.",
+    "learned": false
+  },
+  {
+    "word": "Churn",
+    "phonetic": "/tʃɜːn/",
+    "meaning": "Tỷ lệ khách hàng rời bỏ dịch vụ",
+    "example": "Better onboarding reduced subscriber churn by twelve percent.",
+    "example_vi": "Quy trình hướng dẫn tốt hơn đã giảm tỷ lệ rời bỏ xuống mười hai phần trăm.",
+    "learned": false
+  },
+  {
+    "word": "Acquisition",
+    "phonetic": "/ˌæk.wɪˈzɪʃ.ən/",
+    "meaning": "Hoạt động thu hút khách hàng mới",
+    "example": "Referral bonuses lowered our customer acquisition cost.",
+    "example_vi": "Thưởng giới thiệu đã hạ thấp chi phí thu hút khách hàng mới.",
+    "learned": false
+  },
+  {
+    "word": "Analytics",
+    "phonetic": "/ˌæn.əˈlɪt.ɪks/",
+    "meaning": "Phân tích dữ liệu tiếp thị",
+    "example": "Web analytics show which ads bring the most purchases.",
+    "example_vi": "Phân tích dữ liệu web cho thấy quảng cáo nào mang lại nhiều đơn hàng nhất.",
+    "learned": false
+  },
+  {
+    "word": "Metric",
+    "phonetic": "/ˈmet.rɪk/",
+    "meaning": "Chỉ số đo lường hiệu quả",
+    "example": "Click-through rate is a key metric for email campaigns.",
+    "example_vi": "Tỷ lệ nhấp là một chỉ số quan trọng của các chiến dịch email.",
+    "learned": false
+  },
+  {
+    "word": "Traffic",
+    "phonetic": "/ˈtræf.ɪk/",
+    "meaning": "Lưu lượng người truy cập / ghé cửa hàng",
+    "example": "Weekend workshops increased foot traffic in the bookstore.",
+    "example_vi": "Các buổi giao lưu cuối tuần đã tăng lượng khách ghé hiệu sách.",
+    "learned": false
+  },
+  {
+    "word": "Impression",
+    "phonetic": "/ɪmˈpreʃ.ən/",
+    "meaning": "Lượt hiển thị quảng cáo",
+    "example": "The video banner earned one million impressions in five days.",
+    "example_vi": "Biểu ngữ video đạt một triệu lượt hiển thị trong năm ngày.",
+    "learned": false
+  },
+  {
+    "word": "Click-through",
+    "phonetic": "/ˈklɪk.θruː/",
+    "meaning": "Lượt nhấp vào liên kết quảng cáo",
+    "example": "Stronger call-to-action buttons raised our click-through rate.",
+    "example_vi": "Nút kêu gọi hành động rõ ràng hơn đã tăng tỷ lệ nhấp của chúng tôi.",
+    "learned": false
+  },
+  {
+    "word": "Trend",
+    "phonetic": "/trend/",
+    "meaning": "Xu hướng thị trường",
+    "example": "Plant-based snacks remain a fast-growing food trend.",
+    "example_vi": "Đồ ăn vặt có nguồn gốc thực vật vẫn là xu hướng ẩm thực tăng trưởng nhanh.",
+    "learned": false
+  },
+  {
+    "word": "Forecast",
+    "phonetic": "/ˈfɔː.kɑːst/",
+    "meaning": "Dự báo nhu cầu/doanh số",
+    "example": "Our Q4 sales forecast expects a twenty percent jump.",
+    "example_vi": "Dự báo doanh số quý 4 của chúng tôi kỳ vọng mức tăng hai mươi phần trăm.",
+    "learned": false
+  },
+  {
+    "word": "Demand",
+    "phonetic": "/dɪˈmɑːnd/",
+    "meaning": "Nhu cầu thị trường",
+    "example": "High demand for electric scooters led to extra factory shifts.",
+    "example_vi": "Nhu cầu cao về xe máy điện đã dẫn tới việc tăng ca nhà máy.",
+    "learned": false
+  },
+  {
+    "word": "Supply",
+    "phonetic": "/səˈplaɪ/",
+    "meaning": "Nguồn cung hàng hóa",
+    "example": "Steady supply prevents delays during peak shopping months.",
+    "example_vi": "Nguồn cung ổn định giúp tránh chậm trễ trong các tháng mua sắm cao điểm.",
+    "learned": false
+  },
+  {
+    "word": "Market share",
+    "phonetic": "/ˌmɑː.kɪt ˈʃeər/",
+    "meaning": "Thị phần",
+    "example": "Competitive pricing helped us gain five percent market share.",
+    "example_vi": "Giá bán cạnh tranh đã giúp chúng tôi giành thêm năm phần trăm thị phần.",
+    "learned": false
+  },
+  {
+    "word": "Saturation",
+    "phonetic": "/ˌsætʃ.əˈreɪ.ʃən/",
+    "meaning": "Sự bão hòa thị trường",
+    "example": "Market saturation pushed the firm to explore overseas cities.",
+    "example_vi": "Sự bão hòa thị trường thúc đẩy công ty mở rộng sang các thành phố nước ngoài.",
+    "learned": false
+  },
+  {
+    "word": "Expansion",
+    "phonetic": "/ɪkˈspæn.ʃən/",
+    "meaning": "Sự mở rộng thị trường",
+    "example": "Regional expansion begins with three flagship stores next spring.",
+    "example_vi": "Kế hoạch mở rộng khu vực bắt đầu với ba cửa hàng chủ lực vào mùa xuân tới.",
+    "learned": false
+  },
+  {
+    "word": "Penetration",
+    "phonetic": "/ˌpen.ɪˈtreɪ.ʃən/",
+    "meaning": "Mức độ thâm nhập thị trường",
+    "example": "Introductory discounts accelerated market penetration in rural towns.",
+    "example_vi": "Giảm giá ra mắt giúp đẩy nhanh tốc độ thâm nhập thị trường ở các thị trấn.",
+    "learned": false
+  },
+  {
+    "word": "Strategy",
+    "phonetic": "/ˈstræt.ə.dʒi/",
+    "meaning": "Chiến lược tiếp thị",
+    "example": "Our digital strategy focuses on short tutorials and live demos.",
+    "example_vi": "Chiến lược số của chúng tôi tập trung vào video hướng dẫn ngắn và trình diễn trực tiếp.",
+    "learned": false
+  },
+  {
+    "word": "Tactic",
+    "phonetic": "/ˈtæk.tɪk/",
+    "meaning": "Chiến thuật triển khai cụ thể",
+    "example": "Flash sales are a proven tactic to boost mid-week orders.",
+    "example_vi": "Giảm giá chớp nhoáng là chiến thuật hiệu quả để tăng đơn giữa tuần.",
+    "learned": false
+  },
+  {
+    "word": "Channel",
+    "phonetic": "/ˈtʃæn.əl/",
+    "meaning": "Kênh phân phối / truyền thông",
+    "example": "We sell through both online stores and wholesale channels.",
+    "example_vi": "Chúng tôi bán hàng qua cả cửa hàng trực tuyến lẫn kênh bán sỉ.",
+    "learned": false
+  },
+  {
+    "word": "Omnichannel",
+    "phonetic": "/ˌɒm.niˈtʃæn.əl/",
+    "meaning": "Bán hàng đa kênh hợp nhất",
+    "example": "An omnichannel experience lets shoppers buy online and return in store.",
+    "example_vi": "Trải nghiệm đa kênh cho phép khách mua trực tuyến và đổi trả tại cửa hàng.",
+    "learned": false
+  },
+  {
+    "word": "Personalize",
+    "phonetic": "/ˈpɜː.sən.əl.aɪz/",
+    "meaning": "Cá nhân hóa trải nghiệm/gợi ý",
+    "example": "Smart tools personalize product suggestions based on past orders.",
+    "example_vi": "Công cụ thông minh cá nhân hóa gợi ý sản phẩm dựa trên đơn hàng trước đó.",
+    "learned": false
+  },
+  {
+    "word": "Customize",
+    "phonetic": "/ˈkʌs.tə.maɪz/",
+    "meaning": "Tùy chỉnh sản phẩm theo yêu cầu",
+    "example": "Buyers can customize mug colors and add their own initials.",
+    "example_vi": "Người mua có thể tùy chỉnh màu cốc và thêm chữ cái viết tắt tên mình.",
+    "learned": false
+  },
+  {
+    "word": "Consumer",
+    "phonetic": "/kənˈsjuː.mər/",
+    "meaning": "Người tiêu dùng",
+    "example": "Modern consumers research prices on their phones before buying.",
+    "example_vi": "Người tiêu dùng hiện đại tra cứu giá trên điện thoại trước khi mua.",
+    "learned": false
+  },
+  {
+    "word": "Shopper",
+    "phonetic": "/ˈʃɒp.ər/",
+    "meaning": "Người đi mua sắm",
+    "example": "Friendly staff greet every shopper at the door.",
+    "example_vi": "Nhân viên thân thiện chào đón mọi người mua sắm ngay tại cửa.",
+    "learned": false
+  },
+  {
+    "word": "Buyer",
+    "phonetic": "/ˈbaɪ.ər/",
+    "meaning": "Người mua hàng / chuyên viên thu mua",
+    "example": "Retail buyers attended the preview to select autumn styles.",
+    "example_vi": "Các chuyên viên thu mua bán lẻ đã dự buổi giới thiệu để chọn mẫu mùa thu.",
+    "learned": false
+  },
+  {
+    "word": "Patron",
+    "phonetic": "/ˈpeɪ.trən/",
+    "meaning": "Khách quen thường xuyên ủng hộ",
+    "example": "Regular patrons receive invitations to private tasting nights.",
+    "example_vi": "Khách quen thường xuyên nhận được thư mời dự các buổi thưởng thức riêng.",
+    "learned": false
+  },
+  {
+    "word": "After-sales",
+    "phonetic": "/ˌɑːf.təˈseɪlz/",
+    "meaning": "Dịch vụ hậu mãi sau bán hàng",
+    "example": "Reliable after-sales care encourages repeat purchases.",
+    "example_vi": "Chăm sóc hậu mãi đáng tin cậy khuyến khích khách mua lại nhiều lần.",
+    "learned": false
+  },
+  {
+    "word": "Complaint",
+    "phonetic": "/kəmˈpleɪnt/",
+    "meaning": "Khiếu nại của khách hàng",
+    "example": "We resolve every shipping complaint with a quick replacement.",
+    "example_vi": "Chúng tôi giải quyết mọi khiếu nại vận chuyển bằng việc đổi mới nhanh chóng.",
+    "learned": false
+  },
+  {
+    "word": "Compensation",
+    "phonetic": "/ˌkɒm.penˈseɪ.ʃən/",
+    "meaning": "Khoản đền bù, hỗ trợ cho khách",
+    "example": "Affected buyers received a voucher as compensation for the delay.",
+    "example_vi": "Khách hàng bị ảnh hưởng nhận được phiếu mua hàng như khoản đền bù do giao trễ.",
+    "learned": false
+  },
+  {
+    "word": "Outreach",
+    "phonetic": "/ˈaʊt.riːtʃ/",
+    "meaning": "Hoạt động tiếp cận khách hàng/đối tác",
+    "example": "Targeted email outreach brought in twelve new corporate partners.",
+    "example_vi": "Hoạt động tiếp cận qua email có mục tiêu đã mang về mười hai đối tác doanh nghiệp mới.",
+    "learned": false
+  },
+  {
+    "word": "Benchmark",
+    "phonetic": "/ˈbentʃ.mɑːk/",
+    "meaning": "Tiêu chuẩn đối chiếu hiệu suất",
+    "example": "Industry benchmarks help us evaluate ad spending accurately.",
+    "example_vi": "Các tiêu chuẩn đối chiếu ngành giúp chúng tôi đánh giá chi phí quảng cáo chính xác.",
+    "learned": false
+  },
+  {
+    "word": "Return on investment",
+    "phonetic": "/rɪˌtɜːn ɒn ɪnˈvest.mənt/",
+    "meaning": "Tỷ suất hoàn vốn đầu tư (ROI)",
+    "example": "Search ads delivered the highest return on investment this year.",
+    "example_vi": "Quảng cáo tìm kiếm mang lại tỷ suất hoàn vốn cao nhất năm nay.",
+    "learned": false
+  }
+]

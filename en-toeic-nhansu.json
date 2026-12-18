@@ -1,0 +1,1602 @@
+[
+  {
+    "word": "Recruit",
+    "phonetic": "/rɪˈkruːt/",
+    "meaning": "Tuyển dụng nhân sự",
+    "example": "The company plans to recruit ten software engineers this spring.",
+    "example_vi": "Công ty dự định tuyển dụng mười kỹ sư phần mềm vào mùa xuân này.",
+    "learned": false
+  },
+  {
+    "word": "Recruitment",
+    "phonetic": "/rɪˈkruːt.mənt/",
+    "meaning": "Quá trình tuyển dụng",
+    "example": "Our recruitment team attends three university career fairs each year.",
+    "example_vi": "Đội ngũ tuyển dụng tham dự ba hội chợ việc làm đại học mỗi năm.",
+    "learned": false
+  },
+  {
+    "word": "Recruiter",
+    "phonetic": "/rɪˈkruː.tər/",
+    "meaning": "Chuyên viên tuyển dụng",
+    "example": "A recruiter contacted her after viewing her online profile.",
+    "example_vi": "Một chuyên viên tuyển dụng đã liên hệ sau khi xem hồ sơ trực tuyến của cô ấy.",
+    "learned": false
+  },
+  {
+    "word": "Vacancy",
+    "phonetic": "/ˈveɪ.kən.si/",
+    "meaning": "Vị trí công việc còn trống",
+    "example": "There is an immediate vacancy in the accounting department.",
+    "example_vi": "Hiện có một vị trí tuyển gấp tại phòng kế toán.",
+    "learned": false
+  },
+  {
+    "word": "Opening",
+    "phonetic": "/ˈəʊ.pən.ɪŋ/",
+    "meaning": "Vị trí đang mở tuyển",
+    "example": "Check our website regularly for new job openings.",
+    "example_vi": "Hãy kiểm tra trang web thường xuyên để xem các vị trí mới mở tuyển.",
+    "learned": false
+  },
+  {
+    "word": "Position",
+    "phonetic": "/pəˈzɪʃ.ən/",
+    "meaning": "Chức vụ, vị trí công việc",
+    "example": "Over eighty candidates applied for the marketing manager position.",
+    "example_vi": "Hơn tám mươi ứng viên đã ứng tuyển vị trí trưởng phòng tiếp thị.",
+    "learned": false
+  },
+  {
+    "word": "Role",
+    "phonetic": "/rəʊl/",
+    "meaning": "Vai trò công việc",
+    "example": "This role requires strong analytical and communication skills.",
+    "example_vi": "Vai trò này đòi hỏi kỹ năng phân tích và giao tiếp tốt.",
+    "learned": false
+  },
+  {
+    "word": "Applicant",
+    "phonetic": "/ˈæp.lɪ.kənt/",
+    "meaning": "Người nộp đơn ứng tuyển",
+    "example": "Every applicant must submit two professional references.",
+    "example_vi": "Mỗi ứng viên nộp đơn phải gửi kèm hai người tham chiếu chuyên môn.",
+    "learned": false
+  },
+  {
+    "word": "Candidate",
+    "phonetic": "/ˈkæn.dɪ.dət/",
+    "meaning": "Ứng viên tiềm năng",
+    "example": "The panel selected three final candidates for the second round.",
+    "example_vi": "Hội đồng đã chọn ba ứng viên cuối cùng vào vòng hai.",
+    "learned": false
+  },
+  {
+    "word": "Application",
+    "phonetic": "/ˌæp.lɪˈkeɪ.ʃən/",
+    "meaning": "Đơn xin việc, hồ sơ ứng tuyển",
+    "example": "Please complete the online application before Friday evening.",
+    "example_vi": "Vui lòng hoàn tất đơn ứng tuyển trực tuyến trước tối thứ Sáu.",
+    "learned": false
+  },
+  {
+    "word": "Resume",
+    "phonetic": "/ˈrez.juː.meɪ/",
+    "meaning": "Sơ yếu lý lịch (CV)",
+    "example": "Update your resume to highlight recent project results.",
+    "example_vi": "Hãy cập nhật sơ yếu lý lịch để làm nổi bật kết quả dự án gần đây.",
+    "learned": false
+  },
+  {
+    "word": "Cover letter",
+    "phonetic": "/ˈkʌv.ər ˌlet.ər/",
+    "meaning": "Thư xin việc",
+    "example": "Attach a tailored cover letter explaining why you fit the role.",
+    "example_vi": "Đính kèm một thư xin việc riêng giải thích vì sao bạn phù hợp với vị trí.",
+    "learned": false
+  },
+  {
+    "word": "Portfolio",
+    "phonetic": "/pɔːtˈfəʊ.li.əʊ/",
+    "meaning": "Hồ sơ năng lực, tập sản phẩm mẫu",
+    "example": "Graphic designers should bring a digital portfolio to the interview.",
+    "example_vi": "Nhà thiết kế đồ họa nên mang hồ sơ sản phẩm số đến buổi phỏng vấn.",
+    "learned": false
+  },
+  {
+    "word": "Qualification",
+    "phonetic": "/ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/",
+    "meaning": "Bằng cấp, tiêu chuẩn chuyên môn",
+    "example": "Review every required qualification before submitting your form.",
+    "example_vi": "Hãy xem kỹ mọi tiêu chuẩn yêu cầu trước khi nộp biểu mẫu.",
+    "learned": false
+  },
+  {
+    "word": "Credential",
+    "phonetic": "/krɪˈden.ʃəl/",
+    "meaning": "Chứng chỉ, văn bằng xác thực",
+    "example": "HR verifies academic credentials during the hiring process.",
+    "example_vi": "Phòng nhân sự xác minh các văn bằng học thuật trong quá trình tuyển dụng.",
+    "learned": false
+  },
+  {
+    "word": "Certificate",
+    "phonetic": "/səˈtɪf.ɪ.kət/",
+    "meaning": "Giấy chứng nhận chuyên môn",
+    "example": "A project management certificate strengthens your job application.",
+    "example_vi": "Chứng chỉ quản lý dự án giúp hồ sơ xin việc của bạn nổi bật hơn.",
+    "learned": false
+  },
+  {
+    "word": "License",
+    "phonetic": "/ˈlaɪ.səns/",
+    "meaning": "Giấy phép hành nghề",
+    "example": "Drivers must hold a valid commercial license.",
+    "example_vi": "Tài xế phải có giấy phép lái xe thương mại còn hiệu lực.",
+    "learned": false
+  },
+  {
+    "word": "Degree",
+    "phonetic": "/dɪˈɡriː/",
+    "meaning": "Bằng đại học / học vị",
+    "example": "A bachelor's degree in finance is preferred for this role.",
+    "example_vi": "Bằng cử nhân tài chính được ưu tiên cho vị trí này.",
+    "learned": false
+  },
+  {
+    "word": "Experience",
+    "phonetic": "/ɪkˈspɪə.ri.əns/",
+    "meaning": "Kinh nghiệm làm việc",
+    "example": "Candidates need at least three years of relevant experience.",
+    "example_vi": "Ứng viên cần ít nhất ba năm kinh nghiệm liên quan.",
+    "learned": false
+  },
+  {
+    "word": "Background",
+    "phonetic": "/ˈbæk.ɡraʊnd/",
+    "meaning": "Nền tảng học vấn và kinh nghiệm",
+    "example": "Her international sales background impressed the hiring manager.",
+    "example_vi": "Nền tảng kinh doanh quốc tế của cô ấy đã gây ấn tượng với trưởng tuyển dụng.",
+    "learned": false
+  },
+  {
+    "word": "Expertise",
+    "phonetic": "/ˌek.spɜːˈtiːz/",
+    "meaning": "Chuyên môn sâu",
+    "example": "We are seeking someone with expertise in cloud security.",
+    "example_vi": "Chúng tôi đang tìm người có chuyên môn sâu về bảo mật đám mây.",
+    "learned": false
+  },
+  {
+    "word": "Proficiency",
+    "phonetic": "/prəˈfɪʃ.ən.si/",
+    "meaning": "Sự thành thạo, trình độ vững",
+    "example": "Proficiency in spreadsheet software is essential for analysts.",
+    "example_vi": "Thành thạo phần mềm bảng tính là điều thiết yếu với chuyên viên phân tích.",
+    "learned": false
+  },
+  {
+    "word": "Bilingual",
+    "phonetic": "/baɪˈlɪŋ.ɡwəl/",
+    "meaning": "Thông thạo hai ngôn ngữ",
+    "example": "Bilingual customer support agents receive a language allowance.",
+    "example_vi": "Nhân viên hỗ trợ song ngữ được nhận phụ cấp ngoại ngữ.",
+    "learned": false
+  },
+  {
+    "word": "Requirement",
+    "phonetic": "/rɪˈkwaɪə.mənt/",
+    "meaning": "Yêu cầu tuyển dụng",
+    "example": "Willingness to travel occasionally is a key job requirement.",
+    "example_vi": "Sẵn sàng đi công tác định kỳ là một yêu cầu quan trọng của công việc.",
+    "learned": false
+  },
+  {
+    "word": "Eligibility",
+    "phonetic": "/ˌel.ɪ.dʒəˈbɪl.ə.ti/",
+    "meaning": "Điều kiện hợp lệ để ứng tuyển",
+    "example": "Check work permit eligibility before applying for overseas posts.",
+    "example_vi": "Kiểm tra điều kiện giấy phép lao động trước khi ứng tuyển vị trí nước ngoài.",
+    "learned": false
+  },
+  {
+    "word": "Job description",
+    "phonetic": "/ˈdʒɒb dɪˌskrɪp.ʃən/",
+    "meaning": "Bản mô tả công việc",
+    "example": "The job description outlines daily duties and reporting lines.",
+    "example_vi": "Bản mô tả công việc nêu rõ nhiệm vụ hằng ngày và cấp báo cáo.",
+    "learned": false
+  },
+  {
+    "word": "Posting",
+    "phonetic": "/ˈpəʊ.stɪŋ/",
+    "meaning": "Tin đăng tuyển dụng",
+    "example": "The new job posting attracted fifty resumes in two days.",
+    "example_vi": "Tin tuyển dụng mới đã thu hút năm mươi hồ sơ trong hai ngày.",
+    "learned": false
+  },
+  {
+    "word": "Referral",
+    "phonetic": "/rɪˈfɜː.rəl/",
+    "meaning": "Giới thiệu ứng viên từ nhân viên nội bộ",
+    "example": "Employees earn a bonus for a successful staff referral.",
+    "example_vi": "Nhân viên nhận thưởng khi giới thiệu thành công nhân sự mới.",
+    "learned": false
+  },
+  {
+    "word": "Headhunter",
+    "phonetic": "/ˈhedˌhʌn.tər/",
+    "meaning": "Chuyên gia săn đầu người (cấp cao)",
+    "example": "The board hired a headhunter to find a chief financial officer.",
+    "example_vi": "Hội đồng quản trị thuê chuyên gia săn đầu người tìm giám đốc tài chính.",
+    "learned": false
+  },
+  {
+    "word": "Staffing",
+    "phonetic": "/ˈstɑː.fɪŋ/",
+    "meaning": "Bố trí nhân sự / cung ứng lao động",
+    "example": "A staffing agency supplied temporary clerks for tax season.",
+    "example_vi": "Một công ty cung ứng nhân lực đã bổ sung nhân viên thời vụ cho mùa thuế.",
+    "learned": false
+  },
+  {
+    "word": "Talent",
+    "phonetic": "/ˈtæl.ənt/",
+    "meaning": "Nhân tài, nguồn nhân lực chất lượng",
+    "example": "Flexible hours help attract top engineering talent.",
+    "example_vi": "Giờ làm việc linh hoạt giúp thu hút nhân tài kỹ thuật hàng đầu.",
+    "learned": false
+  },
+  {
+    "word": "Pool",
+    "phonetic": "/puːl/",
+    "meaning": "Nguồn/tệp ứng viên sẵn có",
+    "example": "Online job boards expand our regional talent pool.",
+    "example_vi": "Các trang tuyển dụng trực tuyến mở rộng nguồn ứng viên khu vực của chúng tôi.",
+    "learned": false
+  },
+  {
+    "word": "Deadline",
+    "phonetic": "/ˈded.laɪn/",
+    "meaning": "Hạn chót nộp hồ sơ",
+    "example": "Late applications submitted after the deadline cannot be reviewed.",
+    "example_vi": "Hồ sơ nộp muộn sau hạn chót sẽ không thể được xem xét.",
+    "learned": false
+  },
+  {
+    "word": "Submit",
+    "phonetic": "/səbˈmɪt/",
+    "meaning": "Nộp (hồ sơ, giấy tờ)",
+    "example": "Please submit your completed form through the careers portal.",
+    "example_vi": "Vui lòng nộp biểu mẫu hoàn chỉnh qua cổng tuyển dụng.",
+    "learned": false
+  },
+  {
+    "word": "Qualified",
+    "phonetic": "/ˈkwɒl.ɪ.faɪd/",
+    "meaning": "Đủ trình độ, đủ tiêu chuẩn",
+    "example": "Only qualified applicants will be invited for an interview.",
+    "example_vi": "Chỉ những ứng viên đủ tiêu chuẩn mới được mời phỏng vấn.",
+    "learned": false
+  },
+  {
+    "word": "Screen",
+    "phonetic": "/skriːn/",
+    "meaning": "Sàng lọc hồ sơ ứng viên",
+    "example": "HR coordinators screen incoming resumes every morning.",
+    "example_vi": "Điều phối viên nhân sự sàng lọc hồ sơ gửi đến mỗi sáng.",
+    "learned": false
+  },
+  {
+    "word": "Shortlist",
+    "phonetic": "/ˈʃɔːt.lɪst/",
+    "meaning": "Đưa vào danh sách rút gọn",
+    "example": "We decided to shortlist six candidates for technical tests.",
+    "example_vi": "Chúng tôi quyết định đưa sáu ứng viên vào danh sách rút gọn cho bài kiểm tra kỹ thuật.",
+    "learned": false
+  },
+  {
+    "word": "Interview",
+    "phonetic": "/ˈɪn.tə.vjuː/",
+    "meaning": "Buổi phỏng vấn tuyển dụng",
+    "example": "Her panel interview is scheduled for ten o'clock on Tuesday.",
+    "example_vi": "Buổi phỏng vấn hội đồng của cô ấy được lên lịch lúc mười giờ thứ Ba.",
+    "learned": false
+  },
+  {
+    "word": "Interviewer",
+    "phonetic": "/ˈɪn.tə.vjuː.ər/",
+    "meaning": "Người phỏng vấn",
+    "example": "The interviewer asked thoughtful questions about teamwork.",
+    "example_vi": "Người phỏng vấn đặt những câu hỏi sâu sắc về làm việc nhóm.",
+    "learned": false
+  },
+  {
+    "word": "Interviewee",
+    "phonetic": "/ˌɪn.tə.vjuːˈiː/",
+    "meaning": "Người được phỏng vấn",
+    "example": "Each interviewee had thirty minutes to present a case study.",
+    "example_vi": "Mỗi người được phỏng vấn có ba mươi phút trình bày tình huống.",
+    "learned": false
+  },
+  {
+    "word": "Panel",
+    "phonetic": "/ˈpæn.əl/",
+    "meaning": "Hội đồng phỏng vấn",
+    "example": "Three department heads sat on the selection panel.",
+    "example_vi": "Ba trưởng bộ phận tham gia hội đồng tuyển chọn.",
+    "learned": false
+  },
+  {
+    "word": "Assessment",
+    "phonetic": "/əˈses.mənt/",
+    "meaning": "Bài đánh giá năng lực",
+    "example": "Applicants take a brief writing assessment before the final round.",
+    "example_vi": "Ứng viên làm bài đánh giá kỹ năng viết ngắn trước vòng cuối.",
+    "learned": false
+  },
+  {
+    "word": "Aptitude",
+    "phonetic": "/ˈæp.tɪ.tjuːd/",
+    "meaning": "Năng khiếu, khả năng tiếp thu",
+    "example": "The test measures numerical aptitude and logical reasoning.",
+    "example_vi": "Bài kiểm tra đo lường năng lực số học và tư duy logic.",
+    "learned": false
+  },
+  {
+    "word": "Reference",
+    "phonetic": "/ˈref.ər.əns/",
+    "meaning": "Người tham chiếu / thư giới thiệu",
+    "example": "Her former supervisor gave a glowing job reference.",
+    "example_vi": "Quản lý cũ của cô ấy đã đưa ra lời nhận xét giới thiệu rất tốt.",
+    "learned": false
+  },
+  {
+    "word": "Background check",
+    "phonetic": "/ˈbæk.ɡraʊnd tʃek/",
+    "meaning": "Kiểm tra lý lịch nhân sự",
+    "example": "All final offers are subject to a standard background check.",
+    "example_vi": "Mọi thư mời nhận việc đều đi kèm bước kiểm tra lý lịch tiêu chuẩn.",
+    "learned": false
+  },
+  {
+    "word": "Verify",
+    "phonetic": "/ˈver.ɪ.faɪ/",
+    "meaning": "Xác minh thông tin",
+    "example": "Human resources will verify your previous employment dates.",
+    "example_vi": "Phòng nhân sự sẽ xác minh thời gian làm việc trước đây của bạn.",
+    "learned": false
+  },
+  {
+    "word": "Evaluate",
+    "phonetic": "/ɪˈvæl.ju.eɪt/",
+    "meaning": "Đánh giá ứng viên/hiệu quả",
+    "example": "Managers use a shared rubric to evaluate each candidate fairly.",
+    "example_vi": "Quản lý dùng bảng tiêu chí chung để đánh giá từng ứng viên công bằng.",
+    "learned": false
+  },
+  {
+    "word": "Selection",
+    "phonetic": "/sɪˈlek.ʃən/",
+    "meaning": "Sự tuyển chọn",
+    "example": "The selection process usually takes about three weeks.",
+    "example_vi": "Quy trình tuyển chọn thường kéo dài khoảng ba tuần.",
+    "learned": false
+  },
+  {
+    "word": "Hire",
+    "phonetic": "/haɪər/",
+    "meaning": "Tuyển dụng, thuê nhân viên",
+    "example": "We plan to hire two bilingual receptionists next month.",
+    "example_vi": "Chúng tôi dự định tuyển hai lễ tân song ngữ vào tháng tới.",
+    "learned": false
+  },
+  {
+    "word": "Employ",
+    "phonetic": "/ɪmˈplɔɪ/",
+    "meaning": "Sử dụng lao động, thuê làm việc",
+    "example": "The factory currently employs over four hundred workers.",
+    "example_vi": "Nhà máy hiện đang sử dụng hơn bốn trăm công nhân.",
+    "learned": false
+  },
+  {
+    "word": "Employer",
+    "phonetic": "/ɪmˈplɔɪ.ər/",
+    "meaning": "Người sử dụng lao động, công ty",
+    "example": "A supportive employer values employee health and growth.",
+    "example_vi": "Một nhà tuyển dụng tốt luôn coi trọng sức khỏe và sự phát triển của nhân viên.",
+    "learned": false
+  },
+  {
+    "word": "Employee",
+    "phonetic": "/ɪmˈplɔɪ.iː/",
+    "meaning": "Nhân viên, người lao động",
+    "example": "Every full-time employee receives twenty days of paid leave.",
+    "example_vi": "Mỗi nhân viên toàn thời gian nhận hai mươi ngày nghỉ phép có lương.",
+    "learned": false
+  },
+  {
+    "word": "Offer letter",
+    "phonetic": "/ˈɒf.ər ˌlet.ər/",
+    "meaning": "Thư mời nhận việc chính thức",
+    "example": "Please sign and return the offer letter by Wednesday.",
+    "example_vi": "Vui lòng ký và gửi lại thư mời nhận việc trước thứ Tư.",
+    "learned": false
+  },
+  {
+    "word": "Appoint",
+    "phonetic": "/əˈpɔɪnt/",
+    "meaning": "Bổ nhiệm chức vụ",
+    "example": "The board voted to appoint Ms. Lin as operations director.",
+    "example_vi": "Hội đồng đã bỏ phiếu bổ nhiệm bà Lin làm giám đốc vận hành.",
+    "learned": false
+  },
+  {
+    "word": "Appointment",
+    "phonetic": "/əˈpɔɪnt.mənt/",
+    "meaning": "Sự bổ nhiệm; lịch hẹn phỏng vấn",
+    "example": "His appointment as regional head takes effect on July first.",
+    "example_vi": "Quyết định bổ nhiệm ông làm trưởng khu vực có hiệu lực từ ngày 1 tháng 7.",
+    "learned": false
+  },
+  {
+    "word": "Full-time",
+    "phonetic": "/ˌfʊlˈtaɪm/",
+    "meaning": "Toàn thời gian",
+    "example": "Full-time staff work forty hours from Monday to Friday.",
+    "example_vi": "Nhân viên toàn thời gian làm việc bốn mươi giờ từ thứ Hai đến thứ Sáu.",
+    "learned": false
+  },
+  {
+    "word": "Part-time",
+    "phonetic": "/ˌpɑːtˈtaɪm/",
+    "meaning": "Bán thời gian",
+    "example": "Many university students take part-time shifts on weekends.",
+    "example_vi": "Nhiều sinh viên đại học nhận ca làm bán thời gian vào cuối tuần.",
+    "learned": false
+  },
+  {
+    "word": "Temporary",
+    "phonetic": "/ˈtem.pər.ər.i/",
+    "meaning": "Tạm thời, thời vụ",
+    "example": "We hired temporary assistants to handle holiday orders.",
+    "example_vi": "Chúng tôi thuê trợ lý thời vụ để xử lý đơn hàng dịp lễ.",
+    "learned": false
+  },
+  {
+    "word": "Permanent",
+    "phonetic": "/ˈpɜː.mə.nənt/",
+    "meaning": "Chính thức, lâu dài",
+    "example": "After six months, her contract became a permanent position.",
+    "example_vi": "Sau sáu tháng, hợp đồng của cô ấy chuyển sang vị trí chính thức.",
+    "learned": false
+  },
+  {
+    "word": "Freelancer",
+    "phonetic": "/ˈfriː.lɑːn.sər/",
+    "meaning": "Người làm việc tự do",
+    "example": "We often work with a skilled freelancer for video editing.",
+    "example_vi": "Chúng tôi thường hợp tác với người làm tự do giỏi để dựng video.",
+    "learned": false
+  },
+  {
+    "word": "Contractor",
+    "phonetic": "/kənˈtræk.tər/",
+    "meaning": "Nhân sự hợp đồng độc lập",
+    "example": "An independent IT contractor upgraded our office network.",
+    "example_vi": "Một chuyên viên CNTT hợp đồng độc lập đã nâng cấp mạng văn phòng.",
+    "learned": false
+  },
+  {
+    "word": "Intern",
+    "phonetic": "/ˈɪn.tɜːn/",
+    "meaning": "Thực tập sinh",
+    "example": "Every summer intern completes a supervised business project.",
+    "example_vi": "Mỗi thực tập sinh mùa hè hoàn thành một dự án kinh doanh có hướng dẫn.",
+    "learned": false
+  },
+  {
+    "word": "Internship",
+    "phonetic": "/ˈɪn.tɜːn.ʃɪp/",
+    "meaning": "Chương trình thực tập",
+    "example": "Paid internships often lead directly to full-time job offers.",
+    "example_vi": "Các kỳ thực tập có lương thường dẫn thẳng tới lời mời làm chính thức.",
+    "learned": false
+  },
+  {
+    "word": "Trainee",
+    "phonetic": "/ˌtreɪˈniː/",
+    "meaning": "Nhân viên tập sự, học viên",
+    "example": "Management trainees rotate across four departments in one year.",
+    "example_vi": "Quản trị viên tập sự luân chuyển qua bốn phòng ban trong một năm.",
+    "learned": false
+  },
+  {
+    "word": "Apprentice",
+    "phonetic": "/əˈpren.tɪs/",
+    "meaning": "Người học việc (kỹ thuật/nghề)",
+    "example": "Each apprentice learns equipment safety under a master technician.",
+    "example_vi": "Mỗi người học việc học an toàn thiết bị dưới sự kèm cặp của kỹ thuật viên trưởng.",
+    "learned": false
+  },
+  {
+    "word": "Probation",
+    "phonetic": "/prəˈbeɪ.ʃən/",
+    "meaning": "Thời gian thử việc",
+    "example": "New hires complete a two-month probation period.",
+    "example_vi": "Nhân viên mới hoàn thành giai đoạn thử việc hai tháng.",
+    "learned": false
+  },
+  {
+    "word": "Onboard",
+    "phonetic": "/ˈɒn.bɔːd/",
+    "meaning": "Tiếp nhận và hòa nhập nhân viên mới",
+    "example": "Our checklist helps managers onboard remote workers smoothly.",
+    "example_vi": "Danh mục kiểm tra giúp quản lý tiếp nhận nhân viên từ xa suôn sẻ.",
+    "learned": false
+  },
+  {
+    "word": "Orientation",
+    "phonetic": "/ˌɔː.ri.enˈteɪ.ʃən/",
+    "meaning": "Buổi định hướng nhân viên mới",
+    "example": "New staff attend orientation on their first Monday morning.",
+    "example_vi": "Nhân viên mới tham dự buổi định hướng vào sáng thứ Hai đầu tiên.",
+    "learned": false
+  },
+  {
+    "word": "Induction",
+    "phonetic": "/ɪnˈdʌk.ʃən/",
+    "meaning": "Chương trình hội nhập ban đầu",
+    "example": "Safety induction is mandatory before entering the warehouse.",
+    "example_vi": "Chương trình hướng dẫn an toàn là bắt buộc trước khi vào kho.",
+    "learned": false
+  },
+  {
+    "word": "Handbook",
+    "phonetic": "/ˈhænd.bʊk/",
+    "meaning": "Sổ tay nhân viên",
+    "example": "The employee handbook explains leave requests and dress code.",
+    "example_vi": "Sổ tay nhân viên giải thích cách xin nghỉ phép và quy định trang phục.",
+    "learned": false
+  },
+  {
+    "word": "Training",
+    "phonetic": "/ˈtreɪ.nɪŋ/",
+    "meaning": "Đào tạo nghiệp vụ",
+    "example": "All cashiers receive hands-on training on the new register.",
+    "example_vi": "Tất cả thu ngân được đào tạo thực hành trên máy tính tiền mới.",
+    "learned": false
+  },
+  {
+    "word": "Workshop",
+    "phonetic": "/ˈwɜːk.ʃɒp/",
+    "meaning": "Hội thảo thực hành kỹ năng",
+    "example": "HR organized a leadership workshop for new team leads.",
+    "example_vi": "Phòng nhân sự tổ chức hội thảo lãnh đạo cho các trưởng nhóm mới.",
+    "learned": false
+  },
+  {
+    "word": "Seminar",
+    "phonetic": "/ˈsem.ɪ.nɑːr/",
+    "meaning": "Hội thảo chuyên đề",
+    "example": "Employees may attend one external industry seminar per year.",
+    "example_vi": "Nhân viên có thể tham dự một hội thảo chuyên ngành bên ngoài mỗi năm.",
+    "learned": false
+  },
+  {
+    "word": "Mentor",
+    "phonetic": "/ˈmen.tər/",
+    "meaning": "Người cố vấn, người hướng dẫn",
+    "example": "Each junior analyst is paired with an experienced mentor.",
+    "example_vi": "Mỗi chuyên viên mới được ghép cặp với một cố vấn giàu kinh nghiệm.",
+    "learned": false
+  },
+  {
+    "word": "Mentorship",
+    "phonetic": "/ˈmen.tɔː.ʃɪp/",
+    "meaning": "Chương trình cố vấn nghề nghiệp",
+    "example": "Our mentorship program helps new hires build confidence quickly.",
+    "example_vi": "Chương trình cố vấn giúp nhân viên mới nhanh chóng tự tin hơn.",
+    "learned": false
+  },
+  {
+    "word": "Coaching",
+    "phonetic": "/ˈkəʊ.tʃɪŋ/",
+    "meaning": "Huấn luyện kèm cặp 1-1",
+    "example": "Executive coaching improved cross-team communication.",
+    "example_vi": "Huấn luyện lãnh đạo đã cải thiện khả năng giao tiếp liên phòng ban.",
+    "learned": false
+  },
+  {
+    "word": "Skillset",
+    "phonetic": "/ˈskɪl.set/",
+    "meaning": "Bộ kỹ năng nghề nghiệp",
+    "example": "Continuous learning keeps your skillset relevant in tech.",
+    "example_vi": "Học tập liên tục giúp bộ kỹ năng của bạn luôn phù hợp trong ngành công nghệ.",
+    "learned": false
+  },
+  {
+    "word": "Upskill",
+    "phonetic": "/ˌʌpˈskɪl/",
+    "meaning": "Nâng cao kỹ năng chuyên môn",
+    "example": "The firm funds online courses so staff can upskill in data analysis.",
+    "example_vi": "Công ty tài trợ khóa học trực tuyến để nhân viên nâng cao kỹ năng phân tích dữ liệu.",
+    "learned": false
+  },
+  {
+    "word": "Reskill",
+    "phonetic": "/ˌriːˈskɪl/",
+    "meaning": "Đào tạo lại kỹ năng mới",
+    "example": "Automation prompted many workers to reskill for digital roles.",
+    "example_vi": "Tự động hóa thúc đẩy nhiều lao động đào tạo lại cho các vị trí số.",
+    "learned": false
+  },
+  {
+    "word": "Competency",
+    "phonetic": "/ˈkɒm.pɪ.tən.si/",
+    "meaning": "Năng lực cốt lõi",
+    "example": "Clear communication is a core competency for client managers.",
+    "example_vi": "Giao tiếp rõ ràng là năng lực cốt lõi của quản lý khách hàng.",
+    "learned": false
+  },
+  {
+    "word": "Capability",
+    "phonetic": "/ˌkeɪ.pəˈbɪl.ə.ti/",
+    "meaning": "Khả năng thực thi",
+    "example": "Cross-training expanded the team's technical capability.",
+    "example_vi": "Đào tạo chéo đã mở rộng năng lực kỹ thuật của cả nhóm.",
+    "learned": false
+  },
+  {
+    "word": "Development",
+    "phonetic": "/dɪˈvel.əp.mənt/",
+    "meaning": "Sự phát triển nghề nghiệp",
+    "example": "Every staff member receives an annual professional development budget.",
+    "example_vi": "Mỗi nhân viên nhận được ngân sách phát triển nghề nghiệp hằng năm.",
+    "learned": false
+  },
+  {
+    "word": "Advancement",
+    "phonetic": "/ədˈvɑːns.mənt/",
+    "meaning": "Sự thăng tiến trong sự nghiệp",
+    "example": "Clear career paths support internal advancement.",
+    "example_vi": "Lộ trình nghề nghiệp rõ ràng hỗ trợ sự thăng tiến nội bộ.",
+    "learned": false
+  },
+  {
+    "word": "Promotion",
+    "phonetic": "/prəˈməʊ.ʃən/",
+    "meaning": "Sự thăng chức",
+    "example": "Her strong project leadership earned a well-deserved promotion.",
+    "example_vi": "Khả năng dẫn dắt dự án xuất sắc đã mang lại cho cô ấy đợt thăng chức xứng đáng.",
+    "learned": false
+  },
+  {
+    "word": "Promote",
+    "phonetic": "/prəˈməʊt/",
+    "meaning": "Thăng chức, đề bạt",
+    "example": "We prefer to promote talented employees from within the company.",
+    "example_vi": "Chúng tôi ưu tiên đề bạt những nhân viên tài năng ngay trong công ty.",
+    "learned": false
+  },
+  {
+    "word": "Transfer",
+    "phonetic": "/trænsˈfɜːr/",
+    "meaning": "Điều chuyển bộ phận / chi nhánh",
+    "example": "He requested a transfer to the Osaka branch next year.",
+    "example_vi": "Anh ấy đề nghị chuyển công tác sang chi nhánh Osaka vào năm tới.",
+    "learned": false
+  },
+  {
+    "word": "Relocate",
+    "phonetic": "/ˌriː.ləʊˈkeɪt/",
+    "meaning": "Chuyển chỗ ở để nhận việc",
+    "example": "The company covers moving costs for staff who relocate.",
+    "example_vi": "Công ty chi trả chi phí chuyển nhà cho nhân viên chuyển nơi ở để làm việc.",
+    "learned": false
+  },
+  {
+    "word": "Relocation",
+    "phonetic": "/ˌriː.ləʊˈkeɪ.ʃən/",
+    "meaning": "Hỗ trợ chuyển nơi làm việc/sinh sống",
+    "example": "A generous relocation package eased her move to Berlin.",
+    "example_vi": "Gói hỗ trợ chuyển nơi ở hào phóng giúp cô ấy chuyển đến Berlin dễ dàng hơn.",
+    "learned": false
+  },
+  {
+    "word": "Rotation",
+    "phonetic": "/rəʊˈteɪ.ʃən/",
+    "meaning": "Luân chuyển công việc",
+    "example": "Job rotation gives employees a broader view of operations.",
+    "example_vi": "Luân chuyển công việc giúp nhân viên có cái nhìn bao quát hơn về vận hành.",
+    "learned": false
+  },
+  {
+    "word": "Succession",
+    "phonetic": "/səkˈseʃ.ən/",
+    "meaning": "Kế nhiệm vị trí lãnh đạo",
+    "example": "Good succession planning prepares future department heads early.",
+    "example_vi": "Kế hoạch kế nhiệm tốt chuẩn bị sớm các trưởng bộ phận tương lai.",
+    "learned": false
+  },
+  {
+    "word": "Seniority",
+    "phonetic": "/ˌsiː.niˈɒr.ə.ti/",
+    "meaning": "Thâm niên công tác",
+    "example": "Vacation days increase gradually with years of seniority.",
+    "example_vi": "Số ngày nghỉ phép tăng dần theo số năm thâm niên.",
+    "learned": false
+  },
+  {
+    "word": "Tenure",
+    "phonetic": "/ˈten.jər/",
+    "meaning": "Thời gian gắn bó tại công ty",
+    "example": "Employees celebrating five years of tenure receive a gold pin.",
+    "example_vi": "Nhân viên kỷ niệm năm năm gắn bó nhận được huy hiệu vàng.",
+    "learned": false
+  },
+  {
+    "word": "Supervisor",
+    "phonetic": "/ˈsuː.pə.vaɪ.zər/",
+    "meaning": "Người giám sát trực tiếp",
+    "example": "Notify your supervisor as soon as possible if you are ill.",
+    "example_vi": "Hãy báo cho quản lý trực tiếp sớm nhất có thể nếu bạn bị ốm.",
+    "learned": false
+  },
+  {
+    "word": "Subordinate",
+    "phonetic": "/səˈbɔː.dɪ.nət/",
+    "meaning": "Nhân viên cấp dưới",
+    "example": "Effective leaders listen carefully to every subordinate.",
+    "example_vi": "Lãnh đạo hiệu quả luôn lắng nghe kỹ từng nhân viên cấp dưới.",
+    "learned": false
+  },
+  {
+    "word": "Colleague",
+    "phonetic": "/ˈkɒl.iːɡ/",
+    "meaning": "Đồng nghiệp",
+    "example": "A helpful colleague showed me how to use the payroll portal.",
+    "example_vi": "Một đồng nghiệp nhiệt tình đã chỉ tôi cách dùng cổng bảng lương.",
+    "learned": false
+  },
+  {
+    "word": "Coworker",
+    "phonetic": "/ˌkəʊˈwɜː.kər/",
+    "meaning": "Đồng nghiệp cùng làm việc",
+    "example": "She organized a birthday lunch for her coworker.",
+    "example_vi": "Cô ấy đã tổ chức bữa trưa sinh nhật cho đồng nghiệp.",
+    "learned": false
+  },
+  {
+    "word": "Personnel",
+    "phonetic": "/ˌpɜː.sənˈel/",
+    "meaning": "Nhân sự, cán bộ nhân viên",
+    "example": "Only authorized personnel may access confidential HR files.",
+    "example_vi": "Chỉ nhân sự được ủy quyền mới được truy cập hồ sơ nhân sự mật.",
+    "learned": false
+  },
+  {
+    "word": "Workforce",
+    "phonetic": "/ˈwɜːk.fɔːs/",
+    "meaning": "Lực lượng lao động",
+    "example": "Our diverse workforce spans twelve nationalities.",
+    "example_vi": "Lực lượng lao động đa dạng của chúng tôi gồm mười hai quốc tịch.",
+    "learned": false
+  },
+  {
+    "word": "Headcount",
+    "phonetic": "/ˈhed.kaʊnt/",
+    "meaning": "Tổng biên chế nhân sự",
+    "example": "Department headcount will grow by fifteen percent this year.",
+    "example_vi": "Biên chế nhân sự của phòng sẽ tăng mười lăm phần trăm năm nay.",
+    "learned": false
+  },
+  {
+    "word": "Roster",
+    "phonetic": "/ˈrɒs.tər/",
+    "meaning": "Danh sách phân ca trực/làm việc",
+    "example": "The weekend shift roster is posted every Thursday afternoon.",
+    "example_vi": "Lịch phân ca cuối tuần được dán vào chiều thứ Năm hằng tuần.",
+    "learned": false
+  },
+  {
+    "word": "Shift",
+    "phonetic": "/ʃɪft/",
+    "meaning": "Ca làm việc",
+    "example": "Night shift technicians receive an extra hourly premium.",
+    "example_vi": "Kỹ thuật viên ca đêm nhận thêm phụ cấp theo giờ.",
+    "learned": false
+  },
+  {
+    "word": "Workload",
+    "phonetic": "/ˈwɜːk.ləʊd/",
+    "meaning": "Khối lượng công việc",
+    "example": "Hiring two assistants helped balance the team's workload.",
+    "example_vi": "Tuyển thêm hai trợ lý giúp cân bằng khối lượng công việc của nhóm.",
+    "learned": false
+  },
+  {
+    "word": "Delegate",
+    "phonetic": "/ˈdel.ɪ.ɡeɪt/",
+    "meaning": "Ủy quyền, phân công việc",
+    "example": "Managers delegate routine checks so they can focus on strategy.",
+    "example_vi": "Quản lý phân công việc kiểm tra thường ngày để tập trung vào chiến lược.",
+    "learned": false
+  },
+  {
+    "word": "Supervise",
+    "phonetic": "/ˈsuː.pə.vaɪz/",
+    "meaning": "Giám sát, phụ trách quản lý",
+    "example": "She will supervise a team of eight customer care specialists.",
+    "example_vi": "Cô ấy sẽ quản lý một nhóm tám chuyên viên chăm sóc khách hàng.",
+    "learned": false
+  },
+  {
+    "word": "Leadership",
+    "phonetic": "/ˈliː.də.ʃɪp/",
+    "meaning": "Năng lực lãnh đạo",
+    "example": "Strong leadership kept morale high during the office move.",
+    "example_vi": "Khả năng lãnh đạo vững vàng giữ tinh thần cả đội cao trong đợt chuyển văn phòng.",
+    "learned": false
+  },
+  {
+    "word": "Salary",
+    "phonetic": "/ˈsæl.ər.i/",
+    "meaning": "Lương cố định hằng tháng/năm",
+    "example": "The role offers a competitive starting salary and annual reviews.",
+    "example_vi": "Vị trí này có mức lương khởi điểm cạnh tranh và xét tăng lương hằng năm.",
+    "learned": false
+  },
+  {
+    "word": "Wage",
+    "phonetic": "/weɪdʒ/",
+    "meaning": "Tiền công (theo giờ/tuần)",
+    "example": "Part-time retail staff are paid an hourly wage every two weeks.",
+    "example_vi": "Nhân viên bán lẻ bán thời gian được trả lương theo giờ mỗi hai tuần.",
+    "learned": false
+  },
+  {
+    "word": "Payroll",
+    "phonetic": "/ˈpeɪ.rəʊl/",
+    "meaning": "Bảng lương, hệ thống trả lương",
+    "example": "Direct deposit payroll is processed on the last Friday of the month.",
+    "example_vi": "Lương chuyển khoản trực tiếp được xử lý vào thứ Sáu cuối tháng.",
+    "learned": false
+  },
+  {
+    "word": "Paycheck",
+    "phonetic": "/ˈpeɪ.tʃek/",
+    "meaning": "Kỳ lương / phiếu lương",
+    "example": "Employees can view their digital paycheck stub online.",
+    "example_vi": "Nhân viên có thể xem phiếu lương điện tử trực tuyến.",
+    "learned": false
+  },
+  {
+    "word": "Payslip",
+    "phonetic": "/ˈpeɪ.slɪp/",
+    "meaning": "Phiếu chi tiết lương",
+    "example": "Your monthly payslip shows tax deductions and overtime pay.",
+    "example_vi": "Phiếu lương hằng tháng thể hiện các khoản khấu trừ thuế và lương làm thêm.",
+    "learned": false
+  },
+  {
+    "word": "Compensation",
+    "phonetic": "/ˌkɒm.penˈseɪ.ʃən/",
+    "meaning": "Gói đãi ngộ (lương, thưởng, phúc lợi)",
+    "example": "Total compensation includes base pay, bonuses, and health cover.",
+    "example_vi": "Tổng gói đãi ngộ bao gồm lương cơ bản, thưởng và bảo hiểm y tế.",
+    "learned": false
+  },
+  {
+    "word": "Remuneration",
+    "phonetic": "/rɪˌmjuː.nəˈreɪ.ʃən/",
+    "meaning": "Thù lao, chế độ trả công",
+    "example": "Senior executives receive performance-linked remuneration.",
+    "example_vi": "Lãnh đạo cấp cao nhận chế độ thù lao gắn liền hiệu suất.",
+    "learned": false
+  },
+  {
+    "word": "Raise",
+    "phonetic": "/reɪz/",
+    "meaning": "Đợt tăng lương",
+    "example": "High-performing staff received a five percent annual raise.",
+    "example_vi": "Nhân viên có hiệu suất cao nhận mức tăng lương năm phần trăm hằng năm.",
+    "learned": false
+  },
+  {
+    "word": "Increment",
+    "phonetic": "/ˈɪŋ.krə.mənt/",
+    "meaning": "Mức tăng lương định kỳ",
+    "example": "Salary increments are announced every January.",
+    "example_vi": "Các bậc tăng lương định kỳ được công bố vào mỗi tháng Một.",
+    "learned": false
+  },
+  {
+    "word": "Bonus",
+    "phonetic": "/ˈbəʊ.nəs/",
+    "meaning": "Tiền thưởng",
+    "example": "Every employee received a year-end performance bonus.",
+    "example_vi": "Mỗi nhân viên nhận được tiền thưởng hiệu suất cuối năm.",
+    "learned": false
+  },
+  {
+    "word": "Incentive",
+    "phonetic": "/ɪnˈsen.tɪv/",
+    "meaning": "Thưởng khích lệ thành tích",
+    "example": "Quarterly sales incentives motivate the entire commercial team.",
+    "example_vi": "Thưởng khích lệ doanh số hằng quý tạo động lực cho cả đội kinh doanh.",
+    "learned": false
+  },
+  {
+    "word": "Allowance",
+    "phonetic": "/əˈlaʊ.əns/",
+    "meaning": "Khoản phụ cấp (đi lại, ăn trưa)",
+    "example": "Staff receive a monthly commuter allowance for public transit.",
+    "example_vi": "Nhân viên được nhận phụ cấp đi lại hằng tháng cho giao thông công cộng.",
+    "learned": false
+  },
+  {
+    "word": "Stipend",
+    "phonetic": "/ˈstaɪ.pend/",
+    "meaning": "Khoản trợ cấp cố định",
+    "example": "Remote workers get a one-time stipend for home office desks.",
+    "example_vi": "Nhân viên từ xa nhận khoản trợ cấp một lần để mua bàn làm việc tại nhà.",
+    "learned": false
+  },
+  {
+    "word": "Overtime",
+    "phonetic": "/ˈəʊ.və.taɪm/",
+    "meaning": "Làm thêm giờ, lương tăng ca",
+    "example": "Approved weekend overtime is paid at one and a half times the base rate.",
+    "example_vi": "Làm thêm giờ cuối tuần được duyệt sẽ trả gấp rưỡi mức lương cơ bản.",
+    "learned": false
+  },
+  {
+    "word": "Deduction",
+    "phonetic": "/dɪˈdʌk.ʃən/",
+    "meaning": "Khoản khấu trừ (thuế, bảo hiểm)",
+    "example": "Check your statement to confirm health insurance deductions.",
+    "example_vi": "Kiểm tra bảng kê để xác nhận các khoản khấu trừ bảo hiểm y tế.",
+    "learned": false
+  },
+  {
+    "word": "Withholding",
+    "phonetic": "/wɪðˈhəʊl.dɪŋ/",
+    "meaning": "Thuế khấu trừ tại nguồn",
+    "example": "HR updates income tax withholding forms each fiscal year.",
+    "example_vi": "Phòng nhân sự cập nhật tờ khai khấu trừ thuế thu nhập mỗi năm tài chính.",
+    "learned": false
+  },
+  {
+    "word": "Reimbursement",
+    "phonetic": "/ˌriː.ɪmˈbɜːs.mənt/",
+    "meaning": "Khoản hoàn trả công tác phí",
+    "example": "Submit hotel receipts within ten days for prompt reimbursement.",
+    "example_vi": "Nộp hóa đơn khách sạn trong vòng mười ngày để được hoàn phí nhanh.",
+    "learned": false
+  },
+  {
+    "word": "Benefit",
+    "phonetic": "/ˈben.ɪ.fɪt/",
+    "meaning": "Phúc lợi nhân viên",
+    "example": "Comprehensive dental coverage is a popular company benefit.",
+    "example_vi": "Bảo hiểm nha khoa toàn diện là phúc lợi được nhân viên yêu thích.",
+    "learned": false
+  },
+  {
+    "word": "Perk",
+    "phonetic": "/pɜːk/",
+    "meaning": "Đặc quyền đãi ngộ thêm",
+    "example": "Free gym access and healthy snacks are welcome office perks.",
+    "example_vi": "Phòng tập miễn phí và đồ ăn nhẹ lành mạnh là những đãi ngộ văn phòng tuyệt vời.",
+    "learned": false
+  },
+  {
+    "word": "Insurance",
+    "phonetic": "/ɪnˈʃʊə.rəns/",
+    "meaning": "Bảo hiểm (y tế, xã hội, nhân thọ)",
+    "example": "Health insurance begins on the first day of the following month.",
+    "example_vi": "Bảo hiểm y tế bắt đầu có hiệu lực từ ngày đầu tháng kế tiếp.",
+    "learned": false
+  },
+  {
+    "word": "Pension",
+    "phonetic": "/ˈpen.ʃən/",
+    "meaning": "Quỹ hưu trí, lương hưu",
+    "example": "The company matches employee contributions to the pension plan.",
+    "example_vi": "Công ty đóng góp đối ứng cùng nhân viên vào quỹ hưu trí.",
+    "learned": false
+  },
+  {
+    "word": "Retirement",
+    "phonetic": "/rɪˈtaɪə.mənt/",
+    "meaning": "Nghỉ hưu, chế độ hưu trí",
+    "example": "Financial advisors host annual retirement planning sessions.",
+    "example_vi": "Cố vấn tài chính tổ chức các buổi lập kế hoạch hưu trí hằng năm.",
+    "learned": false
+  },
+  {
+    "word": "Equity",
+    "phonetic": "/ˈek.wɪ.ti/",
+    "meaning": "Cổ phần nhân viên / công bằng đãi ngộ",
+    "example": "Early startup staff often receive stock equity alongside salary.",
+    "example_vi": "Nhân viên đầu tiên của công ty khởi nghiệp thường nhận cổ phần cùng tiền lương.",
+    "learned": false
+  },
+  {
+    "word": "Leave",
+    "phonetic": "/liːv/",
+    "meaning": "Nghỉ phép",
+    "example": "Submit your annual leave request two weeks in advance.",
+    "example_vi": "Hãy gửi đơn xin nghỉ phép năm trước hai tuần.",
+    "learned": false
+  },
+  {
+    "word": "Vacation",
+    "phonetic": "/veɪˈkeɪ.ʃən/",
+    "meaning": "Kỳ nghỉ phép năm",
+    "example": "Unused vacation days can be carried over until March.",
+    "example_vi": "Số ngày nghỉ phép chưa dùng có thể chuyển sang đến tháng Ba.",
+    "learned": false
+  },
+  {
+    "word": "Sick leave",
+    "phonetic": "/ˈsɪk liːv/",
+    "meaning": "Nghỉ ốm có lương",
+    "example": "A doctor's note is required for sick leave exceeding three days.",
+    "example_vi": "Cần có giấy xác nhận của bác sĩ khi nghỉ ốm quá ba ngày.",
+    "learned": false
+  },
+  {
+    "word": "Maternity leave",
+    "phonetic": "/məˈtɜː.nə.ti liːv/",
+    "meaning": "Nghỉ thai sản",
+    "example": "The company provides six months of paid maternity leave.",
+    "example_vi": "Công ty hỗ trợ sáu tháng nghỉ thai sản hưởng nguyên lương.",
+    "learned": false
+  },
+  {
+    "word": "Paternity leave",
+    "phonetic": "/pəˈtɜː.nə.ti liːv/",
+    "meaning": "Nghỉ phép dành cho bố khi vợ sinh",
+    "example": "New fathers are entitled to four weeks of paid paternity leave.",
+    "example_vi": "Các ông bố mới sinh con được hưởng bốn tuần nghỉ phép có lương.",
+    "learned": false
+  },
+  {
+    "word": "Sabbatical",
+    "phonetic": "/səˈbæt.ɪ.kəl/",
+    "meaning": "Kỳ nghỉ dài hạn để tái tạo năng lượng",
+    "example": "After seven years, staff may apply for a one-month sabbatical.",
+    "example_vi": "Sau bảy năm, nhân viên có thể đăng ký kỳ nghỉ dài hạn một tháng.",
+    "learned": false
+  },
+  {
+    "word": "Unpaid",
+    "phonetic": "/ˌʌnˈpeɪd/",
+    "meaning": "Không hưởng lương",
+    "example": "Employees may request unpaid leave for personal study.",
+    "example_vi": "Nhân viên có thể xin nghỉ không lương để học tập cá nhân.",
+    "learned": false
+  },
+  {
+    "word": "Entitled",
+    "phonetic": "/ɪnˈtaɪ.təld/",
+    "meaning": "Có quyền được hưởng",
+    "example": "All permanent workers are entitled to public holiday pay.",
+    "example_vi": "Mọi nhân viên chính thức đều có quyền hưởng lương ngày lễ.",
+    "learned": false
+  },
+  {
+    "word": "Accrue",
+    "phonetic": "/əˈkruː/",
+    "meaning": "Tích lũy dần (ngày phép, quyền lợi)",
+    "example": "Staff accrue one and a half vacation days each month.",
+    "example_vi": "Nhân viên tích lũy một ngày rưỡi nghỉ phép mỗi tháng.",
+    "learned": false
+  },
+  {
+    "word": "Wellness",
+    "phonetic": "/ˈwel.nəs/",
+    "meaning": "Chăm sóc sức khỏe thể chất & tinh thần",
+    "example": "Our wellness program offers free yoga classes every Thursday.",
+    "example_vi": "Chương trình chăm sóc sức khỏe có lớp yoga miễn phí mỗi thứ Năm.",
+    "learned": false
+  },
+  {
+    "word": "Childcare",
+    "phonetic": "/ˈtʃaɪld.keər/",
+    "meaning": "Hỗ trợ trông trẻ cho nhân viên",
+    "example": "On-site childcare makes returning to work easier for parents.",
+    "example_vi": "Dịch vụ trông trẻ tại công ty giúp phụ huynh quay lại làm việc dễ dàng hơn.",
+    "learned": false
+  },
+  {
+    "word": "Subsidy",
+    "phonetic": "/ˈsʌb.sɪ.di/",
+    "meaning": "Khoản trợ giá từ công ty",
+    "example": "The cafeteria offers a fifty percent meal subsidy for staff.",
+    "example_vi": "Nhà ăn công ty trợ giá năm mươi phần trăm bữa ăn cho nhân viên.",
+    "learned": false
+  },
+  {
+    "word": "Attendance",
+    "phonetic": "/əˈten.dəns/",
+    "meaning": "Chuyên cần, việc đi làm đầy đủ",
+    "example": "Consistent attendance is essential for smooth customer support.",
+    "example_vi": "Sự chuyên cần ổn định rất cần thiết để hỗ trợ khách hàng trôi chảy.",
+    "learned": false
+  },
+  {
+    "word": "Punctual",
+    "phonetic": "/ˈpʌŋk.tʃu.əl/",
+    "meaning": "Đúng giờ",
+    "example": "Being punctual for client meetings shows professionalism.",
+    "example_vi": "Đi làm và họp khách hàng đúng giờ thể hiện sự chuyên nghiệp.",
+    "learned": false
+  },
+  {
+    "word": "Absence",
+    "phonetic": "/ˈæb.səns/",
+    "meaning": "Sự vắng mặt",
+    "example": "Please log every planned absence on the team calendar.",
+    "example_vi": "Vui lòng ghi nhận mọi lịch nghỉ dự kiến trên lịch chung của nhóm.",
+    "learned": false
+  },
+  {
+    "word": "Absenteeism",
+    "phonetic": "/ˌæb.sənˈtiː.ɪ.zəm/",
+    "meaning": "Tình trạng nghỉ việc vắng mặt kéo dài",
+    "example": "Flexible schedules helped reduce absenteeism by twenty percent.",
+    "example_vi": "Lịch làm linh hoạt giúp giảm tình trạng vắng mặt tới hai mươi phần trăm.",
+    "learned": false
+  },
+  {
+    "word": "Timesheet",
+    "phonetic": "/ˈtaɪm.ʃiːt/",
+    "meaning": "Bảng chấm công giờ làm",
+    "example": "Contractors must approve their weekly timesheet by Friday noon.",
+    "example_vi": "Nhân sự hợp đồng phải xác nhận bảng chấm công tuần trước trưa thứ Sáu.",
+    "learned": false
+  },
+  {
+    "word": "Clock in",
+    "phonetic": "/klɒk ɪn/",
+    "meaning": "Chấm công vào ca",
+    "example": "Store staff clock in using their employee badge at the entrance.",
+    "example_vi": "Nhân viên cửa hàng chấm công vào ca bằng thẻ nhân viên ở lối vào.",
+    "learned": false
+  },
+  {
+    "word": "Flexible",
+    "phonetic": "/ˈflek.sə.bəl/",
+    "meaning": "Linh hoạt (giờ giấc, hình thức làm)",
+    "example": "Flexible start times help commuters avoid rush-hour traffic.",
+    "example_vi": "Giờ bắt đầu linh hoạt giúp nhân viên tránh kẹt xe giờ cao điểm.",
+    "learned": false
+  },
+  {
+    "word": "Hybrid",
+    "phonetic": "/ˈhaɪ.brɪd/",
+    "meaning": "Làm việc kết hợp (văn phòng & từ xa)",
+    "example": "Our hybrid policy requires three office days each week.",
+    "example_vi": "Chính sách làm việc kết hợp yêu cầu ba ngày lên văn phòng mỗi tuần.",
+    "learned": false
+  },
+  {
+    "word": "Remote",
+    "phonetic": "/rɪˈməʊt/",
+    "meaning": "Làm việc từ xa",
+    "example": "Several software teams operate on a fully remote schedule.",
+    "example_vi": "Một số nhóm phần mềm vận hành theo lịch làm việc từ xa hoàn toàn.",
+    "learned": false
+  },
+  {
+    "word": "Commute",
+    "phonetic": "/kəˈmjuːt/",
+    "meaning": "Di chuyển đi làm hằng ngày",
+    "example": "Working from home twice a week saves hours of commute time.",
+    "example_vi": "Làm việc tại nhà hai ngày mỗi tuần tiết kiệm nhiều giờ đi lại.",
+    "learned": false
+  },
+  {
+    "word": "Policy",
+    "phonetic": "/ˈpɒl.ə.si/",
+    "meaning": "Chính sách, quy định công ty",
+    "example": "HR updated the travel expense policy for international trips.",
+    "example_vi": "Phòng nhân sự đã cập nhật chính sách chi phí cho các chuyến công tác nước ngoài.",
+    "learned": false
+  },
+  {
+    "word": "Regulation",
+    "phonetic": "/ˌreɡ.jəˈleɪ.ʃən/",
+    "meaning": "Quy chế, quy định pháp lý",
+    "example": "All factories must comply with national labor regulations.",
+    "example_vi": "Mọi nhà máy phải tuân thủ quy định lao động quốc gia.",
+    "learned": false
+  },
+  {
+    "word": "Compliance",
+    "phonetic": "/kəmˈplaɪ.əns/",
+    "meaning": "Sự tuân thủ quy định",
+    "example": "Annual ethics courses ensure full workplace compliance.",
+    "example_vi": "Các khóa học đạo đức hằng năm đảm bảo tuân thủ đầy đủ tại nơi làm việc.",
+    "learned": false
+  },
+  {
+    "word": "Conduct",
+    "phonetic": "/ˈkɒn.dʌkt/",
+    "meaning": "Quy tắc ứng xử, tác phong",
+    "example": "Our code of conduct promotes respect across every team.",
+    "example_vi": "Bộ quy tắc ứng xử thúc đẩy sự tôn trọng ở mọi nhóm làm việc.",
+    "learned": false
+  },
+  {
+    "word": "Confidentiality",
+    "phonetic": "/ˌkɒn.fɪ.den.ʃiˈæl.ə.ti/",
+    "meaning": "Tính bảo mật thông tin",
+    "example": "Payroll specialists sign a strict confidentiality agreement.",
+    "example_vi": "Chuyên viên tính lương ký thỏa thuận bảo mật nghiêm ngặt.",
+    "learned": false
+  },
+  {
+    "word": "Dress code",
+    "phonetic": "/ˈdres kəʊd/",
+    "meaning": "Quy định trang phục công sở",
+    "example": "The office follows a smart-casual dress code from Monday to Thursday.",
+    "example_vi": "Văn phòng áp dụng trang phục lịch sự thoải mái từ thứ Hai đến thứ Năm.",
+    "learned": false
+  },
+  {
+    "word": "Safety",
+    "phonetic": "/ˈseɪf.ti/",
+    "meaning": "An toàn lao động",
+    "example": "Protective helmets are mandatory in all safety zones.",
+    "example_vi": "Mũ bảo hộ là bắt buộc tại mọi khu vực an toàn lao động.",
+    "learned": false
+  },
+  {
+    "word": "Ergonomic",
+    "phonetic": "/ˌɜː.ɡəˈnɒm.ɪk/",
+    "meaning": "Công thái học (bảo vệ tư thế làm việc)",
+    "example": "Every desk comes with an ergonomic chair and monitor stand.",
+    "example_vi": "Mỗi bàn làm việc đều có ghế công thái học và giá đỡ màn hình.",
+    "learned": false
+  },
+  {
+    "word": "Appraisal",
+    "phonetic": "/əˈpreɪ.zəl/",
+    "meaning": "Đánh giá hiệu suất làm việc",
+    "example": "Annual performance appraisals take place in November.",
+    "example_vi": "Đợt đánh giá hiệu suất hằng năm diễn ra vào tháng Mười một.",
+    "learned": false
+  },
+  {
+    "word": "Review",
+    "phonetic": "/rɪˈvjuː/",
+    "meaning": "Đánh giá định kỳ nhân viên",
+    "example": "Mid-year reviews help staff set clear career goals.",
+    "example_vi": "Đánh giá giữa năm giúp nhân viên đặt mục tiêu nghề nghiệp rõ ràng.",
+    "learned": false
+  },
+  {
+    "word": "Performance",
+    "phonetic": "/pəˈfɔː.məns/",
+    "meaning": "Hiệu suất, thành tích công việc",
+    "example": "Consistent performance earned the team a quarterly award.",
+    "example_vi": "Hiệu suất ổn định giúp cả nhóm giành giải thưởng quý.",
+    "learned": false
+  },
+  {
+    "word": "Productivity",
+    "phonetic": "/ˌprɒd.ʌkˈtɪv.ə.ti/",
+    "meaning": "Năng suất lao động",
+    "example": "Quiet focus zones noticeably raised office productivity.",
+    "example_vi": "Các khu vực tập trung yên tĩnh đã nâng cao rõ rệt năng suất văn phòng.",
+    "learned": false
+  },
+  {
+    "word": "Objective",
+    "phonetic": "/əbˈdʒek.tɪv/",
+    "meaning": "Mục tiêu công việc cụ thể",
+    "example": "Agree on three measurable objectives with your manager.",
+    "example_vi": "Hãy thống nhất ba mục tiêu có thể đo lường cùng quản lý của bạn.",
+    "learned": false
+  },
+  {
+    "word": "Milestone",
+    "phonetic": "/ˈmaɪl.stəʊn/",
+    "meaning": "Cột mốc hoàn thành quan trọng",
+    "example": "Completing the audit ahead of schedule was a major milestone.",
+    "example_vi": "Hoàn thành kiểm toán trước tiến độ là một cột mốc lớn.",
+    "learned": false
+  },
+  {
+    "word": "Feedback",
+    "phonetic": "/ˈfiːd.bæk/",
+    "meaning": "Nhận xét, góp ý công việc",
+    "example": "Constructive feedback helps junior staff grow faster.",
+    "example_vi": "Góp ý mang tính xây dựng giúp nhân viên mới tiến bộ nhanh hơn.",
+    "learned": false
+  },
+  {
+    "word": "Recognition",
+    "phonetic": "/ˌrek.əɡˈnɪʃ.ən/",
+    "meaning": "Sự ghi nhận đóng góp",
+    "example": "Public recognition during town halls boosts employee pride.",
+    "example_vi": "Sự ghi nhận công khai trong buổi họp toàn công ty nâng cao niềm tự hào nhân viên.",
+    "learned": false
+  },
+  {
+    "word": "Award",
+    "phonetic": "/əˈwɔːd/",
+    "meaning": "Giải thưởng vinh danh nhân viên",
+    "example": "She won the employee-of-the-year award for client service.",
+    "example_vi": "Cô ấy giành giải nhân viên xuất sắc của năm về chăm sóc khách hàng.",
+    "learned": false
+  },
+  {
+    "word": "Accountability",
+    "phonetic": "/əˌkaʊn.təˈbɪl.ə.ti/",
+    "meaning": "Tinh thần chịu trách nhiệm",
+    "example": "Clear task ownership encourages strong accountability.",
+    "example_vi": "Phân rõ người phụ trách thúc đẩy tinh thần chịu trách nhiệm cao.",
+    "learned": false
+  },
+  {
+    "word": "Initiative",
+    "phonetic": "/ɪˈnɪʃ.ə.tɪv/",
+    "meaning": "Tính chủ động, sáng kiến",
+    "example": "Managers appreciate staff who show initiative on tough projects.",
+    "example_vi": "Quản lý đánh giá cao nhân viên chủ động trong các dự án khó.",
+    "learned": false
+  },
+  {
+    "word": "Dedication",
+    "phonetic": "/ˌded.ɪˈkeɪ.ʃən/",
+    "meaning": "Sự tận tâm, cống hiến",
+    "example": "Thank you for your dedication throughout the busy quarter.",
+    "example_vi": "Cảm ơn sự tận tâm của bạn trong suốt quý bận rộn.",
+    "learned": false
+  },
+  {
+    "word": "Discipline",
+    "phonetic": "/ˈdɪs.ə.plɪn/",
+    "meaning": "Kỷ luật lao động",
+    "example": "Fair workplace discipline protects a healthy team culture.",
+    "example_vi": "Kỷ luật công bằng bảo vệ văn hóa làm việc lành mạnh.",
+    "learned": false
+  },
+  {
+    "word": "Warning",
+    "phonetic": "/ˈwɔː.nɪŋ/",
+    "meaning": "Cảnh cáo, nhắc nhở kỷ luật",
+    "example": "Repeated safety violations result in a written warning.",
+    "example_vi": "Vi phạm an toàn lặp lại sẽ dẫn tới cảnh cáo bằng văn bản.",
+    "learned": false
+  },
+  {
+    "word": "Grievance",
+    "phonetic": "/ˈɡriː.vəns/",
+    "meaning": "Khiếu nại nội bộ của nhân viên",
+    "example": "HR handles every workplace grievance privately and fairly.",
+    "example_vi": "Phòng nhân sự xử lý mọi khiếu nại nội bộ kín đáo và công bằng.",
+    "learned": false
+  },
+  {
+    "word": "Mediation",
+    "phonetic": "/ˌmiː.diˈeɪ.ʃən/",
+    "meaning": "Hòa giải tranh chấp nội bộ",
+    "example": "Neutral mediation helped resolve the scheduling disagreement.",
+    "example_vi": "Hòa giải trung lập đã giúp giải quyết bất đồng về lịch làm việc.",
+    "learned": false
+  },
+  {
+    "word": "Equality",
+    "phonetic": "/iˈkwɒl.ə.ti/",
+    "meaning": "Sự bình đẳng tại nơi làm việc",
+    "example": "Our hiring standards uphold equal opportunity and equality.",
+    "example_vi": "Tiêu chuẩn tuyển dụng của chúng tôi đề cao cơ hội công bằng và bình đẳng.",
+    "learned": false
+  },
+  {
+    "word": "Diversity",
+    "phonetic": "/daɪˈvɜː.sə.ti/",
+    "meaning": "Sự đa dạng nhân sự",
+    "example": "Workplace diversity brings fresh ideas and wider perspectives.",
+    "example_vi": "Sự đa dạng nhân sự mang lại ý tưởng mới và góc nhìn rộng mở hơn.",
+    "learned": false
+  },
+  {
+    "word": "Inclusion",
+    "phonetic": "/ɪnˈkluː.ʒən/",
+    "meaning": "Sự hòa nhập, tôn trọng mọi cá nhân",
+    "example": "Our inclusion council organizes cultural exchange lunches.",
+    "example_vi": "Hội đồng hòa nhập tổ chức các bữa trưa giao lưu văn hóa.",
+    "learned": false
+  },
+  {
+    "word": "Culture",
+    "phonetic": "/ˈkʌl.tʃər/",
+    "meaning": "Văn hóa doanh nghiệp",
+    "example": "An open, supportive culture makes people excited to work here.",
+    "example_vi": "Văn hóa cởi mở, hỗ trợ khiến mọi người hào hứng khi làm việc tại đây.",
+    "learned": false
+  },
+  {
+    "word": "Morale",
+    "phonetic": "/məˈrɑːl/",
+    "meaning": "Tinh thần làm việc của tập thể",
+    "example": "Team outings and clear praise keep staff morale high.",
+    "example_vi": "Hoạt động dã ngoại nhóm và lời khen kịp thời giữ tinh thần nhân viên luôn cao.",
+    "learned": false
+  },
+  {
+    "word": "Engagement",
+    "phonetic": "/ɪnˈɡeɪdʒ.mənt/",
+    "meaning": "Mức độ gắn kết của nhân viên",
+    "example": "Annual pulse surveys measure employee engagement across branches.",
+    "example_vi": "Khảo sát nhanh hằng năm đo lường mức độ gắn kết nhân viên ở các chi nhánh.",
+    "learned": false
+  },
+  {
+    "word": "Satisfaction",
+    "phonetic": "/ˌsæt.ɪsˈfæk.ʃən/",
+    "meaning": "Sự hài lòng trong công việc",
+    "example": "Fair workloads strongly influence job satisfaction.",
+    "example_vi": "Khối lượng công việc hợp lý ảnh hưởng mạnh đến sự hài lòng trong công việc.",
+    "learned": false
+  },
+  {
+    "word": "Work-life balance",
+    "phonetic": "/ˌwɜːk.laɪf ˈbæl.əns/",
+    "meaning": "Cân bằng công việc và cuộc sống",
+    "example": "No-email weekends help protect healthy work-life balance.",
+    "example_vi": "Cuối tuần không gửi email giúp bảo vệ sự cân bằng công việc và cuộc sống.",
+    "learned": false
+  },
+  {
+    "word": "Burnout",
+    "phonetic": "/ˈbɜːn.aʊt/",
+    "meaning": "Kiệt sức vì áp lực công việc",
+    "example": "Taking regular breaks prevents burnout during peak seasons.",
+    "example_vi": "Nghỉ ngơi đều đặn giúp ngăn ngừa kiệt sức trong mùa cao điểm.",
+    "learned": false
+  },
+  {
+    "word": "Retention",
+    "phonetic": "/rɪˈten.ʃən/",
+    "meaning": "Khả năng giữ chân nhân sự",
+    "example": "Strong career mentorship improved employee retention this year.",
+    "example_vi": "Chương trình cố vấn nghề nghiệp tốt đã cải thiện tỷ lệ giữ chân nhân sự năm nay.",
+    "learned": false
+  },
+  {
+    "word": "Turnover",
+    "phonetic": "/ˈtɜːn.əʊ.vər/",
+    "meaning": "Tỷ lệ biến động / nghỉ việc nhân sự",
+    "example": "Better pay and training cut staff turnover in half.",
+    "example_vi": "Mức lương và đào tạo tốt hơn đã giảm một nửa tỷ lệ nghỉ việc.",
+    "learned": false
+  },
+  {
+    "word": "Union",
+    "phonetic": "/ˈjuː.njən/",
+    "meaning": "Công đoàn lao động",
+    "example": "Management met with union representatives to renew benefits.",
+    "example_vi": "Ban lãnh đạo gặp đại diện công đoàn để gia hạn các chế độ phúc lợi.",
+    "learned": false
+  },
+  {
+    "word": "Negotiate",
+    "phonetic": "/nɪˈɡəʊ.ʃi.eɪt/",
+    "meaning": "Thương lượng (lương, điều khoản)",
+    "example": "Candidates may politely negotiate starting salary after receiving an offer.",
+    "example_vi": "Ứng viên có thể lịch sự thương lượng lương khởi điểm sau khi nhận thư mời.",
+    "learned": false
+  },
+  {
+    "word": "Resign",
+    "phonetic": "/rɪˈzaɪn/",
+    "meaning": "Từ chức, xin nghỉ việc",
+    "example": "He decided to resign to pursue a master's degree abroad.",
+    "example_vi": "Anh ấy quyết định nghỉ việc để theo học thạc sĩ ở nước ngoài.",
+    "learned": false
+  },
+  {
+    "word": "Resignation",
+    "phonetic": "/ˌrez.ɪɡˈneɪ.ʃən/",
+    "meaning": "Đơn xin thôi việc",
+    "example": "She submitted her resignation letter with one month's notice.",
+    "example_vi": "Cô ấy nộp đơn xin thôi việc với thời gian báo trước một tháng.",
+    "learned": false
+  },
+  {
+    "word": "Notice",
+    "phonetic": "/ˈnəʊ.tɪs/",
+    "meaning": "Thời gian báo trước khi nghỉ",
+    "example": "Standard contracts require thirty days' written notice.",
+    "example_vi": "Hợp đồng tiêu chuẩn yêu cầu báo trước bằng văn bản ba mươi ngày.",
+    "learned": false
+  },
+  {
+    "word": "Retire",
+    "phonetic": "/rɪˈtaɪər/",
+    "meaning": "Nghỉ hưu",
+    "example": "Our chief accountant will retire after thirty years of service.",
+    "example_vi": "Kế toán trưởng của chúng tôi sẽ nghỉ hưu sau ba mươi năm cống hiến.",
+    "learned": false
+  },
+  {
+    "word": "Layoff",
+    "phonetic": "/ˈleɪ.ɒf/",
+    "meaning": "Đợt cắt giảm nhân sự",
+    "example": "The firm avoided layoffs by moving staff to growing teams.",
+    "example_vi": "Công ty đã tránh cắt giảm nhân sự bằng cách điều chuyển sang các nhóm đang mở rộng.",
+    "learned": false
+  },
+  {
+    "word": "Downsize",
+    "phonetic": "/ˈdaʊn.saɪz/",
+    "meaning": "Thu hẹp quy mô nhân sự",
+    "example": "Some legacy divisions had to downsize during restructuring.",
+    "example_vi": "Một số bộ phận cũ buộc phải thu hẹp quy mô khi tái cấu trúc.",
+    "learned": false
+  },
+  {
+    "word": "Redundancy",
+    "phonetic": "/rɪˈdʌn.dən.si/",
+    "meaning": "Tinh giản biên chế do dôi dư",
+    "example": "Affected workers received generous redundancy support.",
+    "example_vi": "Nhân viên bị ảnh hưởng nhận được gói hỗ trợ tinh giản hào phóng.",
+    "learned": false
+  },
+  {
+    "word": "Severance",
+    "phonetic": "/ˈsev.ər.əns/",
+    "meaning": "Trợ cấp thôi việc",
+    "example": "Departing employees received three months of severance pay.",
+    "example_vi": "Nhân viên rời đi nhận ba tháng tiền trợ cấp thôi việc.",
+    "learned": false
+  },
+  {
+    "word": "Terminate",
+    "phonetic": "/ˈtɜː.mɪ.neɪt/",
+    "meaning": "Chấm dứt hợp đồng lao động",
+    "example": "Either party may terminate the contract according to labor law.",
+    "example_vi": "Một trong hai bên có thể chấm dứt hợp đồng theo luật lao động.",
+    "learned": false
+  },
+  {
+    "word": "Dismissal",
+    "phonetic": "/dɪsˈmɪs.əl/",
+    "meaning": "Sự sa thải",
+    "example": "Gross misconduct can lead to immediate dismissal.",
+    "example_vi": "Hành vi sai phạm nghiêm trọng có thể dẫn tới sa thải ngay lập tức.",
+    "learned": false
+  },
+  {
+    "word": "Handover",
+    "phonetic": "/ˈhændˌəʊ.vər/",
+    "meaning": "Bàn giao công việc trước khi nghỉ",
+    "example": "Prepare clear handover notes before your final day.",
+    "example_vi": "Hãy chuẩn bị ghi chú bàn giao rõ ràng trước ngày làm việc cuối cùng.",
+    "learned": false
+  },
+  {
+    "word": "Exit interview",
+    "phonetic": "/ˈek.sɪt ˌɪn.tə.vjuː/",
+    "meaning": "Phỏng vấn nghỉ việc",
+    "example": "HR conducts an exit interview to learn how to improve the workplace.",
+    "example_vi": "Phòng nhân sự thực hiện phỏng vấn nghỉ việc để biết cách cải thiện môi trường làm việc.",
+    "learned": false
+  },
+  {
+    "word": "Offboarding",
+    "phonetic": "/ˈɒf.bɔː.dɪŋ/",
+    "meaning": "Quy trình hoàn tất thủ tục nghỉ việc",
+    "example": "The offboarding checklist covers badge return and final payroll.",
+    "example_vi": "Danh mục thủ tục nghỉ việc gồm trả thẻ nhân viên và thanh toán kỳ lương cuối.",
+    "learned": false
+  }
+]

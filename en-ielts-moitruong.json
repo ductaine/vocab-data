@@ -1,0 +1,1602 @@
+[
+  {
+    "word": "Climate",
+    "phonetic": "/ˈklaɪ.mət/",
+    "meaning": "Khí hậu",
+    "example": "Global climate patterns have shifted noticeably over recent decades.",
+    "example_vi": "Các kiểu khí hậu toàn cầu đã thay đổi rõ rệt trong những thập kỷ gần đây.",
+    "learned": false
+  },
+  {
+    "word": "Atmosphere",
+    "phonetic": "/ˈæt.məs.fɪər/",
+    "meaning": "Khí quyển",
+    "example": "Excess carbon builds up in the upper atmosphere and traps heat.",
+    "example_vi": "Lượng carbon dư thừa tích tụ trong tầng khí quyển trên và giữ nhiệt.",
+    "learned": false
+  },
+  {
+    "word": "Greenhouse",
+    "phonetic": "/ˈɡriːn.haʊs/",
+    "meaning": "Hiệu ứng nhà kính",
+    "example": "Reducing greenhouse gases is vital to slowing global warming.",
+    "example_vi": "Giảm khí nhà kính là điều sống còn để làm chậm hiện tượng nóng lên toàn cầu.",
+    "learned": false
+  },
+  {
+    "word": "Emission",
+    "phonetic": "/ɪˈmɪʃ.ən/",
+    "meaning": "Khí thải",
+    "example": "Strict factory standards cut industrial emissions by thirty percent.",
+    "example_vi": "Tiêu chuẩn nhà máy nghiêm ngặt giúp cắt giảm ba mươi phần trăm khí thải công nghiệp.",
+    "learned": false
+  },
+  {
+    "word": "Carbon footprint",
+    "phonetic": "/ˌkɑː.bən ˈfʊt.prɪnt/",
+    "meaning": "Dấu chân carbon (lượng phát thải)",
+    "example": "Taking public trains significantly lowers your personal carbon footprint.",
+    "example_vi": "Đi tàu công cộng giúp giảm đáng kể dấu chân carbon cá nhân của bạn.",
+    "learned": false
+  },
+  {
+    "word": "Pollution",
+    "phonetic": "/pəˈluː.ʃən/",
+    "meaning": "Sự ô nhiễm",
+    "example": "Air pollution in megacities harms respiratory health.",
+    "example_vi": "Ô nhiễm không khí ở các siêu đô thị gây hại cho sức khỏe hô hấp.",
+    "learned": false
+  },
+  {
+    "word": "Pollutant",
+    "phonetic": "/pəˈluː.tənt/",
+    "meaning": "Chất gây ô nhiễm",
+    "example": "Modern filters capture fine pollutants before exhaust leaves the chimney.",
+    "example_vi": "Bộ lọc hiện đại giữ lại các chất ô nhiễm mịn trước khi khí thoát ra ống khói.",
+    "learned": false
+  },
+  {
+    "word": "Contaminate",
+    "phonetic": "/kənˈtæm.ɪ.neɪt/",
+    "meaning": "Làm nhiễm bẩn, gây ô nhiễm nguồn nước/đất",
+    "example": "Chemical leaks can contaminate underground drinking water.",
+    "example_vi": "Rò rỉ hóa chất có thể làm ô nhiễm nguồn nước uống ngầm.",
+    "learned": false
+  },
+  {
+    "word": "Toxic",
+    "phonetic": "/ˈtɒk.sɪk/",
+    "meaning": "Độc hại",
+    "example": "Safe disposal centers keep toxic batteries out of landfills.",
+    "example_vi": "Các điểm thu gom an toàn giữ pin độc hại không bị chôn lấp ra bãi rác.",
+    "learned": false
+  },
+  {
+    "word": "Smog",
+    "phonetic": "/smɒɡ/",
+    "meaning": "Sương mù khói bụi ô nhiễm",
+    "example": "Heavy traffic often creates thick winter smog over the valley.",
+    "example_vi": "Giao thông đông đúc thường tạo lớp sương khói dày vào mùa đông trên thung lũng.",
+    "learned": false
+  },
+  {
+    "word": "Ozone",
+    "phonetic": "/ˈəʊ.zəʊn/",
+    "meaning": "Tầng ô-zôn",
+    "example": "International treaties helped the protective ozone layer recover.",
+    "example_vi": "Các hiệp ước quốc tế đã giúp tầng ô-zôn bảo vệ phục hồi.",
+    "learned": false
+  },
+  {
+    "word": "Glacier",
+    "phonetic": "/ˈɡlæs.i.ər/",
+    "meaning": "Sông băng",
+    "example": "Mountain glaciers are retreating faster than scientists predicted.",
+    "example_vi": "Các sông băng trên núi đang tan nhanh hơn dự đoán của giới khoa học.",
+    "learned": false
+  },
+  {
+    "word": "Ice cap",
+    "phonetic": "/ˈaɪs kæp/",
+    "meaning": "Chỏm băng vùng cực",
+    "example": "Melting polar ice caps contribute directly to rising oceans.",
+    "example_vi": "Chỏm băng vùng cực tan chảy góp phần trực tiếp làm mực nước biển dâng.",
+    "learned": false
+  },
+  {
+    "word": "Sea level",
+    "phonetic": "/ˈsiː ˌlev.əl/",
+    "meaning": "Mực nước biển",
+    "example": "Coastal cities are building barriers to prepare for higher sea levels.",
+    "example_vi": "Các thành phố ven biển đang xây đê chắn để ứng phó mực nước biển dâng.",
+    "learned": false
+  },
+  {
+    "word": "Drought",
+    "phonetic": "/draʊt/",
+    "meaning": "Hạn hán kéo dài",
+    "example": "A severe summer drought reduced grain harvests across the plains.",
+    "example_vi": "Đợt hạn hán nghiêm trọng mùa hè làm giảm sản lượng ngũ cốc khắp đồng bằng.",
+    "learned": false
+  },
+  {
+    "word": "Flood",
+    "phonetic": "/flʌd/",
+    "meaning": "Lũ lụt",
+    "example": "Wetlands absorb heavy rainfall and protect towns from floods.",
+    "example_vi": "Đất ngập nước hấp thụ mưa lớn và bảo vệ thị trấn khỏi lũ lụt.",
+    "learned": false
+  },
+  {
+    "word": "Wildfire",
+    "phonetic": "/ˈwaɪld.faɪər/",
+    "meaning": "Cháy rừng",
+    "example": "Dry winds and extreme heat increase the risk of wildfires.",
+    "example_vi": "Gió khô và nắng nóng cực đoan làm tăng nguy cơ cháy rừng.",
+    "learned": false
+  },
+  {
+    "word": "Heatwave",
+    "phonetic": "/ˈhiːt.weɪv/",
+    "meaning": "Đợt nắng nóng gay gắt",
+    "example": "Urban tree shade cools sidewalks during a summer heatwave.",
+    "example_vi": "Bóng cây đô thị làm mát vỉa hè trong đợt nắng nóng mùa hè.",
+    "learned": false
+  },
+  {
+    "word": "Hurricane",
+    "phonetic": "/ˈhʌr.ɪ.kən/",
+    "meaning": "Bão lớn nhiệt đới",
+    "example": "Warmer ocean temperatures can intensify coastal hurricanes.",
+    "example_vi": "Nhiệt độ đại dương ấm hơn có thể làm tăng cường độ các cơn bão ven biển.",
+    "learned": false
+  },
+  {
+    "word": "Erosion",
+    "phonetic": "/ɪˈrəʊ.ʒən/",
+    "meaning": "Sự xói mòn (đất, bờ biển)",
+    "example": "Planting mangroves slows coastal erosion along sandy beaches.",
+    "example_vi": "Trồng rừng ngập mặn làm chậm xói mòn bờ biển dọc các bãi cát.",
+    "learned": false
+  },
+  {
+    "word": "Desertification",
+    "phonetic": "/dɪˌzɜː.tɪ.fɪˈkeɪ.ʃən/",
+    "meaning": "Sa mạc hóa",
+    "example": "Overgrazing accelerates soil degradation and desertification.",
+    "example_vi": "Chăn thả quá mức đẩy nhanh suy thoái đất và sa mạc hóa.",
+    "learned": false
+  },
+  {
+    "word": "Deforestation",
+    "phonetic": "/diːˌfɒr.ɪˈsteɪ.ʃən/",
+    "meaning": "Nạn phá rừng",
+    "example": "Satellite tracking helps authorities curb illegal deforestation.",
+    "example_vi": "Theo dõi vệ tinh giúp cơ quan chức năng ngăn chặn nạn phá rừng trái phép.",
+    "learned": false
+  },
+  {
+    "word": "Reforestation",
+    "phonetic": "/ˌriː.fɒr.ɪˈsteɪ.ʃən/",
+    "meaning": "Trồng lại rừng",
+    "example": "Community reforestation projects planted two million native saplings.",
+    "example_vi": "Các dự án trồng lại rừng cộng đồng đã trồng hai triệu cây bản địa.",
+    "learned": false
+  },
+  {
+    "word": "Acid rain",
+    "phonetic": "/ˌæs.ɪd ˈreɪn/",
+    "meaning": "Mưa axit",
+    "example": "Cleaner coal plants dramatically reduced acid rain in Europe.",
+    "example_vi": "Nhà máy nhiệt điện sạch hơn đã giảm đáng kể mưa axit ở châu Âu.",
+    "learned": false
+  },
+  {
+    "word": "Microplastic",
+    "phonetic": "/ˌmaɪ.krəʊˈplæs.tɪk/",
+    "meaning": "Vi nhựa",
+    "example": "Researchers detected tiny microplastics in deep-sea fish.",
+    "example_vi": "Các nhà nghiên cứu phát hiện hạt vi nhựa siêu nhỏ trong cá biển sâu.",
+    "learned": false
+  },
+  {
+    "word": "Exhaust",
+    "phonetic": "/ɪɡˈzɔːst/",
+    "meaning": "Khí thải động cơ xe",
+    "example": "Electric buses eliminate diesel exhaust on downtown streets.",
+    "example_vi": "Xe buýt điện loại bỏ khí thải dầu diesel trên các tuyến phố trung tâm.",
+    "learned": false
+  },
+  {
+    "word": "Fossil fuel",
+    "phonetic": "/ˈfɒs.əl ˌfjʊəl/",
+    "meaning": "Nhiên liệu hóa thạch",
+    "example": "Transitioning away from fossil fuels requires vast grid investment.",
+    "example_vi": "Chuyển dịch khỏi nhiên liệu hóa thạch đòi hỏi đầu tư lớn vào lưới điện.",
+    "learned": false
+  },
+  {
+    "word": "Methane",
+    "phonetic": "/ˈmiː.θeɪn/",
+    "meaning": "Khí mê-tan",
+    "example": "Capturing landfill methane turns waste gas into useful electricity.",
+    "example_vi": "Thu hồi khí mê-tan bãi rác biến khí thải thành điện năng hữu ích.",
+    "learned": false
+  },
+  {
+    "word": "Mitigate",
+    "phonetic": "/ˈmɪt.ɪ.ɡeɪt/",
+    "meaning": "Giảm nhẹ tác động xấu",
+    "example": "Green roofs help mitigate urban heat island temperatures.",
+    "example_vi": "Mái nhà xanh giúp giảm nhẹ nhiệt độ hiệu ứng đảo nhiệt đô thị.",
+    "learned": false
+  },
+  {
+    "word": "Alleviate",
+    "phonetic": "/əˈliː.vi.eɪt/",
+    "meaning": "Làm dịu bớt, giảm bớt",
+    "example": "Drip irrigation helps alleviate water shortages in arid regions.",
+    "example_vi": "Tưới nhỏ giọt giúp giảm bớt tình trạng thiếu nước ở vùng khô hạn.",
+    "learned": false
+  },
+  {
+    "word": "Exacerbate",
+    "phonetic": "/ɪɡˈzæs.ə.beɪt/",
+    "meaning": "Làm trầm trọng thêm",
+    "example": "Unplanned urban sprawl can exacerbate traffic congestion and smog.",
+    "example_vi": "Đô thị hóa thiếu quy hoạch có thể làm trầm trọng thêm ùn tắc và khói bụi.",
+    "learned": false
+  },
+  {
+    "word": "Degrade",
+    "phonetic": "/dɪˈɡreɪd/",
+    "meaning": "Làm suy thoái (đất, môi trường)",
+    "example": "Excessive chemical fertilizers gradually degrade fertile farmland.",
+    "example_vi": "Lạm dụng phân bón hóa học dần làm suy thoái đất nông nghiệp màu mỡ.",
+    "learned": false
+  },
+  {
+    "word": "Deplete",
+    "phonetic": "/dɪˈpliːt/",
+    "meaning": "Làm cạn kiệt tài nguyên",
+    "example": "Overfishing can quickly deplete coastal fish stocks.",
+    "example_vi": "Đánh bắt quá mức có thể nhanh chóng làm cạn kiệt nguồn cá ven bờ.",
+    "learned": false
+  },
+  {
+    "word": "Irreversible",
+    "phonetic": "/ˌɪr.ɪˈvɜː.sə.bəl/",
+    "meaning": "Không thể đảo ngược",
+    "example": "Scientists warn against crossing irreversible ecological tipping points.",
+    "example_vi": "Các nhà khoa học cảnh báo không vượt qua ngưỡng sinh thái không thể đảo ngược.",
+    "learned": false
+  },
+  {
+    "word": "Catastrophe",
+    "phonetic": "/kəˈtæs.trə.fi/",
+    "meaning": "Thảm họa thiên nhiên/môi trường",
+    "example": "Early warning satellites save lives before a natural catastrophe strikes.",
+    "example_vi": "Vệ tinh cảnh báo sớm cứu sống nhiều người trước khi thảm họa xảy ra.",
+    "learned": false
+  },
+  {
+    "word": "Ecosystem",
+    "phonetic": "/ˈiː.kəʊ.sɪs.təm/",
+    "meaning": "Hệ sinh thái",
+    "example": "Every insect and plant plays a vital role in a forest ecosystem.",
+    "example_vi": "Mỗi loài côn trùng và thực vật đều giữ vai trò thiết yếu trong hệ sinh thái rừng.",
+    "learned": false
+  },
+  {
+    "word": "Biodiversity",
+    "phonetic": "/ˌbaɪ.əʊ.daɪˈvɜː.sə.ti/",
+    "meaning": "Đa dạng sinh học",
+    "example": "Protected national parks preserve rich tropical biodiversity.",
+    "example_vi": "Các vườn quốc gia được bảo vệ gìn giữ đa dạng sinh học nhiệt đới phong phú.",
+    "learned": false
+  },
+  {
+    "word": "Habitat",
+    "phonetic": "/ˈhæb.ɪ.tæt/",
+    "meaning": "Môi trường sống tự nhiên",
+    "example": "Highway wildlife bridges reconnect fragmented animal habitats.",
+    "example_vi": "Cầu vượt động vật qua đường cao tốc nối lại các sinh cảnh bị chia cắt.",
+    "learned": false
+  },
+  {
+    "word": "Species",
+    "phonetic": "/ˈspiː.ʃiːz/",
+    "meaning": "Loài sinh vật",
+    "example": "Biologists discovered three rare frog species in the highland valley.",
+    "example_vi": "Các nhà sinh học phát hiện ba loài ếch quý hiếm ở thung lũng cao nguyên.",
+    "learned": false
+  },
+  {
+    "word": "Endangered",
+    "phonetic": "/ɪnˈdeɪn.dʒəd/",
+    "meaning": "Có nguy cơ tuyệt chủng",
+    "example": "Strict patrols protect endangered sea turtles during nesting season.",
+    "example_vi": "Tuần tra nghiêm ngặt bảo vệ rùa biển quý hiếm trong mùa sinh sản.",
+    "learned": false
+  },
+  {
+    "word": "Extinction",
+    "phonetic": "/ɪkˈstɪŋk.ʃən/",
+    "meaning": "Sự tuyệt chủng",
+    "example": "Habitat loss remains the leading driver of wildlife extinction.",
+    "example_vi": "Mất môi trường sống vẫn là nguyên nhân hàng đầu dẫn tới tuyệt chủng.",
+    "learned": false
+  },
+  {
+    "word": "Conservation",
+    "phonetic": "/ˌkɒn.səˈveɪ.ʃən/",
+    "meaning": "Công tác bảo tồn thiên nhiên",
+    "example": "Marine conservation zones allow coral reefs to regenerate naturally.",
+    "example_vi": "Khu bảo tồn biển giúp các rạn san hô tái sinh tự nhiên.",
+    "learned": false
+  },
+  {
+    "word": "Preserve",
+    "phonetic": "/prɪˈzɜːv/",
+    "meaning": "Bảo tồn, giữ gìn nguyên vẹn",
+    "example": "Local communities work together to preserve ancient pine forests.",
+    "example_vi": "Cộng đồng địa phương chung tay bảo tồn những cánh rừng thông cổ thụ.",
+    "learned": false
+  },
+  {
+    "word": "Sanctuary",
+    "phonetic": "/ˈsæŋk.tʃu.ər.i/",
+    "meaning": "Khu bảo tồn động vật hoang dã",
+    "example": "Migratory birds rest in the coastal wetland sanctuary every autumn.",
+    "example_vi": "Chim di cư dừng chân tại khu bảo tồn đất ngập nước ven biển mỗi mùa thu.",
+    "learned": false
+  },
+  {
+    "word": "Reserve",
+    "phonetic": "/rɪˈzɜːv/",
+    "meaning": "Khu dự trữ sinh quyển / thiên nhiên",
+    "example": "Visitors must stay on marked trails inside the nature reserve.",
+    "example_vi": "Du khách phải đi đúng lối mòn đánh dấu trong khu bảo tồn thiên nhiên.",
+    "learned": false
+  },
+  {
+    "word": "Wildlife",
+    "phonetic": "/ˈwaɪld.laɪf/",
+    "meaning": "Động vật hoang dã",
+    "example": "Night cameras capture rare footage of mountain wildlife.",
+    "example_vi": "Máy quay ban đêm ghi lại thước phim hiếm về động vật hoang dã vùng núi.",
+    "learned": false
+  },
+  {
+    "word": "Flora",
+    "phonetic": "/ˈflɔː.rə/",
+    "meaning": "Hệ thực vật",
+    "example": "Botanists cataloged native alpine flora across the mountain range.",
+    "example_vi": "Các nhà thực vật học lập danh mục hệ thực vật bản địa vùng núi cao.",
+    "learned": false
+  },
+  {
+    "word": "Fauna",
+    "phonetic": "/ˈfɔː.nə/",
+    "meaning": "Hệ động vật",
+    "example": "Island isolation produced unique fauna found nowhere else.",
+    "example_vi": "Sự tách biệt của hòn đảo tạo nên hệ động vật độc đáo không nơi nào có.",
+    "learned": false
+  },
+  {
+    "word": "Coral reef",
+    "phonetic": "/ˈkɒr.əl riːf/",
+    "meaning": "Rạn san hô",
+    "example": "Healthy coral reefs shelter a quarter of all marine life.",
+    "example_vi": "Rạn san hô khỏe mạnh che chở một phần tư tổng số sinh vật biển.",
+    "learned": false
+  },
+  {
+    "word": "Wetland",
+    "phonetic": "/ˈwet.lənd/",
+    "meaning": "Vùng đất ngập nước",
+    "example": "Restoring coastal wetlands naturally filters polluted runoff.",
+    "example_vi": "Khôi phục đất ngập nước ven biển giúp lọc tự nhiên dòng nước chảy tràn ô nhiễm.",
+    "learned": false
+  },
+  {
+    "word": "Rainforest",
+    "phonetic": "/ˈreɪn.fɒr.ɪst/",
+    "meaning": "Rừng mưa nhiệt đới",
+    "example": "Tropical rainforests store enormous amounts of atmospheric carbon.",
+    "example_vi": "Rừng mưa nhiệt đới lưu trữ lượng carbon khí quyển khổng lồ.",
+    "learned": false
+  },
+  {
+    "word": "Canopy",
+    "phonetic": "/ˈkæn.ə.pi/",
+    "meaning": "Tán rừng",
+    "example": "Rare orchids grow high in the sunlit rainforest canopy.",
+    "example_vi": "Những loài lan quý hiếm mọc cao trên tầng tán rừng ngập nắng.",
+    "learned": false
+  },
+  {
+    "word": "Pollinator",
+    "phonetic": "/ˈpɒl.ɪ.neɪ.tər/",
+    "meaning": "Loài thụ phấn (ong, bướm)",
+    "example": "Wildflower meadows provide essential food for bees and other pollinators.",
+    "example_vi": "Đồng cỏ hoa dại cung cấp nguồn thức ăn thiết yếu cho ong và các loài thụ phấn.",
+    "learned": false
+  },
+  {
+    "word": "Predator",
+    "phonetic": "/ˈpred.ə.tər/",
+    "meaning": "Động vật săn mồi",
+    "example": "Top predators help keep herbivore populations in healthy balance.",
+    "example_vi": "Động vật săn mồi đầu bảng giúp giữ quần thể thú ăn cỏ ở trạng thái cân bằng.",
+    "learned": false
+  },
+  {
+    "word": "Prey",
+    "phonetic": "/preɪ/",
+    "meaning": "Con mồi",
+    "example": "Camouflage allows small lizards to hide from circling birds of prey.",
+    "example_vi": "Khả năng ngụy trang giúp thằn lằn nhỏ ẩn nấp khỏi chim săn mồi.",
+    "learned": false
+  },
+  {
+    "word": "Migration",
+    "phonetic": "/maɪˈɡreɪ.ʃən/",
+    "meaning": "Sự di cư của động vật",
+    "example": "Light pollution can confuse birds during nighttime migration.",
+    "example_vi": "Ô nhiễm ánh sáng có thể làm chim mất phương hướng khi di cư ban đêm.",
+    "learned": false
+  },
+  {
+    "word": "Invasive",
+    "phonetic": "/ɪnˈveɪ.sɪv/",
+    "meaning": "Xâm lấn (loài ngoại lai xâm lấn)",
+    "example": "Invasive aquatic weeds quickly crowd out native river plants.",
+    "example_vi": "Cỏ thủy sinh xâm lấn nhanh chóng lấn át thực vật sông bản địa.",
+    "learned": false
+  },
+  {
+    "word": "Native",
+    "phonetic": "/ˈneɪ.tɪv/",
+    "meaning": "Bản địa, tự nhiên tại vùng",
+    "example": "Planting native shrubs requires far less watering in summer.",
+    "example_vi": "Trồng cây bụi bản địa cần ít nước tưới hơn nhiều vào mùa hè.",
+    "learned": false
+  },
+  {
+    "word": "Poaching",
+    "phonetic": "/ˈpəʊ.tʃɪŋ/",
+    "meaning": "Nạn săn bắt trộm",
+    "example": "Drone patrols have sharply reduced illegal ivory poaching.",
+    "example_vi": "Tuần tra bằng thiết bị bay không người lái đã giảm mạnh nạn săn trộm ngà voi.",
+    "learned": false
+  },
+  {
+    "word": "Captivity",
+    "phonetic": "/kæpˈtɪv.ə.ti/",
+    "meaning": "Môi trường nuôi nhốt bảo tồn",
+    "example": "Rare cranes bred in captivity were safely released into the wild.",
+    "example_vi": "Sếu quý hiếm nhân giống trong khu bảo tồn đã được thả an toàn về tự nhiên.",
+    "learned": false
+  },
+  {
+    "word": "Reintroduce",
+    "phonetic": "/ˌriː.ɪn.trəˈdjuːs/",
+    "meaning": "Tái thả về tự nhiên",
+    "example": "Ecologists plan to reintroduce beavers to restore stream wetlands.",
+    "example_vi": "Các nhà sinh thái dự định tái thả hải ly để khôi phục vùng ngập nước ven suối.",
+    "learned": false
+  },
+  {
+    "word": "Watershed",
+    "phonetic": "/ˈwɔː.tə.ʃed/",
+    "meaning": "Lưu vực sông / nguồn nước",
+    "example": "Protecting forested hillsides keeps the entire watershed clean.",
+    "example_vi": "Bảo vệ sườn đồi có rừng giữ cho cả lưu vực nguồn nước sạch sẽ.",
+    "learned": false
+  },
+  {
+    "word": "Aquifer",
+    "phonetic": "/ˈæk.wɪ.fər/",
+    "meaning": "Tầng chứa nước ngầm",
+    "example": "Excessive pumping lowers underground aquifers faster than rain refills them.",
+    "example_vi": "Bơm hút quá mức làm cạn tầng nước ngầm nhanh hơn tốc độ mưa bổ sung.",
+    "learned": false
+  },
+  {
+    "word": "Fertile",
+    "phonetic": "/ˈfɜː.taɪl/",
+    "meaning": "Màu mỡ (đất đai)",
+    "example": "Crop rotation keeps agricultural topsoil rich and fertile.",
+    "example_vi": "Luân canh cây trồng giữ lớp đất mặt nông nghiệp giàu dinh dưỡng và màu mỡ.",
+    "learned": false
+  },
+  {
+    "word": "Organic",
+    "phonetic": "/ɔːˈɡæn.ɪk/",
+    "meaning": "Hữu cơ (nông nghiệp sạch)",
+    "example": "Organic farming avoids synthetic pesticides and protects soil life.",
+    "example_vi": "Nông nghiệp hữu cơ tránh thuốc trừ sâu tổng hợp và bảo vệ sinh vật đất.",
+    "learned": false
+  },
+  {
+    "word": "Pesticide",
+    "phonetic": "/ˈpes.tɪ.saɪd/",
+    "meaning": "Thuốc trừ sâu",
+    "example": "Biological pest control helps farmers cut pesticide use.",
+    "example_vi": "Kiểm soát sâu hại sinh học giúp nông dân giảm dùng thuốc trừ sâu.",
+    "learned": false
+  },
+  {
+    "word": "Overfishing",
+    "phonetic": "/ˌəʊ.vəˈfɪʃ.ɪŋ/",
+    "meaning": "Đánh bắt cá quá mức",
+    "example": "Seasonal fishing quotas prevent overfishing and protect ocean stocks.",
+    "example_vi": "Hạn ngạch đánh bắt theo mùa ngăn đánh bắt quá mức và bảo vệ nguồn lợi biển.",
+    "learned": false
+  },
+  {
+    "word": "Marine",
+    "phonetic": "/məˈriːn/",
+    "meaning": "Thuộc đại dương, biển",
+    "example": "Cleaner shipping fuels reduce sulfur harm to marine organisms.",
+    "example_vi": "Nhiên liệu tàu biển sạch hơn giảm tác hại lưu huỳnh tới sinh vật biển.",
+    "learned": false
+  },
+  {
+    "word": "Terrestrial",
+    "phonetic": "/təˈres.tri.əl/",
+    "meaning": "Trên cạn (sinh vật, hệ sinh thái)",
+    "example": "Both marine and terrestrial habitats face warming pressures.",
+    "example_vi": "Cả sinh cảnh biển lẫn trên cạn đều đối mặt áp lực nóng lên.",
+    "learned": false
+  },
+  {
+    "word": "Symbiosis",
+    "phonetic": "/ˌsɪm.baɪˈəʊ.sɪs/",
+    "meaning": "Mối quan hệ cộng sinh",
+    "example": "Coral polyps and microscopic algae live in close symbiosis.",
+    "example_vi": "San hô và tảo vi sinh sống trong mối quan hệ cộng sinh chặt chẽ.",
+    "learned": false
+  },
+  {
+    "word": "Renewable",
+    "phonetic": "/rɪˈnjuː.ə.bəl/",
+    "meaning": "Có thể tái tạo (năng lượng)",
+    "example": "Wind and solar are now the cheapest renewable power sources.",
+    "example_vi": "Điện gió và mặt trời hiện là nguồn năng lượng tái tạo rẻ nhất.",
+    "learned": false
+  },
+  {
+    "word": "Sustainable",
+    "phonetic": "/səˈsteɪ.nə.bəl/",
+    "meaning": "Bền vững",
+    "example": "Cities are investing in sustainable public transit networks.",
+    "example_vi": "Các thành phố đang đầu tư vào mạng lưới giao thông công cộng bền vững.",
+    "learned": false
+  },
+  {
+    "word": "Sustainability",
+    "phonetic": "/səˌsteɪ.nəˈbɪl.ə.ti/",
+    "meaning": "Tính bền vững",
+    "example": "Corporate sustainability reports track energy use and waste reduction.",
+    "example_vi": "Báo cáo bền vững doanh nghiệp theo dõi mức dùng năng lượng và giảm rác thải.",
+    "learned": false
+  },
+  {
+    "word": "Solar",
+    "phonetic": "/ˈsəʊ.lər/",
+    "meaning": "Năng lượng mặt trời",
+    "example": "Rooftop solar panels lower household electricity bills every summer.",
+    "example_vi": "Tấm pin mặt trời áp mái giảm hóa đơn điện gia đình mỗi mùa hè.",
+    "learned": false
+  },
+  {
+    "word": "Turbine",
+    "phonetic": "/ˈtɜː.baɪn/",
+    "meaning": "Tua-bin (điện gió, thủy điện)",
+    "example": "Offshore wind turbines power hundreds of thousands of homes.",
+    "example_vi": "Tua-bin gió ngoài khơi cấp điện cho hàng trăm nghìn hộ gia đình.",
+    "learned": false
+  },
+  {
+    "word": "Geothermal",
+    "phonetic": "/ˌdʒiː.əʊˈθɜː.məl/",
+    "meaning": "Địa nhiệt",
+    "example": "Iceland relies heavily on clean geothermal heating.",
+    "example_vi": "Iceland dựa rất nhiều vào hệ thống sưởi địa nhiệt sạch.",
+    "learned": false
+  },
+  {
+    "word": "Hydroelectric",
+    "phonetic": "/ˌhaɪ.drəʊ.ɪˈlek.trɪk/",
+    "meaning": "Thủy điện",
+    "example": "Hydroelectric dams provide steady electricity without burning coal.",
+    "example_vi": "Đập thủy điện cung cấp nguồn điện ổn định mà không đốt than.",
+    "learned": false
+  },
+  {
+    "word": "Biofuel",
+    "phonetic": "/ˈbaɪ.əʊ.fjʊəl/",
+    "meaning": "Nhiên liệu sinh học",
+    "example": "Airlines are testing sustainable biofuel made from agricultural waste.",
+    "example_vi": "Các hãng hàng không đang thử nghiệm nhiên liệu sinh học từ phụ phẩm nông nghiệp.",
+    "learned": false
+  },
+  {
+    "word": "Grid",
+    "phonetic": "/ɡrɪd/",
+    "meaning": "Lưới điện quốc gia",
+    "example": "Smart battery stations help balance the national power grid.",
+    "example_vi": "Các trạm pin thông minh giúp cân bằng lưới điện quốc gia.",
+    "learned": false
+  },
+  {
+    "word": "Efficiency",
+    "phonetic": "/ɪˈfɪʃ.ən.si/",
+    "meaning": "Hiệu suất sử dụng năng lượng",
+    "example": "Better wall insulation greatly improves home energy efficiency.",
+    "example_vi": "Cách nhiệt tường tốt hơn cải thiện đáng kể hiệu suất năng lượng ngôi nhà.",
+    "learned": false
+  },
+  {
+    "word": "Conserve",
+    "phonetic": "/kənˈsɜːv/",
+    "meaning": "Tiết kiệm, bảo vệ tài nguyên",
+    "example": "Low-flow faucets help households conserve thousands of liters yearly.",
+    "example_vi": "Vòi nước tiết kiệm giúp mỗi hộ giữ được hàng nghìn lít nước mỗi năm.",
+    "learned": false
+  },
+  {
+    "word": "Recycle",
+    "phonetic": "/ˌriːˈsaɪ.kəl/",
+    "meaning": "Tái chế",
+    "example": "Clear sorting bins make it easy to recycle paper and aluminum.",
+    "example_vi": "Thùng phân loại rõ ràng giúp tái chế giấy và nhôm dễ dàng.",
+    "learned": false
+  },
+  {
+    "word": "Recycling",
+    "phonetic": "/ˌriːˈsaɪ.klɪŋ/",
+    "meaning": "Hoạt động tái chế",
+    "example": "Municipal recycling rates doubled after curbside pickup began.",
+    "example_vi": "Tỷ lệ tái chế đô thị tăng gấp đôi sau khi triển khai thu gom tận nhà.",
+    "learned": false
+  },
+  {
+    "word": "Reuse",
+    "phonetic": "/ˌriːˈjuːz/",
+    "meaning": "Tái sử dụng",
+    "example": "Glass jars are durable enough to wash and reuse many times.",
+    "example_vi": "Lọ thủy tinh đủ bền để rửa sạch và tái sử dụng nhiều lần.",
+    "learned": false
+  },
+  {
+    "word": "Compost",
+    "phonetic": "/ˈkɒm.pɒst/",
+    "meaning": "Ủ phân hữu cơ",
+    "example": "Kitchen vegetable scraps make nutrient-rich garden compost.",
+    "example_vi": "Rau củ thừa trong bếp tạo nên phân ủ giàu dinh dưỡng cho vườn.",
+    "learned": false
+  },
+  {
+    "word": "Biodegradable",
+    "phonetic": "/ˌbaɪ.əʊ.dɪˈɡreɪ.də.bəl/",
+    "meaning": "Có thể phân hủy sinh học",
+    "example": "Cafes are switching to biodegradable cups made from plant starch.",
+    "example_vi": "Các quán cà phê đang chuyển sang cốc phân hủy sinh học từ tinh bột thực vật.",
+    "learned": false
+  },
+  {
+    "word": "Disposable",
+    "phonetic": "/dɪˈspəʊ.zə.bəl/",
+    "meaning": "Dùng một lần rồi bỏ",
+    "example": "Carrying a steel tumbler reduces disposable plastic cup waste.",
+    "example_vi": "Mang bình giữ nhiệt thép giúp giảm rác cốc nhựa dùng một lần.",
+    "learned": false
+  },
+  {
+    "word": "Landfill",
+    "phonetic": "/ˈlænd.fɪl/",
+    "meaning": "Bãi chôn lấp rác thải",
+    "example": "Food composting keeps organic waste out of city landfills.",
+    "example_vi": "Ủ rác thực phẩm giúp giảm rác hữu cơ đổ ra bãi chôn lấp thành phố.",
+    "learned": false
+  },
+  {
+    "word": "Incinerate",
+    "phonetic": "/ɪnˈsɪn.ə.reɪt/",
+    "meaning": "Đốt xử lý rác thải",
+    "example": "Modern plants safely incinerate non-recyclable waste to generate heat.",
+    "example_vi": "Nhà máy hiện đại đốt an toàn rác không thể tái chế để tạo nhiệt.",
+    "learned": false
+  },
+  {
+    "word": "Circular economy",
+    "phonetic": "/ˌsɜː.kjə.lər ɪˈkɒn.ə.mi/",
+    "meaning": "Kinh tế tuần hoàn",
+    "example": "A circular economy designs products to be repaired and recycled.",
+    "example_vi": "Kinh tế tuần hoàn thiết kế sản phẩm để có thể sửa chữa và tái chế.",
+    "learned": false
+  },
+  {
+    "word": "Zero-waste",
+    "phonetic": "/ˌzɪə.rəʊˈweɪst/",
+    "meaning": "Không rác thải",
+    "example": "Zero-waste grocery stores let shoppers refill their own containers.",
+    "example_vi": "Cửa hàng tạp hóa không rác thải cho phép khách mang hộp riêng đến đong.",
+    "learned": false
+  },
+  {
+    "word": "Carbon-neutral",
+    "phonetic": "/ˌkɑː.bənˈnjuː.trəl/",
+    "meaning": "Trung hòa carbon",
+    "example": "The logistics firm aims to become carbon-neutral by 2035.",
+    "example_vi": "Công ty vận tải đặt mục tiêu trung hòa carbon vào năm 2035.",
+    "learned": false
+  },
+  {
+    "word": "Offset",
+    "phonetic": "/ˈɒf.set/",
+    "meaning": "Bù đắp phát thải carbon",
+    "example": "Travelers can offset flight emissions by funding forest projects.",
+    "example_vi": "Hành khách có thể bù đắp khí thải chuyến bay bằng cách tài trợ trồng rừng.",
+    "learned": false
+  },
+  {
+    "word": "Decarbonize",
+    "phonetic": "/diːˈkɑː.bə.naɪz/",
+    "meaning": "Giảm/loại bỏ phát thải carbon",
+    "example": "Steelmakers are developing hydrogen furnaces to decarbonize production.",
+    "example_vi": "Các hãng thép phát triển lò hydro để khử carbon trong sản xuất.",
+    "learned": false
+  },
+  {
+    "word": "Electrify",
+    "phonetic": "/ɪˈlek.trɪ.faɪ/",
+    "meaning": "Điện khí hóa (giao thông, công nghiệp)",
+    "example": "Cities are working to electrify taxi fleets and delivery vans.",
+    "example_vi": "Các thành phố đang nỗ lực điện khí hóa đội taxi và xe giao hàng.",
+    "learned": false
+  },
+  {
+    "word": "Insulation",
+    "phonetic": "/ˌɪn.sjəˈleɪ.ʃən/",
+    "meaning": "Vật liệu cách nhiệt",
+    "example": "Roof insulation keeps indoor spaces cool without heavy air conditioning.",
+    "example_vi": "Cách nhiệt mái nhà giữ không gian mát mẻ mà không tốn nhiều điều hòa.",
+    "learned": false
+  },
+  {
+    "word": "Desalination",
+    "phonetic": "/diːˌsæl.ɪˈneɪ.ʃən/",
+    "meaning": "Khử muối nước biển thành nước ngọt",
+    "example": "Solar-powered desalination plants supply fresh water to desert cities.",
+    "example_vi": "Nhà máy khử muối dùng điện mặt trời cung cấp nước ngọt cho thành phố sa mạc.",
+    "learned": false
+  },
+  {
+    "word": "Purification",
+    "phonetic": "/ˌpjʊə.rɪ.fɪˈkeɪ.ʃən/",
+    "meaning": "Quá trình lọc sạch (nước, không khí)",
+    "example": "Advanced membrane purification turns wastewater into safe irrigation water.",
+    "example_vi": "Công nghệ lọc màng tiên tiến biến nước thải thành nước tưới an toàn.",
+    "learned": false
+  },
+  {
+    "word": "Sewage",
+    "phonetic": "/ˈsuː.ɪdʒ/",
+    "meaning": "Nước thải sinh hoạt",
+    "example": "Upgraded sewage treatment plants prevent river contamination.",
+    "example_vi": "Nhà máy xử lý nước thải nâng cấp ngăn ngừa ô nhiễm sông ngòi.",
+    "learned": false
+  },
+  {
+    "word": "Runoff",
+    "phonetic": "/ˈrʌn.ɒf/",
+    "meaning": "Dòng chảy tràn (nước mưa, nông nghiệp)",
+    "example": "Permeable pavements absorb stormwater runoff and reduce street flooding.",
+    "example_vi": "Vỉa hè thấm nước hấp thụ nước mưa chảy tràn và giảm ngập đường phố.",
+    "learned": false
+  },
+  {
+    "word": "Scarcity",
+    "phonetic": "/ˈskeə.sə.ti/",
+    "meaning": "Sự khan hiếm (tài nguyên, nước)",
+    "example": "Water scarcity forces farmers to adopt smart moisture sensors.",
+    "example_vi": "Sự khan hiếm nước thúc đẩy nông dân áp dụng cảm biến độ ẩm thông minh.",
+    "learned": false
+  },
+  {
+    "word": "Finite",
+    "phonetic": "/ˈfaɪ.naɪt/",
+    "meaning": "Hữu hạn, có giới hạn",
+    "example": "Rare earth minerals are finite resources that must be recycled.",
+    "example_vi": "Đất hiếm là tài nguyên hữu hạn cần được tái chế cẩn thận.",
+    "learned": false
+  },
+  {
+    "word": "Eco-conscious",
+    "phonetic": "/ˌiː.kəʊˈkɒn.ʃəs/",
+    "meaning": "Có ý thức bảo vệ môi trường",
+    "example": "Eco-conscious consumers favor brands with transparent supply chains.",
+    "example_vi": "Người tiêu dùng có ý thức sinh thái chuộng thương hiệu có chuỗi cung ứng minh bạch.",
+    "learned": false
+  },
+  {
+    "word": "Greenwashing",
+    "phonetic": "/ˈɡriːn.wɒʃ.ɪŋ/",
+    "meaning": "Tẩy xanh (quảng cáo xanh giả tạo)",
+    "example": "Regulators fine companies caught making false greenwashing claims.",
+    "example_vi": "Cơ quan quản lý phạt các công ty đưa ra tuyên bố xanh giả tạo.",
+    "learned": false
+  },
+  {
+    "word": "Stewardship",
+    "phonetic": "/ˈstjuː.əd.ʃɪp/",
+    "meaning": "Trách nhiệm quản lý và gìn giữ môi trường",
+    "example": "Environmental stewardship means leaving a healthier planet for future generations.",
+    "example_vi": "Trách nhiệm gìn giữ môi trường nghĩa là để lại hành tinh khỏe mạnh cho thế hệ sau.",
+    "learned": false
+  },
+  {
+    "word": "Artificial intelligence",
+    "phonetic": "/ˌɑː.tɪ.fɪʃ.əl ɪnˈtel.ɪ.dʒəns/",
+    "meaning": "Trí tuệ nhân tạo (AI)",
+    "example": "Artificial intelligence helps doctors spot subtle signs on medical scans.",
+    "example_vi": "Trí tuệ nhân tạo giúp bác sĩ phát hiện dấu hiệu tinh vi trên phim chụp y tế.",
+    "learned": false
+  },
+  {
+    "word": "Machine learning",
+    "phonetic": "/məˌʃiːn ˈlɜː.nɪŋ/",
+    "meaning": "Học máy",
+    "example": "Machine learning models predict equipment failures before breakdowns occur.",
+    "example_vi": "Mô hình học máy dự đoán hỏng hóc thiết bị trước khi sự cố xảy ra.",
+    "learned": false
+  },
+  {
+    "word": "Algorithm",
+    "phonetic": "/ˈæl.ɡə.rɪ.ðəm/",
+    "meaning": "Thuật toán",
+    "example": "Navigation apps use an algorithm to find the fastest route.",
+    "example_vi": "Ứng dụng dẫn đường dùng thuật toán để tìm tuyến đường nhanh nhất.",
+    "learned": false
+  },
+  {
+    "word": "Automation",
+    "phonetic": "/ˌɔː.təˈmeɪ.ʃən/",
+    "meaning": "Tự động hóa",
+    "example": "Warehouse automation speeds up parcel sorting and cuts errors.",
+    "example_vi": "Tự động hóa nhà kho đẩy nhanh phân loại kiện hàng và giảm sai sót.",
+    "learned": false
+  },
+  {
+    "word": "Robotics",
+    "phonetic": "/rəʊˈbɒt.ɪks/",
+    "meaning": "Ngành công nghệ rô-bốt",
+    "example": "Advances in robotics assist surgeons with delicate operations.",
+    "example_vi": "Tiến bộ trong công nghệ rô-bốt hỗ trợ bác sĩ thực hiện các ca mổ tinh vi.",
+    "learned": false
+  },
+  {
+    "word": "Autonomous",
+    "phonetic": "/ɔːˈtɒn.ə.məs/",
+    "meaning": "Tự hành, tự động vận hành",
+    "example": "Autonomous delivery shuttles are being tested on university campuses.",
+    "example_vi": "Xe giao hàng tự hành đang được thử nghiệm trong khuôn viên đại học.",
+    "learned": false
+  },
+  {
+    "word": "Sensor",
+    "phonetic": "/ˈsen.sər/",
+    "meaning": "Cảm biến điện tử",
+    "example": "Smart streetlamps use motion sensors to dim when roads are empty.",
+    "example_vi": "Đèn đường thông minh dùng cảm biến chuyển động để giảm sáng khi đường vắng.",
+    "learned": false
+  },
+  {
+    "word": "Microchip",
+    "phonetic": "/ˈmaɪ.krəʊ.tʃɪp/",
+    "meaning": "Vi mạch, chip bán dẫn",
+    "example": "Every modern car relies on dozens of specialized microchips.",
+    "example_vi": "Mỗi chiếc ô tô hiện đại đều cần hàng chục vi mạch chuyên dụng.",
+    "learned": false
+  },
+  {
+    "word": "Semiconductor",
+    "phonetic": "/ˌsem.i.kənˈdʌk.tər/",
+    "meaning": "Chất bán dẫn / ngành bán dẫn",
+    "example": "Global demand for semiconductor chips has surged with cloud computing.",
+    "example_vi": "Nhu cầu chip bán dẫn toàn cầu tăng vọt cùng điện toán đám mây.",
+    "learned": false
+  },
+  {
+    "word": "Quantum",
+    "phonetic": "/ˈkwɒn.təm/",
+    "meaning": "Lượng tử (máy tính lượng tử)",
+    "example": "Quantum computing could accelerate new battery material discovery.",
+    "example_vi": "Điện toán lượng tử có thể đẩy nhanh việc tìm ra vật liệu pin mới.",
+    "learned": false
+  },
+  {
+    "word": "Cloud computing",
+    "phonetic": "/ˌklaʊd kəmˈpjuː.tɪŋ/",
+    "meaning": "Điện toán đám mây",
+    "example": "Cloud computing lets small teams access powerful servers on demand.",
+    "example_vi": "Điện toán đám mây cho phép nhóm nhỏ dùng máy chủ mạnh theo nhu cầu.",
+    "learned": false
+  },
+  {
+    "word": "Software",
+    "phonetic": "/ˈsɒft.weər/",
+    "meaning": "Phần mềm",
+    "example": "Regular software updates patch security flaws and improve speed.",
+    "example_vi": "Cập nhật phần mềm định kỳ giúp vá lỗ hổng bảo mật và tăng tốc độ.",
+    "learned": false
+  },
+  {
+    "word": "Hardware",
+    "phonetic": "/ˈhɑːd.weər/",
+    "meaning": "Phần cứng thiết bị",
+    "example": "Modular hardware makes laptops much easier to repair and upgrade.",
+    "example_vi": "Phần cứng dạng mô-đun giúp máy tính xách tay dễ sửa chữa và nâng cấp hơn.",
+    "learned": false
+  },
+  {
+    "word": "Interface",
+    "phonetic": "/ˈɪn.tə.feɪs/",
+    "meaning": "Giao diện người dùng",
+    "example": "A clean touch interface reduces training time for new operators.",
+    "example_vi": "Giao diện cảm ứng gọn gàng giảm thời gian đào tạo cho người vận hành mới.",
+    "learned": false
+  },
+  {
+    "word": "Platform",
+    "phonetic": "/ˈplæt.fɒm/",
+    "meaning": "Nền tảng công nghệ",
+    "example": "The digital platform connects local farmers directly with restaurants.",
+    "example_vi": "Nền tảng số kết nối trực tiếp nông dân địa phương với nhà hàng.",
+    "learned": false
+  },
+  {
+    "word": "Application",
+    "phonetic": "/ˌæp.lɪˈkeɪ.ʃən/",
+    "meaning": "Ứng dụng phần mềm",
+    "example": "Mobile banking applications simplify everyday bill payments.",
+    "example_vi": "Ứng dụng ngân hàng di động đơn giản hóa việc thanh toán hóa đơn hằng ngày.",
+    "learned": false
+  },
+  {
+    "word": "Algorithmic",
+    "phonetic": "/ˌæl.ɡəˈrɪð.mɪk/",
+    "meaning": "Thuộc thuật toán",
+    "example": "Researchers audit algorithmic systems to prevent unfair bias.",
+    "example_vi": "Các nhà nghiên cứu kiểm toán hệ thống thuật toán để ngăn thiên lệch.",
+    "learned": false
+  },
+  {
+    "word": "Neural network",
+    "phonetic": "/ˌnjʊə.rəl ˈnet.wɜːk/",
+    "meaning": "Mạng nơ-ron nhân tạo",
+    "example": "A neural network translates spoken sentences in real time.",
+    "example_vi": "Mạng nơ-ron nhân tạo dịch các câu nói theo thời gian thực.",
+    "learned": false
+  },
+  {
+    "word": "Chatbot",
+    "phonetic": "/ˈtʃæt.bɒt/",
+    "meaning": "Trợ lý hội thoại tự động",
+    "example": "A multilingual chatbot answers common travel questions around the clock.",
+    "example_vi": "Trợ lý hội thoại đa ngôn ngữ giải đáp câu hỏi du lịch phổ biến suốt ngày đêm.",
+    "learned": false
+  },
+  {
+    "word": "Virtual reality",
+    "phonetic": "/ˌvɜː.tʃu.əl riˈæl.ə.ti/",
+    "meaning": "Thực tế ảo (VR)",
+    "example": "Virtual reality lets architects walk clients through buildings before construction.",
+    "example_vi": "Thực tế ảo giúp kiến trúc sư dẫn khách tham quan công trình trước khi xây.",
+    "learned": false
+  },
+  {
+    "word": "Augmented reality",
+    "phonetic": "/ɔːɡˌmen.tɪd riˈæl.ə.ti/",
+    "meaning": "Thực tế tăng cường (AR)",
+    "example": "Augmented reality overlays repair instructions directly onto machinery.",
+    "example_vi": "Thực tế tăng cường hiển thị hướng dẫn sửa chữa trực tiếp lên máy móc.",
+    "learned": false
+  },
+  {
+    "word": "Wearable",
+    "phonetic": "/ˈweə.rə.bəl/",
+    "meaning": "Thiết bị công nghệ đeo được",
+    "example": "Wearable fitness trackers monitor heart rate and sleep quality.",
+    "example_vi": "Thiết bị đeo theo dõi sức khỏe giám sát nhịp tim và chất lượng giấc ngủ.",
+    "learned": false
+  },
+  {
+    "word": "Drone",
+    "phonetic": "/drəʊn/",
+    "meaning": "Thiết bị bay không người lái",
+    "example": "Agricultural drones map crop health across vast fields in minutes.",
+    "example_vi": "Thiết bị bay nông nghiệp lập bản đồ sức khỏe cây trồng trên đồng rộng trong vài phút.",
+    "learned": false
+  },
+  {
+    "word": "3D printing",
+    "phonetic": "/ˌθriː.diː ˈprɪn.tɪŋ/",
+    "meaning": "Công nghệ in 3D",
+    "example": "3D printing produces custom spare parts with minimal material waste.",
+    "example_vi": "Công nghệ in 3D tạo linh kiện thay thế theo yêu cầu với lượng phế liệu tối thiểu.",
+    "learned": false
+  },
+  {
+    "word": "Nanotechnology",
+    "phonetic": "/ˌnæn.əʊ.tekˈnɒl.ə.dʒi/",
+    "meaning": "Công nghệ na-nô",
+    "example": "Nanotechnology enables thinner solar films and faster water filters.",
+    "example_vi": "Công nghệ na-nô giúp tạo màng pin mặt trời mỏng hơn và bộ lọc nước nhanh hơn.",
+    "learned": false
+  },
+  {
+    "word": "Biotechnology",
+    "phonetic": "/ˌbaɪ.əʊ.tekˈnɒl.ə.dʒi/",
+    "meaning": "Công nghệ sinh học",
+    "example": "Biotechnology is helping develop drought-resistant wheat varieties.",
+    "example_vi": "Công nghệ sinh học giúp phát triển các giống lúa mì chịu hạn.",
+    "learned": false
+  },
+  {
+    "word": "Satellite",
+    "phonetic": "/ˈsæt.əl.aɪt/",
+    "meaning": "Vệ tinh nhân tạo",
+    "example": "Weather satellites track storm paths with remarkable accuracy.",
+    "example_vi": "Vệ tinh thời tiết theo dõi đường đi của bão với độ chính xác ấn tượng.",
+    "learned": false
+  },
+  {
+    "word": "Prototype",
+    "phonetic": "/ˈprəʊ.tə.taɪp/",
+    "meaning": "Nguyên mẫu công nghệ",
+    "example": "Engineers tested the electric ferry prototype on calm harbor waters.",
+    "example_vi": "Các kỹ sư thử nghiệm nguyên mẫu phà điện trên vùng nước cảng êm ả.",
+    "learned": false
+  },
+  {
+    "word": "Upgrade",
+    "phonetic": "/ʌpˈɡreɪd/",
+    "meaning": "Nâng cấp hệ thống/thiết bị",
+    "example": "An energy-efficient server upgrade cut data center electricity use.",
+    "example_vi": "Nâng cấp máy chủ tiết kiệm điện đã giảm lượng điện tiêu thụ của trung tâm dữ liệu.",
+    "learned": false
+  },
+  {
+    "word": "Obsolete",
+    "phonetic": "/ˌɒb.səlˈiːt/",
+    "meaning": "Lỗi thời, không còn được dùng",
+    "example": "Fast innovation can make older cables obsolete within five years.",
+    "example_vi": "Đổi mới nhanh có thể khiến các loại cáp cũ trở nên lỗi thời trong năm năm.",
+    "learned": false
+  },
+  {
+    "word": "Compatible",
+    "phonetic": "/kəmˈpæt.ə.bəl/",
+    "meaning": "Tương thích (thiết bị, phần mềm)",
+    "example": "Universal chargers are compatible with phones, tablets, and laptops.",
+    "example_vi": "Bộ sạc chuẩn chung tương thích với điện thoại, máy tính bảng và laptop.",
+    "learned": false
+  },
+  {
+    "word": "Seamless",
+    "phonetic": "/ˈsiːm.ləs/",
+    "meaning": "Liền mạch, trơn tru",
+    "example": "Cloud sync creates a seamless transition between phone and desktop.",
+    "example_vi": "Đồng bộ đám mây tạo chuyển đổi liền mạch giữa điện thoại và máy tính.",
+    "learned": false
+  },
+  {
+    "word": "Intuitive",
+    "phonetic": "/ɪnˈtjuː.ɪ.tɪv/",
+    "meaning": "Trực quan, dễ sử dụng ngay",
+    "example": "An intuitive layout lets first-time visitors navigate effortlessly.",
+    "example_vi": "Bố cục trực quan giúp người dùng lần đầu thao tác dễ dàng.",
+    "learned": false
+  },
+  {
+    "word": "Scalable",
+    "phonetic": "/ˈskeɪ.lə.bəl/",
+    "meaning": "Có khả năng mở rộng quy mô linh hoạt",
+    "example": "Startups need scalable cloud databases to handle sudden user growth.",
+    "example_vi": "Công ty khởi nghiệp cần cơ sở dữ liệu đám mây dễ mở rộng khi lượng người dùng tăng đột biến.",
+    "learned": false
+  },
+  {
+    "word": "Digitize",
+    "phonetic": "/ˈdɪdʒ.ɪ.taɪz/",
+    "meaning": "Số hóa (tài liệu, quy trình)",
+    "example": "Hospitals digitize patient records to speed up accurate diagnosis.",
+    "example_vi": "Bệnh viện số hóa hồ sơ bệnh án để đẩy nhanh chẩn đoán chính xác.",
+    "learned": false
+  },
+  {
+    "word": "Cybersecurity",
+    "phonetic": "/ˌsaɪ.bə.sɪˈkjʊə.rə.ti/",
+    "meaning": "An ninh mạng",
+    "example": "Strong cybersecurity protects power grids from digital attacks.",
+    "example_vi": "An ninh mạng vững chắc bảo vệ lưới điện khỏi các cuộc tấn công số.",
+    "learned": false
+  },
+  {
+    "word": "Encryption",
+    "phonetic": "/ɪnˈkrɪp.ʃən/",
+    "meaning": "Mã hóa dữ liệu",
+    "example": "End-to-end encryption keeps private messages safe during transit.",
+    "example_vi": "Mã hóa đầu cuối giữ an toàn cho tin nhắn riêng tư khi truyền tải.",
+    "learned": false
+  },
+  {
+    "word": "Firewall",
+    "phonetic": "/ˈfaɪə.wɔːl/",
+    "meaning": "Tường lửa bảo mật",
+    "example": "The corporate firewall blocks suspicious external login attempts.",
+    "example_vi": "Tường lửa doanh nghiệp chặn các nỗ lực đăng nhập đáng ngờ từ bên ngoài.",
+    "learned": false
+  },
+  {
+    "word": "Malware",
+    "phonetic": "/ˈmæl.weər/",
+    "meaning": "Phần mềm độc hại",
+    "example": "Never open unexpected email attachments that may contain malware.",
+    "example_vi": "Không bao giờ mở tệp đính kèm email lạ có thể chứa phần mềm độc hại.",
+    "learned": false
+  },
+  {
+    "word": "Phishing",
+    "phonetic": "/ˈfɪʃ.ɪŋ/",
+    "meaning": "Lừa đảo chiếm đoạt thông tin trực tuyến",
+    "example": "Staff training helps workers spot fake phishing links immediately.",
+    "example_vi": "Đào tạo nhân viên giúp nhận diện ngay các liên kết lừa đảo giả mạo.",
+    "learned": false
+  },
+  {
+    "word": "Breach",
+    "phonetic": "/briːtʃ/",
+    "meaning": "Vụ rò rỉ / xâm nhập dữ liệu",
+    "example": "Companies must notify users promptly after any data breach.",
+    "example_vi": "Công ty phải thông báo kịp thời cho người dùng sau mọi vụ rò rỉ dữ liệu.",
+    "learned": false
+  },
+  {
+    "word": "Vulnerability",
+    "phonetic": "/ˌvʌl.nər.əˈbɪl.ə.ti/",
+    "meaning": "Lỗ hổng bảo mật",
+    "example": "Security researchers report software vulnerabilities so vendors can fix them.",
+    "example_vi": "Chuyên gia bảo mật báo cáo lỗ hổng phần mềm để nhà sản xuất vá kịp thời.",
+    "learned": false
+  },
+  {
+    "word": "Authentication",
+    "phonetic": "/ɔːˌθen.tɪˈkeɪ.ʃən/",
+    "meaning": "Xác thực danh tính đăng nhập",
+    "example": "Two-factor authentication adds a vital extra layer of account safety.",
+    "example_vi": "Xác thực hai lớp bổ sung thêm một tầng bảo vệ tài khoản thiết yếu.",
+    "learned": false
+  },
+  {
+    "word": "Biometric",
+    "phonetic": "/ˌbaɪ.əʊˈmet.rɪk/",
+    "meaning": "Sinh trắc học (vân tay, khuôn mặt)",
+    "example": "Biometric scanners speed up boarding at international airports.",
+    "example_vi": "Máy quét sinh trắc học đẩy nhanh thủ tục lên máy bay tại sân bay quốc tế.",
+    "learned": false
+  },
+  {
+    "word": "Privacy",
+    "phonetic": "/ˈprɪv.ə.si/",
+    "meaning": "Quyền riêng tư dữ liệu",
+    "example": "Strict regulations protect personal privacy across mobile apps.",
+    "example_vi": "Quy định nghiêm ngặt bảo vệ quyền riêng tư cá nhân trên các ứng dụng di động.",
+    "learned": false
+  },
+  {
+    "word": "Surveillance",
+    "phonetic": "/sɜːˈveɪ.ləns/",
+    "meaning": "Sự giám sát (camera, kỹ thuật số)",
+    "example": "Citizens debate how to balance public safety with digital surveillance.",
+    "example_vi": "Người dân tranh luận cách cân bằng giữa an toàn công cộng và giám sát số.",
+    "learned": false
+  },
+  {
+    "word": "Database",
+    "phonetic": "/ˈdeɪ.tə.beɪs/",
+    "meaning": "Cơ sở dữ liệu",
+    "example": "Scientists share climate measurements in an open global database.",
+    "example_vi": "Các nhà khoa học chia sẻ số liệu khí hậu trong cơ sở dữ liệu mở toàn cầu.",
+    "learned": false
+  },
+  {
+    "word": "Big data",
+    "phonetic": "/ˌbɪɡ ˈdeɪ.tə/",
+    "meaning": "Dữ liệu lớn",
+    "example": "City planners analyze big data to optimize bus routes and schedules.",
+    "example_vi": "Nhà quy hoạch đô thị phân tích dữ liệu lớn để tối ưu tuyến và lịch xe buýt.",
+    "learned": false
+  },
+  {
+    "word": "Analytics",
+    "phonetic": "/ˌæn.əˈlɪt.ɪks/",
+    "meaning": "Phân tích dữ liệu chuyên sâu",
+    "example": "Predictive analytics help utilities prepare for summer power peaks.",
+    "example_vi": "Phân tích dự đoán giúp ngành điện chuẩn bị cho giờ cao điểm mùa hè.",
+    "learned": false
+  },
+  {
+    "word": "Bandwidth",
+    "phonetic": "/ˈbænd.wɪdθ/",
+    "meaning": "Băng thông mạng",
+    "example": "High bandwidth supports smooth video calls for remote schools.",
+    "example_vi": "Băng thông cao hỗ trợ cuộc gọi video mượt mà cho trường học từ xa.",
+    "learned": false
+  },
+  {
+    "word": "Broadband",
+    "phonetic": "/ˈbrɔːd.bænd/",
+    "meaning": "Internet băng thông rộng",
+    "example": "Rural broadband expansion bridges the urban-rural digital gap.",
+    "example_vi": "Mở rộng băng thông rộng nông thôn thu hẹp khoảng cách số thành thị - nông thôn.",
+    "learned": false
+  },
+  {
+    "word": "Connectivity",
+    "phonetic": "/ˌkɒn.ekˈtɪv.ə.ti/",
+    "meaning": "Khả năng kết nối mạng",
+    "example": "Reliable mobile connectivity transforms small businesses in remote villages.",
+    "example_vi": "Kết nối di động ổn định làm thay đổi doanh nghiệp nhỏ ở các làng xa.",
+    "learned": false
+  },
+  {
+    "word": "Wireless",
+    "phonetic": "/ˈwaɪə.ləs/",
+    "meaning": "Không dây",
+    "example": "Wireless environmental sensors transmit air quality data every minute.",
+    "example_vi": "Cảm biến môi trường không dây truyền dữ liệu chất lượng không khí mỗi phút.",
+    "learned": false
+  },
+  {
+    "word": "Fiber-optic",
+    "phonetic": "/ˌfaɪ.bərˈɒp.tɪk/",
+    "meaning": "Cáp quang tốc độ cao",
+    "example": "Fiber-optic cables carry massive internet traffic across oceans.",
+    "example_vi": "Cáp quang truyền tải lưu lượng internet khổng lồ xuyên đại dương.",
+    "learned": false
+  },
+  {
+    "word": "Latency",
+    "phonetic": "/ˈleɪ.tən.si/",
+    "meaning": "Độ trễ truyền tín hiệu mạng",
+    "example": "Low latency is critical for remote robotic surgery.",
+    "example_vi": "Độ trễ thấp là yếu tố sống còn đối với phẫu thuật rô-bốt từ xa.",
+    "learned": false
+  },
+  {
+    "word": "Server",
+    "phonetic": "/ˈsɜː.vər/",
+    "meaning": "Máy chủ mạng",
+    "example": "Green data centers cool their servers using cold Nordic air.",
+    "example_vi": "Trung tâm dữ liệu xanh làm mát máy chủ bằng không khí lạnh Bắc Âu.",
+    "learned": false
+  },
+  {
+    "word": "Storage",
+    "phonetic": "/ˈstɔː.rɪdʒ/",
+    "meaning": "Lưu trữ dữ liệu / năng lượng",
+    "example": "Large-scale battery storage makes wind energy dependable at night.",
+    "example_vi": "Lưu trữ pin quy mô lớn giúp điện gió đáng tin cậy cả vào ban đêm.",
+    "learned": false
+  },
+  {
+    "word": "Backup",
+    "phonetic": "/ˈbæk.ʌp/",
+    "meaning": "Sao lưu dự phòng dữ liệu",
+    "example": "Automated daily backups prevent data loss during power outages.",
+    "example_vi": "Sao lưu tự động hằng ngày ngăn mất dữ liệu khi mất điện.",
+    "learned": false
+  },
+  {
+    "word": "Synchronize",
+    "phonetic": "/ˈsɪŋ.krə.naɪz/",
+    "meaning": "Đồng bộ hóa dữ liệu",
+    "example": "Smartwatches synchronize health logs with your phone automatically.",
+    "example_vi": "Đồng hồ thông minh tự động đồng bộ nhật ký sức khỏe với điện thoại.",
+    "learned": false
+  },
+  {
+    "word": "Streamline",
+    "phonetic": "/ˈstriːm.laɪn/",
+    "meaning": "Tinh gọn, tối ưu quy trình",
+    "example": "Digital customs forms streamline international port clearance.",
+    "example_vi": "Tờ khai hải quan điện tử tinh gọn thủ tục thông quan cảng quốc tế.",
+    "learned": false
+  },
+  {
+    "word": "Network",
+    "phonetic": "/ˈnet.wɜːk/",
+    "meaning": "Mạng lưới kết nối",
+    "example": "Charging networks must expand rapidly to support electric cars.",
+    "example_vi": "Mạng lưới trạm sạc phải mở rộng nhanh để đáp ứng xe điện.",
+    "learned": false
+  },
+  {
+    "word": "Infrastructure",
+    "phonetic": "/ˈɪn.frə.strʌk.tʃər/",
+    "meaning": "Cơ sở hạ tầng kỹ thuật",
+    "example": "Modern digital infrastructure attracts global technology investors.",
+    "example_vi": "Hạ tầng số hiện đại thu hút các nhà đầu tư công nghệ toàn cầu.",
+    "learned": false
+  },
+  {
+    "word": "Outage",
+    "phonetic": "/ˈaʊ.tɪdʒ/",
+    "meaning": "Sự cố mất điện / gián đoạn mạng",
+    "example": "Microgrids keep hospitals running during a regional power outage.",
+    "example_vi": "Lưới điện siêu nhỏ giữ bệnh viện hoạt động khi mất điện diện rộng.",
+    "learned": false
+  },
+  {
+    "word": "Glitch",
+    "phonetic": "/ɡlɪtʃ/",
+    "meaning": "Lỗi kỹ thuật nhỏ tạm thời",
+    "example": "Engineers fixed the payment app glitch within twenty minutes.",
+    "example_vi": "Các kỹ sư đã khắc phục lỗi nhỏ trên ứng dụng thanh toán trong hai mươi phút.",
+    "learned": false
+  },
+  {
+    "word": "Debug",
+    "phonetic": "/ˌdiːˈbʌɡ/",
+    "meaning": "Gỡ lỗi phần mềm",
+    "example": "Developers run automated tests to debug new features before release.",
+    "example_vi": "Lập trình viên chạy kiểm thử tự động để gỡ lỗi tính năng mới trước khi phát hành.",
+    "learned": false
+  },
+  {
+    "word": "Innovation",
+    "phonetic": "/ˌɪn.əˈveɪ.ʃən/",
+    "meaning": "Sự đổi mới sáng tạo",
+    "example": "Clean-tech innovation lowers the cost of green living every year.",
+    "example_vi": "Đổi mới công nghệ sạch hạ thấp chi phí sống xanh mỗi năm.",
+    "learned": false
+  },
+  {
+    "word": "Breakthrough",
+    "phonetic": "/ˈbreɪk.θruː/",
+    "meaning": "Bước đột phá khoa học công nghệ",
+    "example": "Solid-state batteries represent a major breakthrough for electric aviation.",
+    "example_vi": "Pin thể rắn đại diện cho bước đột phá lớn của hàng không điện.",
+    "learned": false
+  },
+  {
+    "word": "Cutting-edge",
+    "phonetic": "/ˌkʌt.ɪŋˈedʒ/",
+    "meaning": "Tiên tiến nhất, hiện đại bậc nhất",
+    "example": "The laboratory uses cutting-edge imaging to study ocean microbes.",
+    "example_vi": "Phòng thí nghiệm dùng công nghệ hình ảnh tiên tiến nhất để nghiên cứu vi sinh biển.",
+    "learned": false
+  },
+  {
+    "word": "Revolutionize",
+    "phonetic": "/ˌrev.əˈluː.ʃə.naɪz/",
+    "meaning": "Cách mạng hóa, thay đổi hoàn toàn",
+    "example": "Low-cost sensors will revolutionize precision agriculture.",
+    "example_vi": "Cảm biến giá rẻ sẽ cách mạng hóa nông nghiệp chính xác.",
+    "learned": false
+  },
+  {
+    "word": "Disruptive",
+    "phonetic": "/dɪsˈrʌp.tɪv/",
+    "meaning": "Mang tính đột phá làm thay đổi ngành",
+    "example": "Ride-sharing apps proved to be a disruptive force in urban transport.",
+    "example_vi": "Ứng dụng gọi xe trở thành lực lượng đột phá trong giao thông đô thị.",
+    "learned": false
+  },
+  {
+    "word": "Smart city",
+    "phonetic": "/ˌsmɑːt ˈsɪt.i/",
+    "meaning": "Thành phố thông minh",
+    "example": "A smart city uses real-time traffic lights to cut idle car emissions.",
+    "example_vi": "Thành phố thông minh dùng đèn giao thông thời gian thực để giảm khí thải xe chờ.",
+    "learned": false
+  },
+  {
+    "word": "Telemedicine",
+    "phonetic": "/ˌtel.iˈmed.ɪ.sɪn/",
+    "meaning": "Y tế khám chữa bệnh từ xa",
+    "example": "Telemedicine connects rural patients with city specialists via video.",
+    "example_vi": "Y tế từ xa kết nối bệnh nhân vùng xa với bác sĩ chuyên khoa qua video.",
+    "learned": false
+  },
+  {
+    "word": "Fintech",
+    "phonetic": "/ˈfɪn.tek/",
+    "meaning": "Công nghệ tài chính",
+    "example": "Fintech wallets allow unbanked citizens to save and transfer money safely.",
+    "example_vi": "Ví công nghệ tài chính giúp người chưa có tài khoản ngân hàng tiết kiệm và chuyển tiền an toàn.",
+    "learned": false
+  },
+  {
+    "word": "Blockchain",
+    "phonetic": "/ˈblɒk.tʃeɪn/",
+    "meaning": "Công nghệ chuỗi khối",
+    "example": "Blockchain ledgers help verify the origin of fair-trade coffee beans.",
+    "example_vi": "Sổ cái chuỗi khối giúp xác minh nguồn gốc hạt cà phê thương mại công bằng.",
+    "learned": false
+  },
+  {
+    "word": "E-waste",
+    "phonetic": "/ˈiː.weɪst/",
+    "meaning": "Rác thải điện tử",
+    "example": "Recovering gold and copper from e-waste reduces destructive mining.",
+    "example_vi": "Thu hồi vàng và đồng từ rác điện tử giúp giảm khai thác mỏ tàn phá.",
+    "learned": false
+  },
+  {
+    "word": "Refurbish",
+    "phonetic": "/ˌriːˈfɜː.bɪʃ/",
+    "meaning": "Tân trang, phục hồi thiết bị cũ",
+    "example": "Certified programs refurbish used tablets for local schools.",
+    "example_vi": "Các chương trình đạt chuẩn tân trang máy tính bảng cũ cho trường học địa phương.",
+    "learned": false
+  },
+  {
+    "word": "Right to repair",
+    "phonetic": "/ˌraɪt tə rɪˈpeər/",
+    "meaning": "Quyền sửa chữa thiết bị",
+    "example": "Right to repair laws encourage manufacturers to sell replacement parts.",
+    "example_vi": "Luật quyền sửa chữa khuyến khích hãng sản xuất bán linh kiện thay thế.",
+    "learned": false
+  },
+  {
+    "word": "Planned obsolescence",
+    "phonetic": "/ˌplænd ɒb.səlˈes.əns/",
+    "meaning": "Sự lỗi thời có chủ đích của sản phẩm",
+    "example": "Critics oppose planned obsolescence because it multiplies electronic waste.",
+    "example_vi": "Giới phê bình phản đối lỗi thời có chủ đích vì nó làm tăng gấp bội rác điện tử.",
+    "learned": false
+  },
+  {
+    "word": "Digital divide",
+    "phonetic": "/ˌdɪdʒ.ɪ.təl dɪˈvaɪd/",
+    "meaning": "Khoảng cách tiếp cận công nghệ số",
+    "example": "Public libraries help close the digital divide for older residents.",
+    "example_vi": "Thư viện công cộng giúp thu hẹp khoảng cách số cho cư dân lớn tuổi.",
+    "learned": false
+  },
+  {
+    "word": "Misinformation",
+    "phonetic": "/ˌmɪs.ɪn.fəˈmeɪ.ʃən/",
+    "meaning": "Thông tin sai lệch",
+    "example": "Fact-checking tools slow the spread of online climate misinformation.",
+    "example_vi": "Công cụ kiểm chứng thông tin làm chậm sự lan truyền tin sai về khí hậu.",
+    "learned": false
+  },
+  {
+    "word": "Deepfake",
+    "phonetic": "/ˈdiːp.feɪk/",
+    "meaning": "Video/âm thanh giả mạo bằng AI",
+    "example": "Media platforms deploy detectors to flag deceptive deepfake videos.",
+    "example_vi": "Các nền tảng truyền thông triển khai bộ phát hiện để gắn cờ video giả mạo AI.",
+    "learned": false
+  },
+  {
+    "word": "Ethical",
+    "phonetic": "/ˈeθ.ɪ.kəl/",
+    "meaning": "Thuộc về đạo đức",
+    "example": "Governments are drafting ethical guidelines for autonomous weapons and AI.",
+    "example_vi": "Chính phủ đang soạn thảo nguyên tắc đạo đức cho vũ khí tự hành và AI.",
+    "learned": false
+  },
+  {
+    "word": "Regulation",
+    "phonetic": "/ˌreɡ.jəˈleɪ.ʃən/",
+    "meaning": "Quy định quản lý nhà nước",
+    "example": "Balanced regulation encourages innovation while protecting consumers.",
+    "example_vi": "Quy định cân bằng khuyến khích đổi mới đồng thời bảo vệ người tiêu dùng.",
+    "learned": false
+  },
+  {
+    "word": "Transparency",
+    "phonetic": "/trænˈspær.ən.si/",
+    "meaning": "Tính minh bạch",
+    "example": "Algorithmic transparency builds public trust in automated decisions.",
+    "example_vi": "Tính minh bạch thuật toán xây dựng niềm tin công chúng vào quyết định tự động.",
+    "learned": false
+  },
+  {
+    "word": "Accountable",
+    "phonetic": "/əˈkaʊn.tə.bəl/",
+    "meaning": "Chịu trách nhiệm giải trình",
+    "example": "Tech firms must remain accountable for how they handle user data.",
+    "example_vi": "Các hãng công nghệ phải chịu trách nhiệm về cách họ xử lý dữ liệu người dùng.",
+    "learned": false
+  },
+  {
+    "word": "Dependency",
+    "phonetic": "/dɪˈpen.dən.si/",
+    "meaning": "Sự phụ thuộc quá mức",
+    "example": "Excessive smartphone dependency can disrupt teenage sleep cycles.",
+    "example_vi": "Phụ thuộc điện thoại quá mức có thể làm rối loạn giấc ngủ thanh thiếu niên.",
+    "learned": false
+  },
+  {
+    "word": "Screen time",
+    "phonetic": "/ˈskriːn taɪm/",
+    "meaning": "Thời gian sử dụng màn hình",
+    "example": "Outdoor sports offer a healthy balance to daily screen time.",
+    "example_vi": "Thể thao ngoài trời mang lại sự cân bằng lành mạnh với thời gian nhìn màn hình.",
+    "learned": false
+  },
+  {
+    "word": "Ergonomics",
+    "phonetic": "/ˌɜː.ɡəˈnɒm.ɪks/",
+    "meaning": "Khoa học công thái học",
+    "example": "Proper desk ergonomics prevent neck strain for software engineers.",
+    "example_vi": "Công thái học bàn làm việc đúng cách giúp kỹ sư phần mềm tránh đau cổ.",
+    "learned": false
+  },
+  {
+    "word": "Precision",
+    "phonetic": "/prɪˈsɪʒ.ən/",
+    "meaning": "Độ chính xác cao",
+    "example": "Precision farming applies water only where soil sensors detect dryness.",
+    "example_vi": "Nông nghiệp chính xác chỉ tưới nước tại nơi cảm biến đất báo khô.",
+    "learned": false
+  },
+  {
+    "word": "Efficiency gain",
+    "phonetic": "/ɪˈfɪʃ.ən.si ɡeɪn/",
+    "meaning": "Mức tăng hiệu suất đạt được",
+    "example": "LED lighting delivers an immediate efficiency gain over older bulbs.",
+    "example_vi": "Đèn LED mang lại mức tăng hiệu suất tức thì so với bóng đèn cũ.",
+    "learned": false
+  },
+  {
+    "word": "Feasible",
+    "phonetic": "/ˈfiː.zə.bəl/",
+    "meaning": "Khả thi về mặt kỹ thuật/kinh tế",
+    "example": "Falling battery prices make electric ferries commercially feasible.",
+    "example_vi": "Giá pin giảm khiến phà điện trở nên khả thi về mặt thương mại.",
+    "learned": false
+  },
+  {
+    "word": "Viable",
+    "phonetic": "/ˈvaɪ.ə.bəl/",
+    "meaning": "Có khả năng tồn tại và phát triển bền vững",
+    "example": "Hydrogen trains offer a viable green option on non-electrified routes.",
+    "example_vi": "Tàu chạy hydro là lựa chọn xanh khả thi trên các tuyến chưa điện khí hóa.",
+    "learned": false
+  },
+  {
+    "word": "Deploy",
+    "phonetic": "/dɪˈplɔɪ/",
+    "meaning": "Triển khai diện rộng (công nghệ)",
+    "example": "Coastal towns will deploy early flood sensors before monsoon season.",
+    "example_vi": "Các thị trấn ven biển sẽ triển khai cảm biến lũ sớm trước mùa mưa bão.",
+    "learned": false
+  },
+  {
+    "word": "Harness",
+    "phonetic": "/ˈhɑː.nəs/",
+    "meaning": "Khai thác, tận dụng nguồn năng lượng/công nghệ",
+    "example": "Tidal plants harness ocean currents to produce clean electricity.",
+    "example_vi": "Nhà máy thủy triều khai thác dòng hải lưu để tạo ra điện sạch.",
+    "learned": false
+  },
+  {
+    "word": "Coexist",
+    "phonetic": "/ˌkəʊ.ɪɡˈzɪst/",
+    "meaning": "Cùng tồn tại hài hòa",
+    "example": "Thoughtful urban design helps modern technology and nature coexist.",
+    "example_vi": "Thiết kế đô thị tinh tế giúp công nghệ hiện đại và thiên nhiên cùng tồn tại hài hòa.",
+    "learned": false
+  }
+]

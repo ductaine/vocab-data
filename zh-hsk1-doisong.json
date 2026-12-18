@@ -1,47 +1,370 @@
 [
   {
-    "word": "习惯",
-    "phonetic": "xíguàn",
-    "meaning": "Thói quen; quen với",
-    "example": "我习惯每天早上喝咖啡。",
-    "example_vi": "Tôi có thói quen uống cà phê mỗi sáng.",
-    "topic": "Đời sống",
+    "word": "你好",
+    "phonetic": "nǐ hǎo",
+    "meaning": "Xin chào",
+    "example": "你好，很高兴认识你。",
+    "example_vi": "Xin chào, rất vui được quen biết bạn.",
     "learned": false
   },
   {
-    "word": "天气",
-    "phonetic": "tiānqì",
-    "meaning": "Thời tiết",
-    "example": "今天的天气非常舒服。",
-    "example_vi": "Thời tiết hôm nay vô cùng dễ chịu.",
-    "topic": "Đời sống",
+    "word": "谢谢",
+    "phonetic": "xièxie",
+    "meaning": "Cảm ơn",
+    "example": "非常谢谢你的热情帮助。",
+    "example_vi": "Vô cùng cảm ơn sự giúp đỡ nhiệt tình của bạn.",
     "learned": false
   },
   {
-    "word": "高兴",
-    "phonetic": "gāoxìng",
-    "meaning": "Vui vẻ, phấn khởi",
-    "example": "认识你我真的很高兴。",
-    "example_vi": "Quen biết bạn tôi thực sự rất vui.",
-    "topic": "Đời sống",
+    "word": "不客气",
+    "phonetic": "bú kèqi",
+    "meaning": "Không có gì, đừng khách sáo",
+    "example": "不客气，这是我应该做的。",
+    "example_vi": "Không có gì, đây là việc tôi nên làm.",
+    "learned": false
+  },
+  {
+    "word": "对不起",
+    "phonetic": "duìbuqǐ",
+    "meaning": "Xin lỗi",
+    "example": "对不起，我今天来晚了。",
+    "example_vi": "Xin lỗi, hôm nay tôi đến muộn rồi.",
+    "learned": false
+  },
+  {
+    "word": "没关系",
+    "phonetic": "méi guānxi",
+    "meaning": "Không sao đâu",
+    "example": "没关系，下次注意就好。",
+    "example_vi": "Không sao đâu, lần sau chú ý là được.",
+    "learned": false
+  },
+  {
+    "word": "再见",
+    "phonetic": "zàijiàn",
+    "meaning": "Tạm biệt",
+    "example": "明天早上九点见，再见！",
+    "example_vi": "Chín giờ sáng mai gặp nhé, tạm biệt!",
+    "learned": false
+  },
+  {
+    "word": "请",
+    "phonetic": "qǐng",
+    "meaning": "Xin mời, làm ơn",
+    "example": "请进，这里请坐。",
+    "example_vi": "Mời vào, mời ngồi ở đây.",
+    "learned": false
+  },
+  {
+    "word": "欢迎",
+    "phonetic": "huānyíng",
+    "meaning": "Hoan nghênh, chào đón",
+    "example": "欢迎你来我们家做客。",
+    "example_vi": "Chào mừng bạn đến nhà chúng tôi chơi.",
+    "learned": false
+  },
+  {
+    "word": "名字",
+    "phonetic": "míngzi",
+    "meaning": "Tên gọi",
+    "example": "请问你的名字怎么写？",
+    "example_vi": "Xin hỏi tên của bạn viết như thế nào?",
+    "learned": false
+  },
+  {
+    "word": "先生",
+    "phonetic": "xiānsheng",
+    "meaning": "Ông, ngài, anh",
+    "example": "王先生正在办公室里开会。",
+    "example_vi": "Ông Vương đang họp trong văn phòng.",
+    "learned": false
+  },
+  {
+    "word": "小姐",
+    "phonetic": "xiǎojiě",
+    "meaning": "Cô, tiểu thư",
+    "example": "李小姐今天穿了一件红裙子。",
+    "example_vi": "Cô Lý hôm nay mặc một chiếc váy đỏ.",
     "learned": false
   },
   {
     "word": "朋友",
     "phonetic": "péngyou",
     "meaning": "Bạn bè",
-    "example": "周末我和朋友去看电影。",
-    "example_vi": "Cuối tuần tôi đi xem phim cùng bạn bè.",
-    "topic": "Đời sống",
+    "example": "周末我常和朋友去看电影。",
+    "example_vi": "Cuối tuần tôi thường đi xem phim với bạn bè.",
     "learned": false
   },
   {
-    "word": "喜欢",
-    "phonetic": "xǐhuan",
-    "meaning": "Thích, yêu thích",
-    "example": "我很喜欢在雨天听音乐。",
-    "example_vi": "Tôi rất thích nghe nhạc vào ngày mưa.",
-    "topic": "Đời sống",
+    "word": "同学",
+    "phonetic": "tóngxué",
+    "meaning": "Bạn học cùng lớp",
+    "example": "他是我大学时的好同学。",
+    "example_vi": "Anh ấy là bạn học thân thời đại học của tôi.",
+    "learned": false
+  },
+  {
+    "word": "老师",
+    "phonetic": "lǎoshī",
+    "meaning": "Giáo viên, thầy/cô",
+    "example": "张老师讲课非常清楚。",
+    "example_vi": "Thầy Trương giảng bài rất rõ ràng.",
+    "learned": false
+  },
+  {
+    "word": "学生",
+    "phonetic": "xuésheng",
+    "meaning": "Học sinh, sinh viên",
+    "example": "教室里有三十个学生。",
+    "example_vi": "Trong lớp học có ba mươi học sinh.",
+    "learned": false
+  },
+  {
+    "word": "爸爸",
+    "phonetic": "bàba",
+    "meaning": "Bố, cha",
+    "example": "爸爸每天早上都看报纸。",
+    "example_vi": "Bố mỗi sáng đều đọc báo.",
+    "learned": false
+  },
+  {
+    "word": "妈妈",
+    "phonetic": "māma",
+    "meaning": "Mẹ, má",
+    "example": "妈妈做的饭菜最好吃。",
+    "example_vi": "Cơm mẹ nấu là ngon nhất.",
+    "learned": false
+  },
+  {
+    "word": "哥哥",
+    "phonetic": "gēge",
+    "meaning": "Anh trai",
+    "example": "我哥哥在一家医院工作。",
+    "example_vi": "Anh trai tôi làm việc ở một bệnh viện.",
+    "learned": false
+  },
+  {
+    "word": "姐姐",
+    "phonetic": "jiějie",
+    "meaning": "Chị gái",
+    "example": "姐姐比我大三岁。",
+    "example_vi": "Chị gái lớn hơn tôi ba tuổi.",
+    "learned": false
+  },
+  {
+    "word": "弟弟",
+    "phonetic": "dìdi",
+    "meaning": "Em trai",
+    "example": "弟弟很喜欢踢足球。",
+    "example_vi": "Em trai rất thích đá bóng.",
+    "learned": false
+  },
+  {
+    "word": "妹妹",
+    "phonetic": "mèimei",
+    "meaning": "Em gái",
+    "example": "妹妹正在房间里画画。",
+    "example_vi": "Em gái đang vẽ tranh trong phòng.",
+    "learned": false
+  },
+  {
+    "word": "儿子",
+    "phonetic": "érzi",
+    "meaning": "Con trai",
+    "example": "他们的儿子今年上小学了。",
+    "example_vi": "Con trai họ năm nay vào tiểu học rồi.",
+    "learned": false
+  },
+  {
+    "word": "女儿",
+    "phonetic": "nǚ'ér",
+    "meaning": "Con gái",
+    "example": "她的女儿会弹钢琴。",
+    "example_vi": "Con gái cô ấy biết chơi đàn piano.",
+    "learned": false
+  },
+  {
+    "word": "丈夫",
+    "phonetic": "zhàngfu",
+    "meaning": "Chồng",
+    "example": "她丈夫每天开车送她上班。",
+    "example_vi": "Chồng cô ấy mỗi ngày lái xe đưa cô đi làm.",
+    "learned": false
+  },
+  {
+    "word": "妻子",
+    "phonetic": "qīzi",
+    "meaning": "Vợ",
+    "example": "他给妻子买了一束鲜花。",
+    "example_vi": "Anh ấy mua cho vợ một bó hoa tươi.",
+    "learned": false
+  },
+  {
+    "word": "家人",
+    "phonetic": "jiārén",
+    "meaning": "Người nhà, gia đình",
+    "example": "过年时我想回家陪家人。",
+    "example_vi": "Dịp Tết tôi muốn về nhà bên gia đình.",
+    "learned": false
+  },
+  {
+    "word": "孩子",
+    "phonetic": "háizi",
+    "meaning": "Trẻ em, con cái",
+    "example": "公园里有很多孩子在玩。",
+    "example_vi": "Trong công viên có rất nhiều trẻ em đang chơi.",
+    "learned": false
+  },
+  {
+    "word": "男人",
+    "phonetic": "nánrén",
+    "meaning": "Người đàn ông",
+    "example": "那位高个子男人是我叔叔。",
+    "example_vi": "Người đàn ông cao lớn kia là chú tôi.",
+    "learned": false
+  },
+  {
+    "word": "女人",
+    "phonetic": "nǚrén",
+    "meaning": "Người phụ nữ",
+    "example": "那个微笑的女人是新邻居。",
+    "example_vi": "Người phụ nữ đang mỉm cười kia là hàng xóm mới.",
+    "learned": false
+  },
+  {
+    "word": "大家",
+    "phonetic": "dàjiā",
+    "meaning": "Mọi người",
+    "example": "大家好，请打开课本第一页。",
+    "example_vi": "Chào mọi người, mời mở sách trang một.",
+    "learned": false
+  },
+  {
+    "word": "自己",
+    "phonetic": "zìjǐ",
+    "meaning": "Tự mình, bản thân",
+    "example": "这件事我自己能做好。",
+    "example_vi": "Việc này tự tôi có thể làm tốt.",
+    "learned": false
+  },
+  {
+    "word": "别人",
+    "phonetic": "biérén",
+    "meaning": "Người khác",
+    "example": "不要随便拿别人的东西。",
+    "example_vi": "Đừng tùy tiện lấy đồ của người khác.",
+    "learned": false
+  },
+  {
+    "word": "介绍",
+    "phonetic": "jièshào",
+    "meaning": "Giới thiệu",
+    "example": "请简单介绍一下你自己。",
+    "example_vi": "Xin hãy giới thiệu ngắn gọn về bản thân bạn.",
+    "learned": false
+  },
+  {
+    "word": "认识",
+    "phonetic": "rènshi",
+    "meaning": "Quen biết, nhận biết",
+    "example": "我认识那位汉语老师。",
+    "example_vi": "Tôi quen biết thầy giáo tiếng Trung kia.",
+    "learned": false
+  },
+  {
+    "word": "帮助",
+    "phonetic": "bāngzhù",
+    "meaning": "Giúp đỡ",
+    "example": "邻居们经常互相帮助。",
+    "example_vi": "Hàng xóm thường xuyên giúp đỡ lẫn nhau.",
+    "learned": false
+  },
+  {
+    "word": "今天",
+    "phonetic": "jīntiān",
+    "meaning": "Hôm nay",
+    "example": "今天的天气非常舒服。",
+    "example_vi": "Thời tiết hôm nay vô cùng dễ chịu.",
+    "learned": false
+  },
+  {
+    "word": "明天",
+    "phonetic": "míngtiān",
+    "meaning": "Ngày mai",
+    "example": "明天上午我们有汉语课。",
+    "example_vi": "Sáng mai chúng tôi có tiết tiếng Trung.",
+    "learned": false
+  },
+  {
+    "word": "昨天",
+    "phonetic": "zuótiān",
+    "meaning": "Hôm qua",
+    "example": "我昨天买了一本新词典。",
+    "example_vi": "Hôm qua tôi đã mua một cuốn từ điển mới.",
+    "learned": false
+  },
+  {
+    "word": "现在",
+    "phonetic": "xiànzài",
+    "meaning": "Bây giờ, hiện tại",
+    "example": "现在已经是下午五点了。",
+    "example_vi": "Bây giờ đã là năm giờ chiều rồi.",
+    "learned": false
+  },
+  {
+    "word": "早上",
+    "phonetic": "zǎoshang",
+    "meaning": "Buổi sáng sớm",
+    "example": "我早上六点半起床跑步。",
+    "example_vi": "Tôi dậy lúc sáu giờ rưỡi sáng để chạy bộ.",
+    "learned": false
+  },
+  {
+    "word": "上午",
+    "phonetic": "shàngwǔ",
+    "meaning": "Buổi sáng (8h-12h)",
+    "example": "上午十点我要见一位客户。",
+    "example_vi": "Mười giờ sáng tôi cần gặp một khách hàng.",
+    "learned": false
+  },
+  {
+    "word": "中午",
+    "phonetic": "zhōngwǔ",
+    "meaning": "Buổi trưa",
+    "example": "中午我们去食堂吃饭吧。",
+    "example_vi": "Trưa nay chúng ta ra nhà ăn ăn cơm nhé.",
+    "learned": false
+  },
+  {
+    "word": "下午",
+    "phonetic": "xiàwǔ",
+    "meaning": "Buổi chiều",
+    "example": "下午三点图书馆人很少。",
+    "example_vi": "Ba giờ chiều thư viện rất ít người.",
+    "learned": false
+  },
+  {
+    "word": "晚上",
+    "phonetic": "wǎnshang",
+    "meaning": "Buổi tối",
+    "example": "晚上我习惯看半小时书。",
+    "example_vi": "Buổi tối tôi có thói quen đọc sách nửa tiếng.",
+    "learned": false
+  },
+  {
+    "word": "星期",
+    "phonetic": "xīngqī",
+    "meaning": "Tuần lễ, thứ",
+    "example": "下个星期一我们要考试。",
+    "example_vi": "Thứ Hai tuần sau chúng tôi phải thi.",
+    "learned": false
+  },
+  {
+    "word": "周末",
+    "phonetic": "zhōumò",
+    "meaning": "Cuối tuần",
+    "example": "这个周末你打算去哪儿？",
+    "example_vi": "Cuối tuần này bạn định đi đâu?",
     "learned": false
   },
   {
@@ -50,7 +373,406 @@
     "meaning": "Thời gian",
     "example": "你今天晚上有时间吗？",
     "example_vi": "Tối nay bạn có thời gian không?",
-    "topic": "Đời sống",
+    "learned": false
+  },
+  {
+    "word": "小时",
+    "phonetic": "xiǎoshí",
+    "meaning": "Tiếng đồng hồ, giờ",
+    "example": "从家到学校要半个小时。",
+    "example_vi": "Từ nhà đến trường mất nửa tiếng.",
+    "learned": false
+  },
+  {
+    "word": "分钟",
+    "phonetic": "fēnzhōng",
+    "meaning": "Phút",
+    "example": "请等我五分钟，马上就来。",
+    "example_vi": "Xin đợi tôi năm phút, tôi ra ngay.",
+    "learned": false
+  },
+  {
+    "word": "时候",
+    "phonetic": "shíhou",
+    "meaning": "Lúc, khi",
+    "example": "我回来的时候天已经黑了。",
+    "example_vi": "Lúc tôi về trời đã tối rồi.",
+    "learned": false
+  },
+  {
+    "word": "去年",
+    "phonetic": "qùnián",
+    "meaning": "Năm ngoái",
+    "example": "去年夏天我去过北京旅游。",
+    "example_vi": "Mùa hè năm ngoái tôi đã đi du lịch Bắc Kinh.",
+    "learned": false
+  },
+  {
+    "word": "今年",
+    "phonetic": "jīnnián",
+    "meaning": "Năm nay",
+    "example": "今年我想考过汉语二级。",
+    "example_vi": "Năm nay tôi muốn thi đỗ HSK cấp 2.",
+    "learned": false
+  },
+  {
+    "word": "明年",
+    "phonetic": "míngnián",
+    "meaning": "Năm sau",
+    "example": "明年春天他准备去留学。",
+    "example_vi": "Mùa xuân năm sau anh ấy định đi du học.",
+    "learned": false
+  },
+  {
+    "word": "生日",
+    "phonetic": "shēngrì",
+    "meaning": "Sinh nhật",
+    "example": "祝你生日快乐，天天开心！",
+    "example_vi": "Chúc bạn sinh nhật vui vẻ, ngày nào cũng hạnh phúc!",
+    "learned": false
+  },
+  {
+    "word": "每天",
+    "phonetic": "měitiān",
+    "meaning": "Mỗi ngày",
+    "example": "我每天都听十分钟中文歌。",
+    "example_vi": "Mỗi ngày tôi đều nghe mười phút nhạc Hoa.",
+    "learned": false
+  },
+  {
+    "word": "经常",
+    "phonetic": "jīngcháng",
+    "meaning": "Thường xuyên",
+    "example": "她经常在公园里散步。",
+    "example_vi": "Cô ấy thường xuyên đi dạo trong công viên.",
+    "learned": false
+  },
+  {
+    "word": "有时候",
+    "phonetic": "yǒushíhou",
+    "meaning": "Đôi khi, thỉnh thoảng",
+    "example": "有时候我会自己做晚饭。",
+    "example_vi": "Đôi khi tôi tự nấu bữa tối.",
+    "learned": false
+  },
+  {
+    "word": "马上",
+    "phonetic": "mǎshàng",
+    "meaning": "Ngay lập tức",
+    "example": "电影马上就要开始了。",
+    "example_vi": "Phim sắp bắt đầu ngay bây giờ rồi.",
+    "learned": false
+  },
+  {
+    "word": "已经",
+    "phonetic": "yǐjīng",
+    "meaning": "Đã (xảy ra rồi)",
+    "example": "我已经做完今天的作业了。",
+    "example_vi": "Tôi đã làm xong bài tập hôm nay rồi.",
+    "learned": false
+  },
+  {
+    "word": "正在",
+    "phonetic": "zhèngzài",
+    "meaning": "Đang (diễn ra)",
+    "example": "外边正在下小雨呢。",
+    "example_vi": "Bên ngoài đang mưa nhỏ đấy.",
+    "learned": false
+  },
+  {
+    "word": "以前",
+    "phonetic": "yǐqián",
+    "meaning": "Trước đây, trước khi",
+    "example": "吃饭以前要记得洗手。",
+    "example_vi": "Trước khi ăn cơm nhớ rửa tay.",
+    "learned": false
+  },
+  {
+    "word": "以后",
+    "phonetic": "yǐhòu",
+    "meaning": "Sau này, sau khi",
+    "example": "下课以后我们一起喝茶吧。",
+    "example_vi": "Tan học xong chúng ta cùng đi uống trà nhé.",
+    "learned": false
+  },
+  {
+    "word": "早",
+    "phonetic": "zǎo",
+    "meaning": "Sớm",
+    "example": "你今天来得真早啊。",
+    "example_vi": "Hôm nay bạn đến sớm thật đấy.",
+    "learned": false
+  },
+  {
+    "word": "晚",
+    "phonetic": "wǎn",
+    "meaning": "Muộn, tối",
+    "example": "时间不早了，早点休息吧。",
+    "example_vi": "Trời không còn sớm nữa, nghỉ sớm thôi.",
+    "learned": false
+  },
+  {
+    "word": "快",
+    "phonetic": "kuài",
+    "meaning": "Nhanh, sắp",
+    "example": "坐高铁去上海非常快。",
+    "example_vi": "Đi tàu cao tốc đến Thượng Hải rất nhanh.",
+    "learned": false
+  },
+  {
+    "word": "慢",
+    "phonetic": "màn",
+    "meaning": "Chậm",
+    "example": "请说慢一点儿，我听不清楚。",
+    "example_vi": "Xin nói chậm một chút, tôi nghe không rõ.",
+    "learned": false
+  },
+  {
+    "word": "开始",
+    "phonetic": "kāishǐ",
+    "meaning": "Bắt đầu",
+    "example": "会议九点准时开始。",
+    "example_vi": "Cuộc họp bắt đầu đúng chín giờ.",
+    "learned": false
+  },
+  {
+    "word": "结束",
+    "phonetic": "jiéshù",
+    "meaning": "Kết thúc",
+    "example": "音乐会晚上十点才结束。",
+    "example_vi": "Buổi hòa nhạc mười giờ tối mới kết thúc.",
+    "learned": false
+  },
+  {
+    "word": "准备",
+    "phonetic": "zhǔnbèi",
+    "meaning": "Chuẩn bị",
+    "example": "我已经准备好明天的行李。",
+    "example_vi": "Tôi đã chuẩn bị xong hành lý cho ngày mai.",
+    "learned": false
+  },
+  {
+    "word": "打算",
+    "phonetic": "dǎsuàn",
+    "meaning": "Dự định, kế hoạch",
+    "example": "假期你有什么旅游打算？",
+    "example_vi": "Kỳ nghỉ bạn có dự định du lịch gì không?",
+    "learned": false
+  },
+  {
+    "word": "起床",
+    "phonetic": "qǐchuáng",
+    "meaning": "Thức dậy",
+    "example": "弟弟每天七点就起床了。",
+    "example_vi": "Em trai mỗi ngày bảy giờ đã thức dậy rồi.",
+    "learned": false
+  },
+  {
+    "word": "睡觉",
+    "phonetic": "shuìjiào",
+    "meaning": "Đi ngủ",
+    "example": "晚上十一点前应该睡觉。",
+    "example_vi": "Nên đi ngủ trước mười một giờ tối.",
+    "learned": false
+  },
+  {
+    "word": "洗澡",
+    "phonetic": "xǐzǎo",
+    "meaning": "Tắm rửa",
+    "example": "运动完洗个热水澡很舒服。",
+    "example_vi": "Tập thể dục xong tắm nước nóng rất dễ chịu.",
+    "learned": false
+  },
+  {
+    "word": "刷牙",
+    "phonetic": "shuāyá",
+    "meaning": "Đánh răng",
+    "example": "早上起床后先刷牙洗脸。",
+    "example_vi": "Sáng ngủ dậy đánh răng rửa mặt trước.",
+    "learned": false
+  },
+  {
+    "word": "穿",
+    "phonetic": "chuān",
+    "meaning": "Mặc (quần áo), đi (giày)",
+    "example": "今天有点冷，多穿一件衣服。",
+    "example_vi": "Hôm nay hơi lạnh, mặc thêm một chiếc áo đi.",
+    "learned": false
+  },
+  {
+    "word": "衣服",
+    "phonetic": "yīfu",
+    "meaning": "Quần áo",
+    "example": "这件白色衣服非常合身。",
+    "example_vi": "Chiếc áo trắng này rất vừa vặn.",
+    "learned": false
+  },
+  {
+    "word": "房间",
+    "phonetic": "fángjiān",
+    "meaning": "Căn phòng",
+    "example": "我的房间朝南，阳光很好。",
+    "example_vi": "Phòng tôi hướng Nam, ánh nắng rất đẹp.",
+    "learned": false
+  },
+  {
+    "word": "房子",
+    "phonetic": "fángzi",
+    "meaning": "Ngôi nhà",
+    "example": "这套房子离地铁站很近。",
+    "example_vi": "Căn nhà này rất gần ga tàu điện ngầm.",
+    "learned": false
+  },
+  {
+    "word": "桌子",
+    "phonetic": "zhuōzi",
+    "meaning": "Cái bàn",
+    "example": "桌子上放着一杯热茶。",
+    "example_vi": "Trên bàn có đặt một tách trà nóng.",
+    "learned": false
+  },
+  {
+    "word": "椅子",
+    "phonetic": "yǐzi",
+    "meaning": "Cái ghế",
+    "example": "请把那把椅子搬过来。",
+    "example_vi": "Làm ơn bê chiếc ghế kia lại đây.",
+    "learned": false
+  },
+  {
+    "word": "床",
+    "phonetic": "chuáng",
+    "meaning": "Cái giường",
+    "example": "这张新床睡起来很软。",
+    "example_vi": "Chiếc giường mới này nằm rất êm.",
+    "learned": false
+  },
+  {
+    "word": "门",
+    "phonetic": "mén",
+    "meaning": "Cánh cửa",
+    "example": "出门前请记得关好门。",
+    "example_vi": "Trước khi ra ngoài nhớ đóng kỹ cửa.",
+    "learned": false
+  },
+  {
+    "word": "窗户",
+    "phonetic": "chuānghu",
+    "meaning": "Cửa sổ",
+    "example": "打开窗户透透气吧。",
+    "example_vi": "Mở cửa sổ ra cho thoáng khí nhé.",
+    "learned": false
+  },
+  {
+    "word": "电脑",
+    "phonetic": "diànnǎo",
+    "meaning": "Máy tính",
+    "example": "我每天用电脑查资料。",
+    "example_vi": "Mỗi ngày tôi dùng máy tính tra tài liệu.",
+    "learned": false
+  },
+  {
+    "word": "手机",
+    "phonetic": "shǒujī",
+    "meaning": "Điện thoại di động",
+    "example": "现在大家用手机付钱很方便。",
+    "example_vi": "Giờ mọi người dùng điện thoại trả tiền rất tiện.",
+    "learned": false
+  },
+  {
+    "word": "电视",
+    "phonetic": "diànshì",
+    "meaning": "Ti vi",
+    "example": "爷爷晚上喜欢看新闻电视。",
+    "example_vi": "Ông nội buổi tối thích xem tin tức trên ti vi.",
+    "learned": false
+  },
+  {
+    "word": "电话",
+    "phonetic": "diànhuà",
+    "meaning": "Điện thoại (cuộc gọi)",
+    "example": "刚才有人给你打电话了。",
+    "example_vi": "Vừa nãy có người gọi điện cho bạn đấy.",
+    "learned": false
+  },
+  {
+    "word": "报纸",
+    "phonetic": "bàozhǐ",
+    "meaning": "Báo giấy",
+    "example": "沙发旁边放着今天的报纸。",
+    "example_vi": "Bên cạnh ghế sofa có đặt tờ báo hôm nay.",
+    "learned": false
+  },
+  {
+    "word": "书",
+    "phonetic": "shū",
+    "meaning": "Sách",
+    "example": "这本中文故事书很有意思。",
+    "example_vi": "Cuốn truyện tiếng Trung này rất thú vị.",
+    "learned": false
+  },
+  {
+    "word": "本子",
+    "phonetic": "běnzi",
+    "meaning": "Quyển vở, sổ tay",
+    "example": "我把新词写在本子上了。",
+    "example_vi": "Tôi đã chép từ mới vào quyển vở rồi.",
+    "learned": false
+  },
+  {
+    "word": "笔",
+    "phonetic": "bǐ",
+    "meaning": "Cây bút",
+    "example": "请问可以借我一支笔吗？",
+    "example_vi": "Xin hỏi có thể cho tôi mượn một cây bút không?",
+    "learned": false
+  },
+  {
+    "word": "杯子",
+    "phonetic": "bēizi",
+    "meaning": "Cái cốc, cái ly",
+    "example": "这个玻璃杯子很漂亮。",
+    "example_vi": "Chiếc cốc thủy tinh này rất đẹp.",
+    "learned": false
+  },
+  {
+    "word": "手表",
+    "phonetic": "shǒubiǎo",
+    "meaning": "Đồng hồ đeo tay",
+    "example": "这块手表是爸爸送的礼物。",
+    "example_vi": "Chiếc đồng hồ này là quà bố tặng.",
+    "learned": false
+  },
+  {
+    "word": "眼镜",
+    "phonetic": "yǎnjìng",
+    "meaning": "Kính mắt",
+    "example": "看书时我需要戴眼镜。",
+    "example_vi": "Khi đọc sách tôi cần đeo kính.",
+    "learned": false
+  },
+  {
+    "word": "伞",
+    "phonetic": "sǎn",
+    "meaning": "Cái ô (dù)",
+    "example": "天阴了，出门带上伞吧。",
+    "example_vi": "Trời âm u rồi, ra ngoài mang theo ô đi.",
+    "learned": false
+  },
+  {
+    "word": "东西",
+    "phonetic": "dōngxi",
+    "meaning": "Đồ đạc, thứ",
+    "example": "超市里的东西又多又新鲜。",
+    "example_vi": "Đồ trong siêu thị vừa nhiều vừa tươi.",
+    "learned": false
+  },
+  {
+    "word": "习惯",
+    "phonetic": "xíguàn",
+    "meaning": "Thói quen; quen với",
+    "example": "我习惯每天早上喝咖啡。",
+    "example_vi": "Tôi quen uống cà phê mỗi buổi sáng.",
     "learned": false
   },
   {
@@ -59,7 +781,414 @@
     "meaning": "Nghỉ ngơi",
     "example": "累了就先休息一会儿吧。",
     "example_vi": "Mệt rồi thì nghỉ ngơi một lát đã nhé.",
-    "topic": "Đời sống",
+    "learned": false
+  },
+  {
+    "word": "打扫",
+    "phonetic": "dǎsǎo",
+    "meaning": "Quét dọn, dọn dẹp",
+    "example": "星期天上午我们一起打扫客厅。",
+    "example_vi": "Sáng Chủ nhật chúng tôi cùng dọn phòng khách.",
+    "learned": false
+  },
+  {
+    "word": "洗",
+    "phonetic": "xǐ",
+    "meaning": "Giặt, rửa",
+    "example": "吃完饭我来洗碗吧。",
+    "example_vi": "Ăn cơm xong để tôi rửa bát cho.",
+    "learned": false
+  },
+  {
+    "word": "做饭",
+    "phonetic": "zuòfàn",
+    "meaning": "Nấu cơm, nấu ăn",
+    "example": "周末我喜欢在家自己做饭。",
+    "example_vi": "Cuối tuần tôi thích tự nấu ăn ở nhà.",
+    "learned": false
+  },
+  {
+    "word": "回家",
+    "phonetic": "huíjiā",
+    "meaning": "Về nhà",
+    "example": "我每天六点半准时回家。",
+    "example_vi": "Mỗi ngày tôi về nhà đúng sáu giờ rưỡi.",
+    "learned": false
+  },
+  {
+    "word": "住",
+    "phonetic": "zhù",
+    "meaning": "Sống, cư trú",
+    "example": "你现在住在城市哪边？",
+    "example_vi": "Bây giờ bạn sống ở khu nào của thành phố?",
+    "learned": false
+  },
+  {
+    "word": "找",
+    "phonetic": "zhǎo",
+    "meaning": "Tìm kiếm",
+    "example": "我在找我的房门钥匙。",
+    "example_vi": "Tôi đang tìm chìa khóa cửa phòng của mình.",
+    "learned": false
+  },
+  {
+    "word": "放",
+    "phonetic": "fàng",
+    "meaning": "Đặt, để",
+    "example": "请把书包放在椅子上。",
+    "example_vi": "Hãy đặt cặp sách lên trên ghế.",
+    "learned": false
+  },
+  {
+    "word": "拿",
+    "phonetic": "ná",
+    "meaning": "Cầm, lấy",
+    "example": "我帮你拿这个重箱子吧。",
+    "example_vi": "Để tôi cầm giúp bạn chiếc vali nặng này nhé.",
+    "learned": false
+  },
+  {
+    "word": "带",
+    "phonetic": "dài",
+    "meaning": "Mang theo, dẫn theo",
+    "example": "去爬山要多带一瓶水。",
+    "example_vi": "Đi leo núi nhớ mang thêm một chai nước.",
+    "learned": false
+  },
+  {
+    "word": "给",
+    "phonetic": "gěi",
+    "meaning": "Cho, đưa cho",
+    "example": "我给你发了一条短信。",
+    "example_vi": "Tôi đã gửi cho bạn một tin nhắn.",
+    "learned": false
+  },
+  {
+    "word": "送",
+    "phonetic": "sòng",
+    "meaning": "Tặng; tiễn, giao hàng",
+    "example": "朋友送了我一盒绿茶。",
+    "example_vi": "Bạn tặng tôi một hộp trà xanh.",
+    "learned": false
+  },
+  {
+    "word": "开",
+    "phonetic": "kāi",
+    "meaning": "Mở; lái (xe)",
+    "example": "屋里太热了，开一下空调吧。",
+    "example_vi": "Trong phòng nóng quá, bật điều hòa một chút đi.",
+    "learned": false
+  },
+  {
+    "word": "吃饭",
+    "phonetic": "chīfàn",
+    "meaning": "Ăn cơm",
+    "example": "我们七点在餐厅一起吃饭。",
+    "example_vi": "Chúng ta ăn cơm cùng nhau ở nhà hàng lúc bảy giờ.",
+    "learned": false
+  },
+  {
+    "word": "喝",
+    "phonetic": "hē",
+    "meaning": "Uống",
+    "example": "早上我喜欢喝一杯温水。",
+    "example_vi": "Buổi sáng tôi thích uống một cốc nước ấm.",
+    "learned": false
+  },
+  {
+    "word": "水",
+    "phonetic": "shuǐ",
+    "meaning": "Nước",
+    "example": "天气热，记得多喝水。",
+    "example_vi": "Trời nóng, nhớ uống nhiều nước nhé.",
+    "learned": false
+  },
+  {
+    "word": "茶",
+    "phonetic": "chá",
+    "meaning": "Trà",
+    "example": "请喝一杯热绿茶吧。",
+    "example_vi": "Mời uống một tách trà xanh nóng nhé.",
+    "learned": false
+  },
+  {
+    "word": "咖啡",
+    "phonetic": "kāfēi",
+    "meaning": "Cà phê",
+    "example": "这家小店的咖啡非常香。",
+    "example_vi": "Cà phê ở quán nhỏ này rất thơm.",
+    "learned": false
+  },
+  {
+    "word": "牛奶",
+    "phonetic": "niúnǎi",
+    "meaning": "Sữa bò",
+    "example": "孩子每天早上喝一杯牛奶。",
+    "example_vi": "Trẻ nhỏ mỗi sáng uống một cốc sữa.",
+    "learned": false
+  },
+  {
+    "word": "米饭",
+    "phonetic": "mǐfàn",
+    "meaning": "Cơm trắng",
+    "example": "服务员，请再来一碗米饭。",
+    "example_vi": "Phục vụ ơi, cho thêm một bát cơm nhé.",
+    "learned": false
+  },
+  {
+    "word": "面条",
+    "phonetic": "miàntiáo",
+    "meaning": "Mì sợi",
+    "example": "我最喜欢吃牛肉面条。",
+    "example_vi": "Tôi thích ăn mì thịt bò nhất.",
+    "learned": false
+  },
+  {
+    "word": "鸡蛋",
+    "phonetic": "jīdàn",
+    "meaning": "Trứng gà",
+    "example": "早饭我吃了一个煮鸡蛋。",
+    "example_vi": "Bữa sáng tôi ăn một quả trứng luộc.",
+    "learned": false
+  },
+  {
+    "word": "水果",
+    "phonetic": "shuǐguǒ",
+    "meaning": "Trái cây",
+    "example": "多吃新鲜水果对身体好。",
+    "example_vi": "Ăn nhiều trái cây tươi tốt cho sức khỏe.",
+    "learned": false
+  },
+  {
+    "word": "苹果",
+    "phonetic": "píngguǒ",
+    "meaning": "Quả táo",
+    "example": "这些红苹果又甜又脆。",
+    "example_vi": "Những quả táo đỏ này vừa ngọt vừa giòn.",
+    "learned": false
+  },
+  {
+    "word": "西瓜",
+    "phonetic": "xīguā",
+    "meaning": "Dưa hấu",
+    "example": "夏天吃冰西瓜最凉快。",
+    "example_vi": "Mùa hè ăn dưa hấu mát lạnh là sảng khoái nhất.",
+    "learned": false
+  },
+  {
+    "word": "菜",
+    "phonetic": "cài",
+    "meaning": "Món ăn, rau",
+    "example": "这家饭馆的川菜味道很正宗。",
+    "example_vi": "Món Tứ Xuyên ở quán này vị rất chuẩn.",
+    "learned": false
+  },
+  {
+    "word": "好吃",
+    "phonetic": "hǎochī",
+    "meaning": "Ngon miệng",
+    "example": "你做的饺子真好吃！",
+    "example_vi": "Bánh chẻo bạn làm ngon thật đấy!",
+    "learned": false
+  },
+  {
+    "word": "买",
+    "phonetic": "mǎi",
+    "meaning": "Mua",
+    "example": "我去楼下超市买点蔬菜。",
+    "example_vi": "Tôi xuống siêu thị dưới nhà mua chút rau.",
+    "learned": false
+  },
+  {
+    "word": "卖",
+    "phonetic": "mài",
+    "meaning": "Bán",
+    "example": "这家水果店卖很多热带水果。",
+    "example_vi": "Cửa hàng hoa quả này bán rất nhiều trái cây nhiệt đới.",
+    "learned": false
+  },
+  {
+    "word": "钱",
+    "phonetic": "qián",
+    "meaning": "Tiền",
+    "example": "请问这双鞋多少钱？",
+    "example_vi": "Xin hỏi đôi giày này bao nhiêu tiền?",
+    "learned": false
+  },
+  {
+    "word": "贵",
+    "phonetic": "guì",
+    "meaning": "Đắt",
+    "example": "这件大衣质量好，但是有点贵。",
+    "example_vi": "Chiếc áo khoác này chất tốt nhưng hơi đắt.",
+    "learned": false
+  },
+  {
+    "word": "便宜",
+    "phonetic": "piányi",
+    "meaning": "Rẻ, phải chăng",
+    "example": "早市的青菜既新鲜又便宜。",
+    "example_vi": "Rau xanh chợ sáng vừa tươi vừa rẻ.",
+    "learned": false
+  },
+  {
+    "word": "商店",
+    "phonetic": "shāngdiàn",
+    "meaning": "Cửa hàng",
+    "example": "街角新开了一家面包商店。",
+    "example_vi": "Góc phố mới mở một cửa hàng bánh mì.",
+    "learned": false
+  },
+  {
+    "word": "饭馆",
+    "phonetic": "fànguǎn",
+    "meaning": "Quán ăn, nhà hàng",
+    "example": "学校旁边有几家便宜的饭馆。",
+    "example_vi": "Bên cạnh trường có vài quán ăn giá rẻ.",
+    "learned": false
+  },
+  {
+    "word": "医院",
+    "phonetic": "yīyuàn",
+    "meaning": "Bệnh viện",
+    "example": "不舒服就早点去医院看看。",
+    "example_vi": "Thấy không khỏe thì sớm đến bệnh viện khám đi.",
+    "learned": false
+  },
+  {
+    "word": "学校",
+    "phonetic": "xuéxiào",
+    "meaning": "Trường học",
+    "example": "我们的学校环境很安静。",
+    "example_vi": "Môi trường trường học của chúng tôi rất yên tĩnh.",
+    "learned": false
+  },
+  {
+    "word": "公园",
+    "phonetic": "gōngyuán",
+    "meaning": "Công viên",
+    "example": "春天公园里开满了花。",
+    "example_vi": "Mùa xuân trong công viên nở đầy hoa.",
+    "learned": false
+  },
+  {
+    "word": "机场",
+    "phonetic": "jīchǎng",
+    "meaning": "Sân bay",
+    "example": "坐地铁去机场大概一小时。",
+    "example_vi": "Đi tàu điện ngầm ra sân bay khoảng một tiếng.",
+    "learned": false
+  },
+  {
+    "word": "火车站",
+    "phonetic": "huǒchēzhàn",
+    "meaning": "Ga tàu hỏa",
+    "example": "火车站离市中心不算远。",
+    "example_vi": "Ga tàu hỏa cách trung tâm thành phố không xa lắm.",
+    "learned": false
+  },
+  {
+    "word": "公共汽车",
+    "phonetic": "gōnggòng qìchē",
+    "meaning": "Xe buýt công cộng",
+    "example": "我每天坐公共汽车去公司。",
+    "example_vi": "Mỗi ngày tôi đi xe buýt đến công ty.",
+    "learned": false
+  },
+  {
+    "word": "出租车",
+    "phonetic": "chūzūchē",
+    "meaning": "Xe taxi",
+    "example": "下雨了，我们打出租车回去吧。",
+    "example_vi": "Trời mưa rồi, chúng ta bắt taxi về nhé.",
+    "learned": false
+  },
+  {
+    "word": "飞机",
+    "phonetic": "fēijī",
+    "meaning": "Máy bay",
+    "example": "这班飞机上午十点起飞。",
+    "example_vi": "Chuyến bay này cất cánh lúc mười giờ sáng.",
+    "learned": false
+  },
+  {
+    "word": "路",
+    "phonetic": "lù",
+    "meaning": "Con đường",
+    "example": "上班高峰期这条路常堵车。",
+    "example_vi": "Giờ cao điểm đi làm con đường này hay tắc xe.",
+    "learned": false
+  },
+  {
+    "word": "前面",
+    "phonetic": "qiánmiàn",
+    "meaning": "Phía trước",
+    "example": "药店就在前面十字路口。",
+    "example_vi": "Hiệu thuốc nằm ngay ngã tư phía trước.",
+    "learned": false
+  },
+  {
+    "word": "后面",
+    "phonetic": "hòumiàn",
+    "meaning": "Phía sau",
+    "example": "图书馆后面有一个小花园。",
+    "example_vi": "Phía sau thư viện có một khu vườn nhỏ.",
+    "learned": false
+  },
+  {
+    "word": "左边",
+    "phonetic": "zuǒbiān",
+    "meaning": "Bên trái",
+    "example": "银行在邮局的左边。",
+    "example_vi": "Ngân hàng nằm ở bên trái bưu điện.",
+    "learned": false
+  },
+  {
+    "word": "右边",
+    "phonetic": "yòubiān",
+    "meaning": "Bên phải",
+    "example": "请往右边走两百米。",
+    "example_vi": "Xin đi về phía bên phải hai trăm mét.",
+    "learned": false
+  },
+  {
+    "word": "旁边",
+    "phonetic": "pángbiān",
+    "meaning": "Bên cạnh",
+    "example": "我家旁边就是地铁出口。",
+    "example_vi": "Ngay bên cạnh nhà tôi là lối ra tàu điện ngầm.",
+    "learned": false
+  },
+  {
+    "word": "外面",
+    "phonetic": "wàimiàn",
+    "meaning": "Bên ngoài",
+    "example": "外面风很大，戴上帽子吧。",
+    "example_vi": "Bên ngoài gió rất to, đội mũ vào nhé.",
+    "learned": false
+  },
+  {
+    "word": "里面",
+    "phonetic": "lǐmiàn",
+    "meaning": "Bên trong",
+    "example": "盒子里面装着一套茶具。",
+    "example_vi": "Bên trong hộp đựng một bộ ấm trà.",
+    "learned": false
+  },
+  {
+    "word": "近",
+    "phonetic": "jìn",
+    "meaning": "Gần",
+    "example": "新公司离我家非常近。",
+    "example_vi": "Công ty mới rất gần nhà tôi.",
+    "learned": false
+  },
+  {
+    "word": "远",
+    "phonetic": "yuǎn",
+    "meaning": "Xa",
+    "example": "海边离市区有一点远。",
+    "example_vi": "Bờ biển cách nội thành hơi xa một chút.",
     "learned": false
   },
   {
@@ -67,44 +1196,407 @@
     "phonetic": "fāngbiàn",
     "meaning": "Thuận tiện, tiện lợi",
     "example": "这里坐地铁非常方便。",
-    "example_vi": "Ở đây đi tàu điện ngầm rất tiện lợi.",
-    "topic": "Đời sống",
+    "example_vi": "Ở đây đi tàu điện ngầm vô cùng tiện lợi.",
     "learned": false
   },
   {
-    "word": "准备",
-    "phonetic": "zhǔnbèi",
-    "meaning": "Chuẩn bị",
-    "example": "妈妈正在准备晚饭。",
-    "example_vi": "Mẹ đang chuẩn bị bữa tối.",
-    "topic": "Đời sống",
+    "word": "说话",
+    "phonetic": "shuōhuà",
+    "meaning": "Nói chuyện",
+    "example": "图书馆里请小声说话。",
+    "example_vi": "Trong thư viện xin vui lòng nói nhỏ.",
     "learned": false
   },
   {
-    "word": "帮助",
-    "phonetic": "bāngzhù",
-    "meaning": "Giúp đỡ",
-    "example": "非常感谢你的帮助。",
-    "example_vi": "Vô cùng cảm ơn sự giúp đỡ của bạn.",
-    "topic": "Đời sống",
+    "word": "听",
+    "phonetic": "tīng",
+    "meaning": "Nghe",
+    "example": "我喜欢一边散步一边听播客。",
+    "example_vi": "Tôi thích vừa đi dạo vừa nghe podcast.",
+    "learned": false
+  },
+  {
+    "word": "看",
+    "phonetic": "kàn",
+    "meaning": "Nhìn, xem, đọc",
+    "example": "周末我看了两本好书。",
+    "example_vi": "Cuối tuần tôi đã đọc hai cuốn sách hay.",
+    "learned": false
+  },
+  {
+    "word": "读",
+    "phonetic": "dú",
+    "meaning": "Đọc to, đọc sách",
+    "example": "每天大声读课文能练发音。",
+    "example_vi": "Mỗi ngày đọc to bài khóa giúp luyện phát âm.",
+    "learned": false
+  },
+  {
+    "word": "写",
+    "phonetic": "xiě",
+    "meaning": "Viết",
+    "example": "她的汉字写得非常整齐。",
+    "example_vi": "Chữ Hán của cô ấy viết rất ngay ngắn.",
+    "learned": false
+  },
+  {
+    "word": "学习",
+    "phonetic": "xuéxí",
+    "meaning": "Học tập",
+    "example": "学习一门新语言需要坚持。",
+    "example_vi": "Học một ngôn ngữ mới cần sự kiên trì.",
+    "learned": false
+  },
+  {
+    "word": "汉语",
+    "phonetic": "Hànyǔ",
+    "meaning": "Tiếng Hán, tiếng Trung",
+    "example": "你学习汉语多长时间了？",
+    "example_vi": "Bạn học tiếng Trung được bao lâu rồi?",
+    "learned": false
+  },
+  {
+    "word": "字",
+    "phonetic": "zì",
+    "meaning": "Chữ viết",
+    "example": "请问这个字怎么念？",
+    "example_vi": "Xin hỏi chữ này đọc như thế nào?",
+    "learned": false
+  },
+  {
+    "word": "问题",
+    "phonetic": "wèntí",
+    "meaning": "Câu hỏi, vấn đề",
+    "example": "如果你有问题可以问我。",
+    "example_vi": "Nếu bạn có câu hỏi cứ hỏi tôi nhé.",
+    "learned": false
+  },
+  {
+    "word": "回答",
+    "phonetic": "huídá",
+    "meaning": "Trả lời",
+    "example": "他很快回答了老师的问题。",
+    "example_vi": "Cậu ấy nhanh chóng trả lời câu hỏi của thầy.",
+    "learned": false
+  },
+  {
+    "word": "明白",
+    "phonetic": "míngbai",
+    "meaning": "Hiểu rõ",
+    "example": "老师讲得清楚，我明白了。",
+    "example_vi": "Thầy giảng rõ ràng, tôi đã hiểu rồi.",
+    "learned": false
+  },
+  {
+    "word": "知道",
+    "phonetic": "zhīdào",
+    "meaning": "Biết",
+    "example": "你知道附近哪有邮局吗？",
+    "example_vi": "Bạn có biết gần đây có bưu điện ở đâu không?",
+    "learned": false
+  },
+  {
+    "word": "觉得",
+    "phonetic": "juéde",
+    "meaning": "Cảm thấy, cho rằng",
+    "example": "我觉得这个办法很不错。",
+    "example_vi": "Tôi cảm thấy cách này rất ổn.",
+    "learned": false
+  },
+  {
+    "word": "想",
+    "phonetic": "xiǎng",
+    "meaning": "Muốn, nghĩ, nhớ",
+    "example": "我想今年秋天去旅行。",
+    "example_vi": "Tôi muốn đi du lịch vào mùa thu năm nay.",
+    "learned": false
+  },
+  {
+    "word": "喜欢",
+    "phonetic": "xǐhuan",
+    "meaning": "Thích",
+    "example": "我很喜欢喝不加糖的红茶。",
+    "example_vi": "Tôi rất thích uống hồng trà không đường.",
+    "learned": false
+  },
+  {
+    "word": "爱",
+    "phonetic": "ài",
+    "meaning": "Yêu, yêu thích",
+    "example": "奶奶非常爱看京剧。",
+    "example_vi": "Bà nội rất thích xem Kinh kịch.",
+    "learned": false
+  },
+  {
+    "word": "希望",
+    "phonetic": "xīwàng",
+    "meaning": "Hy vọng",
+    "example": "希望明天能有一个好天气。",
+    "example_vi": "Hy vọng ngày mai sẽ có thời tiết đẹp.",
+    "learned": false
+  },
+  {
+    "word": "高兴",
+    "phonetic": "gāoxìng",
+    "meaning": "Vui vẻ, phấn khởi",
+    "example": "听到这个好消息我很高兴。",
+    "example_vi": "Nghe tin tốt này tôi rất vui.",
+    "learned": false
+  },
+  {
+    "word": "快乐",
+    "phonetic": "kuàilè",
+    "meaning": "Vui vẻ, hạnh phúc",
+    "example": "祝大家新年快乐，身体健康！",
+    "example_vi": "Chúc mọi người năm mới vui vẻ, dồi dào sức khỏe!",
+    "learned": false
+  },
+  {
+    "word": "累",
+    "phonetic": "lèi",
+    "meaning": "Mệt mỏi",
+    "example": "走了一整天路，脚有点累。",
+    "example_vi": "Đi bộ cả ngày, chân hơi mỏi rồi.",
+    "learned": false
+  },
+  {
+    "word": "忙",
+    "phonetic": "máng",
+    "meaning": "Bận rộn",
+    "example": "最近工作特别忙，很少出门。",
+    "example_vi": "Gần đây công việc rất bận, ít khi ra ngoài.",
+    "learned": false
+  },
+  {
+    "word": "天气",
+    "phonetic": "tiānqì",
+    "meaning": "Thời tiết",
+    "example": "秋天是一年里天气最舒服的时候。",
+    "example_vi": "Mùa thu là lúc thời tiết dễ chịu nhất trong năm.",
+    "learned": false
+  },
+  {
+    "word": "下雨",
+    "phonetic": "xiàyǔ",
+    "meaning": "Trời mưa",
+    "example": "下午突然开始下雨了。",
+    "example_vi": "Buổi chiều trời đột nhiên đổ mưa.",
+    "learned": false
+  },
+  {
+    "word": "下雪",
+    "phonetic": "xiàxuě",
+    "meaning": "Tuyết rơi",
+    "example": "北方冬天经常下雪。",
+    "example_vi": "Mùa đông miền Bắc thường có tuyết rơi.",
+    "learned": false
+  },
+  {
+    "word": "晴",
+    "phonetic": "qíng",
+    "meaning": "Nắng, trời quang đãng",
+    "example": "明天天气预报说是晴天。",
+    "example_vi": "Dự báo thời tiết nói ngày mai trời nắng đẹp.",
+    "learned": false
+  },
+  {
+    "word": "阴",
+    "phonetic": "yīn",
+    "meaning": "Âm u, nhiều mây",
+    "example": "今天是阴天，不太热。",
+    "example_vi": "Hôm nay trời âm u, không nóng lắm.",
+    "learned": false
+  },
+  {
+    "word": "热",
+    "phonetic": "rè",
+    "meaning": "Nóng",
+    "example": "七八月份这里非常热。",
+    "example_vi": "Tháng Bảy tháng Tám ở đây rất nóng.",
+    "learned": false
+  },
+  {
+    "word": "冷",
+    "phonetic": "lěng",
+    "meaning": "Lạnh",
+    "example": "早上出门觉得有点冷。",
+    "example_vi": "Sáng ra ngoài thấy hơi lạnh.",
     "learned": false
   },
   {
     "word": "身体",
     "phonetic": "shēntǐ",
-    "meaning": "Sức khỏe, cơ thể",
+    "meaning": "Cơ thể, sức khỏe",
     "example": "多运动对身体很有好处。",
     "example_vi": "Vận động nhiều rất tốt cho sức khỏe.",
-    "topic": "Đời sống",
     "learned": false
   },
   {
-    "word": "回家",
-    "phonetic": "huíjiā",
-    "meaning": "Về nhà",
-    "example": "我每天六点半回家。",
-    "example_vi": "Mỗi ngày tôi về nhà lúc sáu giờ rưỡi.",
-    "topic": "Đời sống",
+    "word": "生病",
+    "phonetic": "shēngbìng",
+    "meaning": "Bị ốm, mắc bệnh",
+    "example": "天冷了要注意保暖，别生病。",
+    "example_vi": "Trời lạnh nhớ giữ ấm, đừng để bị ốm.",
+    "learned": false
+  },
+  {
+    "word": "吃药",
+    "phonetic": "chīyào",
+    "meaning": "Uống thuốc",
+    "example": "医生让我按时吃药多喝水。",
+    "example_vi": "Bác sĩ dặn tôi uống thuốc đúng giờ và uống nhiều nước.",
+    "learned": false
+  },
+  {
+    "word": "运动",
+    "phonetic": "yùndòng",
+    "meaning": "Vận động, thể thao",
+    "example": "你平时最喜欢什么运动？",
+    "example_vi": "Bình thường bạn thích môn thể thao nào nhất?",
+    "learned": false
+  },
+  {
+    "word": "跑步",
+    "phonetic": "pǎobù",
+    "meaning": "Chạy bộ",
+    "example": "他每天绕着湖边跑步半小时。",
+    "example_vi": "Anh ấy mỗi ngày chạy bộ quanh hồ nửa tiếng.",
+    "learned": false
+  },
+  {
+    "word": "游泳",
+    "phonetic": "yóuyǒng",
+    "meaning": "Bơi lội",
+    "example": "夏天去游泳池游泳真爽。",
+    "example_vi": "Mùa hè đi bể bơi bơi thật sảng khoái.",
+    "learned": false
+  },
+  {
+    "word": "唱歌",
+    "phonetic": "chànggē",
+    "meaning": "Ca hát",
+    "example": "妹妹唱歌的声音很好听。",
+    "example_vi": "Giọng hát của em gái rất hay.",
+    "learned": false
+  },
+  {
+    "word": "跳舞",
+    "phonetic": "tiàowǔ",
+    "meaning": "Khiêu vũ, nhảy múa",
+    "example": "晚会上大家一起开心跳舞。",
+    "example_vi": "Trong buổi tiệc mọi người cùng nhảy múa vui vẻ.",
+    "learned": false
+  },
+  {
+    "word": "电影",
+    "phonetic": "diànyǐng",
+    "meaning": "Phim điện ảnh",
+    "example": "这部喜剧电影非常精彩。",
+    "example_vi": "Bộ phim hài này vô cùng hấp dẫn.",
+    "learned": false
+  },
+  {
+    "word": "音乐",
+    "phonetic": "yīnyuè",
+    "meaning": "Âm nhạc",
+    "example": "轻音乐能帮我放松心情。",
+    "example_vi": "Nhạc nhẹ giúp tôi thư giãn tinh thần.",
+    "learned": false
+  },
+  {
+    "word": "旅游",
+    "phonetic": "lǚyóu",
+    "meaning": "Du lịch",
+    "example": "放假时我们全家去海边旅游。",
+    "example_vi": "Kỳ nghỉ cả nhà tôi đi du lịch biển.",
+    "learned": false
+  },
+  {
+    "word": "照片",
+    "phonetic": "zhàopiàn",
+    "meaning": "Bức ảnh",
+    "example": "这张风景照片拍得真美。",
+    "example_vi": "Bức ảnh phong cảnh này chụp đẹp quá.",
+    "learned": false
+  },
+  {
+    "word": "颜色",
+    "phonetic": "yánsè",
+    "meaning": "Màu sắc",
+    "example": "你更喜欢蓝色还是绿色颜色？",
+    "example_vi": "Bạn thích màu xanh lam hay xanh lá hơn?",
+    "learned": false
+  },
+  {
+    "word": "漂亮",
+    "phonetic": "piàoliang",
+    "meaning": "Xinh đẹp, đẹp mắt",
+    "example": "这座城市夜景非常漂亮。",
+    "example_vi": "Cảnh đêm của thành phố này rất đẹp.",
+    "learned": false
+  },
+  {
+    "word": "干净",
+    "phonetic": "gānjìng",
+    "meaning": "Sạch sẽ",
+    "example": "房间收拾得干干净净的。",
+    "example_vi": "Căn phòng được dọn dẹp sạch sẽ tinh tươm.",
+    "learned": false
+  },
+  {
+    "word": "新",
+    "phonetic": "xīn",
+    "meaning": "Mới",
+    "example": "我换了一部新手机。",
+    "example_vi": "Tôi vừa đổi một chiếc điện thoại mới.",
+    "learned": false
+  },
+  {
+    "word": "旧",
+    "phonetic": "jiù",
+    "meaning": "Cũ",
+    "example": "这本旧词典我用了五年。",
+    "example_vi": "Cuốn từ điển cũ này tôi đã dùng năm năm.",
+    "learned": false
+  },
+  {
+    "word": "大",
+    "phonetic": "dà",
+    "meaning": "To, lớn",
+    "example": "这个客厅又大又明亮。",
+    "example_vi": "Phòng khách này vừa rộng vừa sáng sủa.",
+    "learned": false
+  },
+  {
+    "word": "小",
+    "phonetic": "xiǎo",
+    "meaning": "Nhỏ, bé",
+    "example": "巷子里藏着一家温馨的小咖啡馆。",
+    "example_vi": "Trong ngõ có một quán cà phê nhỏ ấm cúng.",
+    "learned": false
+  },
+  {
+    "word": "多",
+    "phonetic": "duō",
+    "meaning": "Nhiều",
+    "example": "周末商场里的人非常多。",
+    "example_vi": "Cuối tuần người trong trung tâm thương mại rất đông.",
+    "learned": false
+  },
+  {
+    "word": "少",
+    "phonetic": "shǎo",
+    "meaning": "Ít",
+    "example": "早上七点前路上车很少。",
+    "example_vi": "Trước bảy giờ sáng trên đường rất ít xe.",
+    "learned": false
+  },
+  {
+    "word": "重要",
+    "phonetic": "zhòngyào",
+    "meaning": "Quan trọng",
+    "example": "健康比什么都重要。",
+    "example_vi": "Sức khỏe quan trọng hơn bất cứ điều gì.",
     "learned": false
   }
 ]

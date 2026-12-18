@@ -1,0 +1,1602 @@
+[
+  {
+    "word": "工作",
+    "phonetic": "gōngzuò",
+    "meaning": "Công việc, làm việc",
+    "example": "她对现在这份工作非常满意。",
+    "example_vi": "Cô ấy rất hài lòng với công việc hiện tại.",
+    "learned": false
+  },
+  {
+    "word": "公司",
+    "phonetic": "gōngsī",
+    "meaning": "Công ty",
+    "example": "我们公司今年搬进了新写字楼。",
+    "example_vi": "Công ty chúng tôi năm nay chuyển sang tòa nhà văn phòng mới.",
+    "learned": false
+  },
+  {
+    "word": "办公室",
+    "phonetic": "bàngōngshì",
+    "meaning": "Văn phòng làm việc",
+    "example": "经理正在办公室里看文件。",
+    "example_vi": "Quản lý đang xem tài liệu trong văn phòng.",
+    "learned": false
+  },
+  {
+    "word": "同事",
+    "phonetic": "tóngshì",
+    "meaning": "Đồng nghiệp",
+    "example": "新来的同事热情又细心。",
+    "example_vi": "Đồng nghiệp mới đến vừa nhiệt tình vừa cẩn thận.",
+    "learned": false
+  },
+  {
+    "word": "经理",
+    "phonetic": "jīnglǐ",
+    "meaning": "Giám đốc, quản lý",
+    "example": "李经理明天要去深圳出差。",
+    "example_vi": "Giám đốc Lý ngày mai đi công tác Thâm Quyến.",
+    "learned": false
+  },
+  {
+    "word": "老板",
+    "phonetic": "lǎobǎn",
+    "meaning": "Ông chủ, sếp",
+    "example": "老板很支持员工提出新想法。",
+    "example_vi": "Sếp rất ủng hộ nhân viên đề xuất ý tưởng mới.",
+    "learned": false
+  },
+  {
+    "word": "员工",
+    "phonetic": "yuángōng",
+    "meaning": "Nhân viên công ty",
+    "example": "每位员工每年都有带薪年假。",
+    "example_vi": "Mỗi nhân viên hằng năm đều có phép năm hưởng lương.",
+    "learned": false
+  },
+  {
+    "word": "职员",
+    "phonetic": "zhíyuán",
+    "meaning": "Nhân viên văn phòng",
+    "example": "他是银行里一名经验丰富的职员。",
+    "example_vi": "Anh ấy là nhân viên giàu kinh nghiệm tại ngân hàng.",
+    "learned": false
+  },
+  {
+    "word": "面试",
+    "phonetic": "miànshì",
+    "meaning": "Phỏng vấn xin việc",
+    "example": "明天上午十点我有一场面试。",
+    "example_vi": "Mười giờ sáng mai tôi có một buổi phỏng vấn.",
+    "learned": false
+  },
+  {
+    "word": "简历",
+    "phonetic": "jiǎnlì",
+    "meaning": "Sơ yếu lý lịch (CV)",
+    "example": "投递简历前再检查一遍错别字。",
+    "example_vi": "Trước khi gửi CV hãy kiểm tra lại lỗi chính tả một lần nữa.",
+    "learned": false
+  },
+  {
+    "word": "招聘",
+    "phonetic": "zhāopìn",
+    "meaning": "Tuyển dụng",
+    "example": "技术部门正在招聘两位程序员。",
+    "example_vi": "Phòng kỹ thuật đang tuyển hai lập trình viên.",
+    "learned": false
+  },
+  {
+    "word": "应聘",
+    "phonetic": "yìngpìn",
+    "meaning": "Ứng tuyển",
+    "example": "有三十多位毕业生来应聘这个岗位。",
+    "example_vi": "Có hơn ba mươi sinh viên tốt nghiệp ứng tuyển vị trí này.",
+    "learned": false
+  },
+  {
+    "word": "录用",
+    "phonetic": "lùyòng",
+    "meaning": "Tuyển nhận chính thức",
+    "example": "经过两轮考核，她顺利被录用了。",
+    "example_vi": "Qua hai vòng đánh giá, cô ấy đã thuận lợi được nhận.",
+    "learned": false
+  },
+  {
+    "word": "岗位",
+    "phonetic": "gǎngwèi",
+    "meaning": "Vị trí công tác",
+    "example": "这个岗位需要良好的沟通能力。",
+    "example_vi": "Vị trí này đòi hỏi khả năng giao tiếp tốt.",
+    "learned": false
+  },
+  {
+    "word": "职业",
+    "phonetic": "zhíyè",
+    "meaning": "Nghề nghiệp",
+    "example": "选择适合自己的职业非常重要。",
+    "example_vi": "Chọn nghề nghiệp phù hợp với bản thân rất quan trọng.",
+    "learned": false
+  },
+  {
+    "word": "行业",
+    "phonetic": "hángyè",
+    "meaning": "Ngành nghề, lĩnh vực",
+    "example": "新能源行业近年来发展很快。",
+    "example_vi": "Ngành năng lượng mới gần đây phát triển rất nhanh.",
+    "learned": false
+  },
+  {
+    "word": "经验",
+    "phonetic": "jīngyàn",
+    "meaning": "Kinh nghiệm làm việc",
+    "example": "她有五年项目管理的丰富经验。",
+    "example_vi": "Cô ấy có năm năm kinh nghiệm quản lý dự án phong phú.",
+    "learned": false
+  },
+  {
+    "word": "能力",
+    "phonetic": "nénglì",
+    "meaning": "Năng lực, khả năng",
+    "example": "团队合作能力在职场很关键。",
+    "example_vi": "Khả năng làm việc nhóm rất quan trọng nơi công sở.",
+    "learned": false
+  },
+  {
+    "word": "专业",
+    "phonetic": "zhuānyè",
+    "meaning": "Chuyên ngành; chuyên nghiệp",
+    "example": "他的服务态度非常专业。",
+    "example_vi": "Thái độ phục vụ của anh ấy rất chuyên nghiệp.",
+    "learned": false
+  },
+  {
+    "word": "负责",
+    "phonetic": "fùzé",
+    "meaning": "Phụ trách, chịu trách nhiệm",
+    "example": "我主要负责与海外客户沟通。",
+    "example_vi": "Tôi chủ yếu phụ trách trao đổi với khách hàng nước ngoài.",
+    "learned": false
+  },
+  {
+    "word": "任务",
+    "phonetic": "rènwu",
+    "meaning": "Nhiệm vụ được giao",
+    "example": "大家齐心协力提前完成了任务。",
+    "example_vi": "Mọi người đồng lòng hoàn thành nhiệm vụ trước hạn.",
+    "learned": false
+  },
+  {
+    "word": "项目",
+    "phonetic": "xiàngmù",
+    "meaning": "Dự án",
+    "example": "这个新项目下个月正式启动。",
+    "example_vi": "Dự án mới này chính thức khởi động vào tháng sau.",
+    "learned": false
+  },
+  {
+    "word": "计划",
+    "phonetic": "jìhuà",
+    "meaning": "Kế hoạch",
+    "example": "请在下周五前提交季度计划。",
+    "example_vi": "Vui lòng nộp kế hoạch quý trước thứ Sáu tuần sau.",
+    "learned": false
+  },
+  {
+    "word": "安排",
+    "phonetic": "ānpái",
+    "meaning": "Sắp xếp, bố trí",
+    "example": "秘书已经安排好了明天的行程。",
+    "example_vi": "Thư ký đã sắp xếp xong lịch trình ngày mai.",
+    "learned": false
+  },
+  {
+    "word": "会议",
+    "phonetic": "huìyì",
+    "meaning": "Cuộc họp, hội nghị",
+    "example": "下午两点在三楼开项目会议。",
+    "example_vi": "Hai giờ chiều họp dự án ở tầng ba.",
+    "learned": false
+  },
+  {
+    "word": "讨论",
+    "phonetic": "tǎolùn",
+    "meaning": "Thảo luận, bàn bạc",
+    "example": "我们开会讨论了新产品方案。",
+    "example_vi": "Chúng tôi đã họp thảo luận phương án sản phẩm mới.",
+    "learned": false
+  },
+  {
+    "word": "商量",
+    "phonetic": "shāngliang",
+    "meaning": "Thương lượng, bàn bạc cùng nhau",
+    "example": "这件事需要和大家商量一下。",
+    "example_vi": "Việc này cần bàn bạc một chút với mọi người.",
+    "learned": false
+  },
+  {
+    "word": "决定",
+    "phonetic": "juédìng",
+    "meaning": "Quyết định",
+    "example": "公司决定明年扩大线上业务。",
+    "example_vi": "Công ty quyết định mở rộng mảng trực tuyến năm tới.",
+    "learned": false
+  },
+  {
+    "word": "通知",
+    "phonetic": "tōngzhī",
+    "meaning": "Thông báo",
+    "example": "请大家注意查看邮箱里的通知。",
+    "example_vi": "Mọi người chú ý kiểm tra thông báo trong hộp thư.",
+    "learned": false
+  },
+  {
+    "word": "报告",
+    "phonetic": "bàogào",
+    "meaning": "Báo cáo",
+    "example": "请在下班前提交这份数据报告。",
+    "example_vi": "Vui lòng nộp bản báo cáo số liệu này trước khi tan làm.",
+    "learned": false
+  },
+  {
+    "word": "总结",
+    "phonetic": "zǒngjié",
+    "meaning": "Tổng kết, đúc kết",
+    "example": "年底各部门都要写工作总结。",
+    "example_vi": "Cuối năm các phòng ban đều phải viết tổng kết công việc.",
+    "learned": false
+  },
+  {
+    "word": "文件",
+    "phonetic": "wénjiàn",
+    "meaning": "Tài liệu, hồ sơ",
+    "example": "请把签好字的文件发给我。",
+    "example_vi": "Xin gửi cho tôi tài liệu đã ký tên.",
+    "learned": false
+  },
+  {
+    "word": "资料",
+    "phonetic": "zīliào",
+    "meaning": "Tư liệu, dữ liệu tham khảo",
+    "example": "会议前我整理好了全部参考资料。",
+    "example_vi": "Trước cuộc họp tôi đã sắp xếp xong toàn bộ tài liệu tham khảo.",
+    "learned": false
+  },
+  {
+    "word": "表格",
+    "phonetic": "biǎogé",
+    "meaning": "Biểu mẫu, bảng biểu",
+    "example": "请按要求填写这张申请表格。",
+    "example_vi": "Xin điền vào mẫu đơn này theo đúng yêu cầu.",
+    "learned": false
+  },
+  {
+    "word": "邮件",
+    "phonetic": "yóujiàn",
+    "meaning": "Thư điện tử (email)",
+    "example": "我每天早上先回复重要邮件。",
+    "example_vi": "Mỗi sáng tôi trả lời các email quan trọng trước.",
+    "learned": false
+  },
+  {
+    "word": "合同",
+    "phonetic": "hétong",
+    "meaning": "Hợp đồng",
+    "example": "双方仔细核对后签署了合同。",
+    "example_vi": "Hai bên đối chiếu kỹ lưỡng rồi ký hợp đồng.",
+    "learned": false
+  },
+  {
+    "word": "签字",
+    "phonetic": "qiānzì",
+    "meaning": "Ký tên",
+    "example": "请在合同最后一页签字确认。",
+    "example_vi": "Vui lòng ký xác nhận ở trang cuối hợp đồng.",
+    "learned": false
+  },
+  {
+    "word": "印章",
+    "phonetic": "yìnzhāng",
+    "meaning": "Con dấu công ty",
+    "example": "这份证明需要盖公司印章。",
+    "example_vi": "Giấy xác nhận này cần đóng dấu công ty.",
+    "learned": false
+  },
+  {
+    "word": "上班",
+    "phonetic": "shàngbān",
+    "meaning": "Đi làm, vào ca",
+    "example": "我每天早上八点半准时上班。",
+    "example_vi": "Mỗi sáng tám giờ rưỡi tôi đi làm đúng giờ.",
+    "learned": false
+  },
+  {
+    "word": "下班",
+    "phonetic": "xiàbān",
+    "meaning": "Tan làm",
+    "example": "下班后我常去健身房锻炼。",
+    "example_vi": "Tan làm tôi thường đến phòng tập rèn luyện.",
+    "learned": false
+  },
+  {
+    "word": "加班",
+    "phonetic": "jiābān",
+    "meaning": "Tăng ca, làm thêm giờ",
+    "example": "为了赶项目进度，今晚要加班两小时。",
+    "example_vi": "Để kịp tiến độ dự án, tối nay cần tăng ca hai tiếng.",
+    "learned": false
+  },
+  {
+    "word": "出差",
+    "phonetic": "chūchāi",
+    "meaning": "Đi công tác",
+    "example": "下周我要去广州出差三天。",
+    "example_vi": "Tuần sau tôi phải đi công tác Quảng Châu ba ngày.",
+    "learned": false
+  },
+  {
+    "word": "请假",
+    "phonetic": "qǐngjià",
+    "meaning": "Xin nghỉ phép",
+    "example": "家里有点急事，我想请假一天。",
+    "example_vi": "Nhà có chút việc gấp, tôi muốn xin nghỉ một ngày.",
+    "learned": false
+  },
+  {
+    "word": "工资",
+    "phonetic": "gōngzī",
+    "meaning": "Tiền lương",
+    "example": "公司每月十号准时发工资。",
+    "example_vi": "Công ty phát lương đúng ngày mùng mười hằng tháng.",
+    "learned": false
+  },
+  {
+    "word": "奖金",
+    "phonetic": "jiǎngjīn",
+    "meaning": "Tiền thưởng",
+    "example": "表现优秀的团队获得了季度奖金。",
+    "example_vi": "Nhóm có thành tích xuất sắc nhận được thưởng quý.",
+    "learned": false
+  },
+  {
+    "word": "福利",
+    "phonetic": "fúlì",
+    "meaning": "Phúc lợi nhân viên",
+    "example": "这家公司的员工福利非常完善。",
+    "example_vi": "Chế độ phúc lợi nhân viên của công ty này rất đầy đủ.",
+    "learned": false
+  },
+  {
+    "word": "升职",
+    "phonetic": "shēngzhí",
+    "meaning": "Thăng chức",
+    "example": "工作三年后，他顺利升职为部门主管。",
+    "example_vi": "Sau ba năm làm việc, anh ấy thuận lợi thăng chức trưởng bộ phận.",
+    "learned": false
+  },
+  {
+    "word": "加薪",
+    "phonetic": "jiāxīn",
+    "meaning": "Tăng lương",
+    "example": "年度考核优秀就能获得加薪机会。",
+    "example_vi": "Đánh giá năm đạt xuất sắc sẽ có cơ hội tăng lương.",
+    "learned": false
+  },
+  {
+    "word": "辞职",
+    "phonetic": "cízhí",
+    "meaning": "Xin nghỉ việc, từ chức",
+    "example": "他决定辞职回老家创业。",
+    "example_vi": "Anh ấy quyết định nghỉ việc về quê khởi nghiệp.",
+    "learned": false
+  },
+  {
+    "word": "退休",
+    "phonetic": "tuìxiū",
+    "meaning": "Nghỉ hưu",
+    "example": "王师傅明年就到年龄退休了。",
+    "example_vi": "Chú Vương năm sau là đến tuổi nghỉ hưu rồi.",
+    "learned": false
+  },
+  {
+    "word": "培训",
+    "phonetic": "péixùn",
+    "meaning": "Đào tạo nghiệp vụ",
+    "example": "新入职员工要参加一周岗前培训。",
+    "example_vi": "Nhân viên mới tham gia một tuần đào tạo đầu vào.",
+    "learned": false
+  },
+  {
+    "word": "实习",
+    "phonetic": "shíxí",
+    "meaning": "Thực tập",
+    "example": "大四那年我在一家广告公司实习。",
+    "example_vi": "Năm tư đại học tôi thực tập tại một công ty quảng cáo.",
+    "learned": false
+  },
+  {
+    "word": "效率",
+    "phonetic": "xiàolǜ",
+    "meaning": "Hiệu suất làm việc",
+    "example": "使用新工具大大提高了办公效率。",
+    "example_vi": "Dùng công cụ mới nâng cao đáng kể hiệu suất văn phòng.",
+    "learned": false
+  },
+  {
+    "word": "进度",
+    "phonetic": "jìndù",
+    "meaning": "Tiến độ công việc",
+    "example": "每周五我们要汇报项目最新进度。",
+    "example_vi": "Thứ Sáu hằng tuần chúng tôi báo cáo tiến độ dự án mới nhất.",
+    "learned": false
+  },
+  {
+    "word": "按时",
+    "phonetic": "ànshí",
+    "meaning": "Đúng giờ, đúng hạn",
+    "example": "所有订单必须按时交付给客户。",
+    "example_vi": "Mọi đơn hàng phải được giao đúng hạn cho khách.",
+    "learned": false
+  },
+  {
+    "word": "提前",
+    "phonetic": "tíqián",
+    "meaning": "Trước thời hạn, sớm hơn",
+    "example": "我们提前两天完成了测试工作。",
+    "example_vi": "Chúng tôi hoàn thành việc kiểm thử sớm hơn hai ngày.",
+    "learned": false
+  },
+  {
+    "word": "推迟",
+    "phonetic": "tuīchí",
+    "meaning": "Hoãn lại, dời lịch",
+    "example": "因为天气原因，活动推迟到下周。",
+    "example_vi": "Vì lý do thời tiết, sự kiện hoãn sang tuần sau.",
+    "learned": false
+  },
+  {
+    "word": "取消",
+    "phonetic": "qǔxiāo",
+    "meaning": "Hủy bỏ",
+    "example": "原定下午的电话会议临时取消了。",
+    "example_vi": "Cuộc họp điện thoại chiều nay tạm thời bị hủy.",
+    "learned": false
+  },
+  {
+    "word": "合作",
+    "phonetic": "hézuò",
+    "meaning": "Hợp tác",
+    "example": "非常期待能与贵公司长期合作。",
+    "example_vi": "Rất mong được hợp tác lâu dài cùng quý công ty.",
+    "learned": false
+  },
+  {
+    "word": "客户",
+    "phonetic": "kèhù",
+    "meaning": "Khách hàng",
+    "example": "维护老客户比开发新客户更重要。",
+    "example_vi": "Chăm sóc khách hàng cũ quan trọng hơn tìm khách mới.",
+    "learned": false
+  },
+  {
+    "word": "伙伴",
+    "phonetic": "huǒbàn",
+    "meaning": "Đối tác, bạn đồng hành",
+    "example": "我们寻找志同道合的商业伙伴。",
+    "example_vi": "Chúng tôi tìm kiếm đối tác kinh doanh cùng chí hướng.",
+    "learned": false
+  },
+  {
+    "word": "交流",
+    "phonetic": "jiāoliú",
+    "meaning": "Giao lưu, trao đổi",
+    "example": "跨部门交流能减少很多误会。",
+    "example_vi": "Trao đổi liên phòng ban giúp giảm nhiều hiểu lầm.",
+    "learned": false
+  },
+  {
+    "word": "沟通",
+    "phonetic": "gōutōng",
+    "meaning": "Giao tiếp, truyền đạt",
+    "example": "及时沟通是解决难题的最好方式。",
+    "example_vi": "Trao đổi kịp thời là cách tốt nhất để giải quyết khó khăn.",
+    "learned": false
+  },
+  {
+    "word": "联系",
+    "phonetic": "liánxì",
+    "meaning": "Liên hệ",
+    "example": "有任何变动请随时与我联系。",
+    "example_vi": "Có bất kỳ thay đổi nào xin liên hệ tôi bất cứ lúc nào.",
+    "learned": false
+  },
+  {
+    "word": "回复",
+    "phonetic": "huífù",
+    "meaning": "Phản hồi, trả lời",
+    "example": "收到您的邮件后我会尽快回复。",
+    "example_vi": "Sau khi nhận email của bạn tôi sẽ phản hồi sớm nhất.",
+    "learned": false
+  },
+  {
+    "word": "确认",
+    "phonetic": "quèrèn",
+    "meaning": "Xác nhận",
+    "example": "发货前请再次确认收件地址。",
+    "example_vi": "Trước khi gửi hàng vui lòng xác nhận lại địa chỉ nhận.",
+    "learned": false
+  },
+  {
+    "word": "同意",
+    "phonetic": "tóngyì",
+    "meaning": "Đồng ý, chấp thuận",
+    "example": "财务部门已经同意了这份预算。",
+    "example_vi": "Phòng tài chính đã đồng ý bản ngân sách này.",
+    "learned": false
+  },
+  {
+    "word": "批准",
+    "phonetic": "pīzhǔn",
+    "meaning": "Phê duyệt",
+    "example": "经理批准了我们的采购申请。",
+    "example_vi": "Giám đốc đã phê duyệt đơn đề nghị mua sắm của chúng tôi.",
+    "learned": false
+  },
+  {
+    "word": "拒绝",
+    "phonetic": "jùjué",
+    "meaning": "Từ chối",
+    "example": "因为报价太高，对方拒绝了提案。",
+    "example_vi": "Vì báo giá quá cao, đối phương đã từ chối đề xuất.",
+    "learned": false
+  },
+  {
+    "word": "建议",
+    "phonetic": "jiànyì",
+    "meaning": "Đề xuất, góp ý",
+    "example": "感谢您对我们产品提出宝贵建议。",
+    "example_vi": "Cảm ơn bạn đã góp ý quý báu cho sản phẩm của chúng tôi.",
+    "learned": false
+  },
+  {
+    "word": "意见",
+    "phonetic": "yìjiàn",
+    "meaning": "Ý kiến, nhận xét",
+    "example": "大家对新制度有什么意见吗？",
+    "example_vi": "Mọi người có ý kiến gì về quy định mới không?",
+    "learned": false
+  },
+  {
+    "word": "解决",
+    "phonetic": "jiějué",
+    "meaning": "Giải quyết (vấn đề)",
+    "example": "技术团队很快解决了系统故障。",
+    "example_vi": "Đội kỹ thuật đã nhanh chóng giải quyết sự cố hệ thống.",
+    "learned": false
+  },
+  {
+    "word": "处理",
+    "phonetic": "chǔlǐ",
+    "meaning": "Xử lý (công việc, khiếu nại)",
+    "example": "客服人员耐心处理了顾客投诉。",
+    "example_vi": "Nhân viên chăm sóc kiên nhẫn xử lý khiếu nại của khách.",
+    "learned": false
+  },
+  {
+    "word": "检查",
+    "phonetic": "jiǎnchá",
+    "meaning": "Kiểm tra, rà soát",
+    "example": "打印之前请仔细检查所有数字。",
+    "example_vi": "Trước khi in xin kiểm tra kỹ mọi con số.",
+    "learned": false
+  },
+  {
+    "word": "修改",
+    "phonetic": "xiūgǎi",
+    "meaning": "Chỉnh sửa, sửa đổi",
+    "example": "按照客户要求，我们修改了设计图。",
+    "example_vi": "Theo yêu cầu của khách, chúng tôi đã sửa bản thiết kế.",
+    "learned": false
+  },
+  {
+    "word": "打印",
+    "phonetic": "dǎyìn",
+    "meaning": "In ấn tài liệu",
+    "example": "请帮我打印十份会议材料。",
+    "example_vi": "Làm ơn in giúp tôi mười bản tài liệu họp.",
+    "learned": false
+  },
+  {
+    "word": "复印",
+    "phonetic": "fùyìn",
+    "meaning": "Phô-tô, sao chụp",
+    "example": "办理入职需要复印身份证。",
+    "example_vi": "Làm thủ tục nhận việc cần phô-tô căn cước.",
+    "learned": false
+  },
+  {
+    "word": "发传真",
+    "phonetic": "fā chuánzhēn",
+    "meaning": "Gửi fax",
+    "example": "现在大家很少发传真，多用电子版。",
+    "example_vi": "Giờ mọi người ít gửi fax, chủ yếu dùng bản điện tử.",
+    "learned": false
+  },
+  {
+    "word": "压力",
+    "phonetic": "yālì",
+    "meaning": "Áp lực công việc",
+    "example": "合理分配时间能减轻工作压力。",
+    "example_vi": "Phân bổ thời gian hợp lý giúp giảm áp lực công việc.",
+    "learned": false
+  },
+  {
+    "word": "努力",
+    "phonetic": "nǔlì",
+    "meaning": "Nỗ lực, cố gắng",
+    "example": "只要坚持努力，一定能取得进步。",
+    "example_vi": "Chỉ cần kiên trì nỗ lực, nhất định sẽ tiến bộ.",
+    "learned": false
+  },
+  {
+    "word": "认真",
+    "phonetic": "rènzhēn",
+    "meaning": "Nghiêm túc, chăm chú",
+    "example": "她做事一向非常认真负责。",
+    "example_vi": "Cô ấy làm việc trước giờ luôn rất nghiêm túc và có trách nhiệm.",
+    "learned": false
+  },
+  {
+    "word": "细心",
+    "phonetic": "xìxīn",
+    "meaning": "Cẩn thận, chu đáo",
+    "example": "会计工作特别需要耐心和细心。",
+    "example_vi": "Công việc kế toán đặc biệt cần kiên nhẫn và cẩn thận.",
+    "learned": false
+  },
+  {
+    "word": "积极",
+    "phonetic": "jījí",
+    "meaning": "Tích cực, chủ động",
+    "example": "新员工在讨论会上表现很积极。",
+    "example_vi": "Nhân viên mới thể hiện rất tích cực trong buổi thảo luận.",
+    "learned": false
+  },
+  {
+    "word": "主动",
+    "phonetic": "zhǔdòng",
+    "meaning": "Chủ động",
+    "example": "遇到不懂的地方要主动请教前辈。",
+    "example_vi": "Gặp chỗ chưa hiểu nên chủ động hỏi anh chị đi trước.",
+    "learned": false
+  },
+  {
+    "word": "坚持",
+    "phonetic": "jiānchí",
+    "meaning": "Kiên trì",
+    "example": "创业初期最重要的是坚持下去。",
+    "example_vi": "Giai đoạn đầu khởi nghiệp quan trọng nhất là kiên trì.",
+    "learned": false
+  },
+  {
+    "word": "成功",
+    "phonetic": "chénggōng",
+    "meaning": "Thành công",
+    "example": "这次新品发布会举办得非常成功。",
+    "example_vi": "Buổi ra mắt sản phẩm mới lần này tổ chức rất thành công.",
+    "learned": false
+  },
+  {
+    "word": "失败",
+    "phonetic": "shībài",
+    "meaning": "Thất bại",
+    "example": "不要害怕失败，从中学到经验就好。",
+    "example_vi": "Đừng sợ thất bại, học được kinh nghiệm từ đó là được.",
+    "learned": false
+  },
+  {
+    "word": "机会",
+    "phonetic": "jīhuì",
+    "meaning": "Cơ hội",
+    "example": "这次海外交流是一次难得的机会。",
+    "example_vi": "Đợt giao lưu nước ngoài này là cơ hội hiếm có.",
+    "learned": false
+  },
+  {
+    "word": "竞争",
+    "phonetic": "jìngzhēng",
+    "meaning": "Cạnh tranh",
+    "example": "市场竞争越来越激烈，必须不断创新。",
+    "example_vi": "Cạnh tranh thị trường ngày càng gay gắt, phải không ngừng đổi mới.",
+    "learned": false
+  },
+  {
+    "word": "发展",
+    "phonetic": "fāzhǎn",
+    "meaning": "Phát triển",
+    "example": "数字化给传统企业带来新的发展。",
+    "example_vi": "Chuyển đổi số mang lại bước phát triển mới cho doanh nghiệp truyền thống.",
+    "learned": false
+  },
+  {
+    "word": "购物",
+    "phonetic": "gòuwù",
+    "meaning": "Mua sắm",
+    "example": "周末很多人喜欢去大型商场购物。",
+    "example_vi": "Cuối tuần nhiều người thích đến trung tâm thương mại mua sắm.",
+    "learned": false
+  },
+  {
+    "word": "商场",
+    "phonetic": "shāngchǎng",
+    "meaning": "Trung tâm thương mại",
+    "example": "这家商场五楼全是特色餐厅。",
+    "example_vi": "Tầng năm trung tâm thương mại này toàn nhà hàng đặc sắc.",
+    "learned": false
+  },
+  {
+    "word": "超市",
+    "phonetic": "chāoshì",
+    "meaning": "Siêu thị",
+    "example": "下班顺路去超市买点牛奶和面包。",
+    "example_vi": "Tan làm tiện đường ghé siêu thị mua chút sữa và bánh mì.",
+    "learned": false
+  },
+  {
+    "word": "市场",
+    "phonetic": "shìchǎng",
+    "meaning": "Chợ; thị trường",
+    "example": "我们需要先做好市场调研再定价。",
+    "example_vi": "Chúng ta cần khảo sát thị trường trước rồi mới định giá.",
+    "learned": false
+  },
+  {
+    "word": "商品",
+    "phonetic": "shāngpǐn",
+    "meaning": "Hàng hóa, sản phẩm",
+    "example": "货架上的商品摆放得整整齐齐。",
+    "example_vi": "Hàng hóa trên kệ được bày biện ngay ngắn.",
+    "learned": false
+  },
+  {
+    "word": "产品",
+    "phonetic": "chǎnpǐn",
+    "meaning": "Sản phẩm (sản xuất)",
+    "example": "这款新产品既实用又省电。",
+    "example_vi": "Sản phẩm mới này vừa thiết thực vừa tiết kiệm điện.",
+    "learned": false
+  },
+  {
+    "word": "品牌",
+    "phonetic": "pǐnpái",
+    "meaning": "Thương hiệu, nhãn hiệu",
+    "example": "消费者越来越信赖国货品牌。",
+    "example_vi": "Người tiêu dùng ngày càng tin tưởng thương hiệu nội địa.",
+    "learned": false
+  },
+  {
+    "word": "质量",
+    "phonetic": "zhìliàng",
+    "meaning": "Chất lượng",
+    "example": "虽然价格稍高，但这双鞋质量极好。",
+    "example_vi": "Tuy giá hơi cao nhưng đôi giày này chất lượng cực tốt.",
+    "learned": false
+  },
+  {
+    "word": "价格",
+    "phonetic": "jiàgé",
+    "meaning": "Giá cả",
+    "example": "这件冬季外套的价格很合理。",
+    "example_vi": "Giá của chiếc áo khoác mùa đông này rất hợp lý.",
+    "learned": false
+  },
+  {
+    "word": "打折",
+    "phonetic": "dǎzhé",
+    "meaning": "Giảm giá, khuyến mãi",
+    "example": "换季时节，很多夏装都在打折。",
+    "example_vi": "Lúc giao mùa, rất nhiều đồ hè đang giảm giá.",
+    "learned": false
+  },
+  {
+    "word": "优惠",
+    "phonetic": "yōuhuì",
+    "meaning": "Ưu đãi, chiết khấu",
+    "example": "新会员首次下单可享八折优惠。",
+    "example_vi": "Thành viên mới đặt đơn đầu được ưu đãi giảm hai mươi phần trăm.",
+    "learned": false
+  },
+  {
+    "word": "促销",
+    "phonetic": "cùxiāo",
+    "meaning": "Xúc tiến bán hàng, khuyến mãi lớn",
+    "example": "双十一期间各大平台都有促销活动。",
+    "example_vi": "Dịp 11/11 các sàn lớn đều có chương trình khuyến mãi.",
+    "learned": false
+  },
+  {
+    "word": "免费",
+    "phonetic": "miǎnfèi",
+    "meaning": "Miễn phí",
+    "example": "满一百元即可享受免费送货上门。",
+    "example_vi": "Đơn từ một trăm tệ được miễn phí giao hàng tận nơi.",
+    "learned": false
+  },
+  {
+    "word": "原价",
+    "phonetic": "yuánjià",
+    "meaning": "Giá gốc",
+    "example": "这台咖啡机原价八百元，现价五百。",
+    "example_vi": "Máy pha cà phê này giá gốc tám trăm tệ, nay còn năm trăm.",
+    "learned": false
+  },
+  {
+    "word": "划算",
+    "phonetic": "huásuàn",
+    "meaning": "Hời, đáng tiền, tiết kiệm",
+    "example": "买大瓶装比买小瓶划算多了。",
+    "example_vi": "Mua chai lớn hời hơn nhiều so với mua chai nhỏ.",
+    "learned": false
+  },
+  {
+    "word": "讨价还价",
+    "phonetic": "tǎojià-huánjià",
+    "meaning": "Mặc cả, trả giá",
+    "example": "在夜市买纪念品时可以适当讨价还价。",
+    "example_vi": "Mua quà lưu niệm ở chợ đêm có thể mặc cả một chút.",
+    "learned": false
+  },
+  {
+    "word": "挑选",
+    "phonetic": "tiāoxuǎn",
+    "meaning": "Lựa chọn, chọn lọc kỹ",
+    "example": "她在花店精心挑选了一束百合。",
+    "example_vi": "Cô ấy tỉ mỉ chọn một bó hoa bách hợp ở tiệm hoa.",
+    "learned": false
+  },
+  {
+    "word": "选择",
+    "phonetic": "xuǎnzé",
+    "meaning": "Lựa chọn",
+    "example": "这家店的甜点口味选择非常多。",
+    "example_vi": "Quán này có rất nhiều lựa chọn hương vị tráng miệng.",
+    "learned": false
+  },
+  {
+    "word": "比较",
+    "phonetic": "bǐjiào",
+    "meaning": "So sánh; tương đối",
+    "example": "买电器前最好多比较几家的评价。",
+    "example_vi": "Trước khi mua đồ điện tử nên so sánh đánh giá vài nơi.",
+    "learned": false
+  },
+  {
+    "word": "合适",
+    "phonetic": "héshì",
+    "meaning": "Phù hợp, vừa vặn",
+    "example": "这条裤子的尺码穿起来刚好合适。",
+    "example_vi": "Kích cỡ chiếc quần này mặc vừa vặn đúng chuẩn.",
+    "learned": false
+  },
+  {
+    "word": "尺码",
+    "phonetic": "chǐmǎ",
+    "meaning": "Kích cỡ (quần áo, giày)",
+    "example": "请问这件衬衫有中号尺码吗？",
+    "example_vi": "Xin hỏi chiếc áo sơ mi này có cỡ M không?",
+    "learned": false
+  },
+  {
+    "word": "款式",
+    "phonetic": "kuǎnshì",
+    "meaning": "Kiểu dáng, mẫu mã",
+    "example": "今年秋天流行简约大方的款式。",
+    "example_vi": "Mùa thu năm nay thịnh hành kiểu dáng tối giản thanh lịch.",
+    "learned": false
+  },
+  {
+    "word": "材料",
+    "phonetic": "cáiliào",
+    "meaning": "Chất liệu, nguyên vật liệu",
+    "example": "这件毛衣是用纯羊毛材料织的。",
+    "example_vi": "Chiếc áo len này được dệt từ chất liệu len cừu nguyên chất.",
+    "learned": false
+  },
+  {
+    "word": "试穿",
+    "phonetic": "shìchuān",
+    "meaning": "Mặc thử (quần áo, giày)",
+    "example": "请问我可以试穿一下这双运动鞋吗？",
+    "example_vi": "Xin hỏi tôi có thể đi thử đôi giày thể thao này không?",
+    "learned": false
+  },
+  {
+    "word": "包装",
+    "phonetic": "bāozhuāng",
+    "meaning": "Bao bì, đóng gói",
+    "example": "这是送朋友的礼物，请帮我包装好。",
+    "example_vi": "Đây là quà tặng bạn, làm ơn gói đẹp giúp tôi.",
+    "learned": false
+  },
+  {
+    "word": "付款",
+    "phonetic": "fùkuǎn",
+    "meaning": "Thanh toán, trả tiền",
+    "example": "这里支持手机扫码和银行卡付款。",
+    "example_vi": "Ở đây hỗ trợ quét mã điện thoại và thanh toán thẻ ngân hàng.",
+    "learned": false
+  },
+  {
+    "word": "结账",
+    "phonetic": "jiézhàng",
+    "meaning": "Tính tiền, thanh toán tại quầy",
+    "example": "排队结账的顾客请往前走。",
+    "example_vi": "Quý khách xếp hàng tính tiền vui lòng bước lên trước.",
+    "learned": false
+  },
+  {
+    "word": "现金",
+    "phonetic": "xiànjīn",
+    "meaning": "Tiền mặt",
+    "example": "我现在出门很少带太多现金。",
+    "example_vi": "Giờ ra ngoài tôi ít khi mang nhiều tiền mặt.",
+    "learned": false
+  },
+  {
+    "word": "刷卡",
+    "phonetic": "shuākǎ",
+    "meaning": "Quẹt thẻ thanh toán",
+    "example": "请问这家小店可以刷卡吗？",
+    "example_vi": "Xin hỏi cửa hàng nhỏ này có quẹt thẻ được không?",
+    "learned": false
+  },
+  {
+    "word": "扫码",
+    "phonetic": "sǎomǎ",
+    "meaning": "Quét mã QR",
+    "example": "请用手机扫码完成自助支付。",
+    "example_vi": "Vui lòng dùng điện thoại quét mã để tự thanh toán.",
+    "learned": false
+  },
+  {
+    "word": "发票",
+    "phonetic": "fāpiào",
+    "meaning": "Hóa đơn tài chính",
+    "example": "公司报销需要开具正规电子发票。",
+    "example_vi": "Thanh toán công tác phí cần xuất hóa đơn điện tử hợp lệ.",
+    "learned": false
+  },
+  {
+    "word": "小票",
+    "phonetic": "xiǎopiào",
+    "meaning": "Biên lai mua hàng",
+    "example": "请保存好购物小票以便退换货。",
+    "example_vi": "Vui lòng giữ biên lai mua hàng để tiện đổi trả.",
+    "learned": false
+  },
+  {
+    "word": "找零",
+    "phonetic": "zhǎolíng",
+    "meaning": "Thối tiền thừa",
+    "example": "收您一百元，找零二十五元。",
+    "example_vi": "Nhận của quý khách một trăm tệ, thối lại hai mươi lăm tệ.",
+    "learned": false
+  },
+  {
+    "word": "网购",
+    "phonetic": "wǎnggòu",
+    "meaning": "Mua sắm trực tuyến",
+    "example": "网购省去了出门排队的时间。",
+    "example_vi": "Mua sắm trực tuyến tiết kiệm thời gian ra ngoài xếp hàng.",
+    "learned": false
+  },
+  {
+    "word": "下单",
+    "phonetic": "xiàdān",
+    "meaning": "Đặt đơn hàng",
+    "example": "看到喜欢的书我马上就下单了。",
+    "example_vi": "Thấy cuốn sách thích tôi lập tức đặt đơn ngay.",
+    "learned": false
+  },
+  {
+    "word": "订单",
+    "phonetic": "dìngdān",
+    "meaning": "Đơn đặt hàng",
+    "example": "您的订单已经打包准备发出。",
+    "example_vi": "Đơn hàng của bạn đã đóng gói chuẩn bị gửi đi.",
+    "learned": false
+  },
+  {
+    "word": "购物车",
+    "phonetic": "gòuwùchē",
+    "meaning": "Giỏ hàng",
+    "example": "我把需要的日用品都加进了购物车。",
+    "example_vi": "Tôi đã thêm hết đồ dùng hằng ngày cần mua vào giỏ hàng.",
+    "learned": false
+  },
+  {
+    "word": "快递",
+    "phonetic": "kuàidì",
+    "meaning": "Chuyển phát nhanh",
+    "example": "昨天买的耳机今天快递就送到了。",
+    "example_vi": "Tai nghe mua hôm qua hôm nay chuyển phát nhanh đã giao tới.",
+    "learned": false
+  },
+  {
+    "word": "发货",
+    "phonetic": "fāhuò",
+    "meaning": "Xuất kho, gửi hàng đi",
+    "example": "卖家承诺付款后二十四小时内发货。",
+    "example_vi": "Người bán cam kết gửi hàng trong vòng 24 giờ sau khi thanh toán.",
+    "learned": false
+  },
+  {
+    "word": "收货",
+    "phonetic": "shōuhuò",
+    "meaning": "Nhận hàng",
+    "example": "检查商品完好后再点击确认收货。",
+    "example_vi": "Kiểm tra hàng nguyên vẹn rồi mới bấm xác nhận đã nhận.",
+    "learned": false
+  },
+  {
+    "word": "物流",
+    "phonetic": "wùliú",
+    "meaning": "Vận chuyển logistics",
+    "example": "在手机上随时可以查看物流信息。",
+    "example_vi": "Trên điện thoại lúc nào cũng xem được thông tin vận chuyển.",
+    "learned": false
+  },
+  {
+    "word": "运费",
+    "phonetic": "yùnfèi",
+    "meaning": "Phí vận chuyển",
+    "example": "这批大件家具需要另算运费。",
+    "example_vi": "Lô đồ nội thất cồng kềnh này cần tính riêng phí vận chuyển.",
+    "learned": false
+  },
+  {
+    "word": "退货",
+    "phonetic": "tuìhuò",
+    "meaning": "Trả hàng hoàn tiền",
+    "example": "衣服有质量问题支持七天无理由退货。",
+    "example_vi": "Quần áo có lỗi chất lượng được đổi trả không cần lý do trong bảy ngày.",
+    "learned": false
+  },
+  {
+    "word": "换货",
+    "phonetic": "huànhuò",
+    "meaning": "Đổi sang sản phẩm khác",
+    "example": "尺码偏小，我想联系客服申请换货。",
+    "example_vi": "Cỡ hơi nhỏ, tôi muốn liên hệ chăm sóc khách hàng để đổi cỡ.",
+    "learned": false
+  },
+  {
+    "word": "退款",
+    "phonetic": "tuìkuǎn",
+    "meaning": "Hoàn tiền",
+    "example": "取消订单后退款原路返回到账户。",
+    "example_vi": "Sau khi hủy đơn tiền hoàn sẽ về đúng tài khoản ban đầu.",
+    "learned": false
+  },
+  {
+    "word": "评价",
+    "phonetic": "píngjià",
+    "meaning": "Đánh giá, nhận xét sản phẩm",
+    "example": "这家老店的顾客评价一直很高。",
+    "example_vi": "Đánh giá khách hàng của cửa hàng lâu năm này luôn rất cao.",
+    "learned": false
+  },
+  {
+    "word": "客服",
+    "phonetic": "kèfú",
+    "meaning": "Bộ phận chăm sóc khách hàng",
+    "example": "遇到操作问题可以随时咨询在线客服。",
+    "example_vi": "Gặp vấn đề thao tác có thể hỏi chăm sóc khách hàng trực tuyến bất cứ lúc nào.",
+    "learned": false
+  },
+  {
+    "word": "售后",
+    "phonetic": "shòuhòu",
+    "meaning": "Dịch vụ hậu mãi sau bán hàng",
+    "example": "大品牌通常提供更可靠的售后服务。",
+    "example_vi": "Thương hiệu lớn thường cung cấp dịch vụ hậu mãi đáng tin cậy hơn.",
+    "learned": false
+  },
+  {
+    "word": "保修",
+    "phonetic": "bǎoxiū",
+    "meaning": "Bảo hành sản phẩm",
+    "example": "这台笔记本电脑享受两年全国保修。",
+    "example_vi": "Chiếc laptop này được bảo hành toàn quốc hai năm.",
+    "learned": false
+  },
+  {
+    "word": "投诉",
+    "phonetic": "tóusù",
+    "meaning": "Khiếu nại, phản ánh",
+    "example": "商家很快回应并解决了消费者的投诉。",
+    "example_vi": "Cửa hàng nhanh chóng phản hồi và giải quyết khiếu nại của khách.",
+    "learned": false
+  },
+  {
+    "word": "满意",
+    "phonetic": "mǎnyì",
+    "meaning": "Hài lòng",
+    "example": "顾客对这次购物体验非常满意。",
+    "example_vi": "Khách hàng vô cùng hài lòng với trải nghiệm mua sắm lần này.",
+    "learned": false
+  },
+  {
+    "word": "推荐",
+    "phonetic": "tuījiàn",
+    "meaning": "Giới thiệu, đề cử",
+    "example": "朋友向我推荐了一款好用的保温杯。",
+    "example_vi": "Bạn giới thiệu cho tôi một chiếc bình giữ nhiệt rất tốt.",
+    "learned": false
+  },
+  {
+    "word": "广告",
+    "phonetic": "guǎnggào",
+    "meaning": "Quảng cáo",
+    "example": "这则创意广告让人印象深刻。",
+    "example_vi": "Mẫu quảng cáo sáng tạo này gây ấn tượng sâu sắc.",
+    "learned": false
+  },
+  {
+    "word": "会员",
+    "phonetic": "huìyuán",
+    "meaning": "Thành viên, hội viên",
+    "example": "注册会员每次消费都能累积积分。",
+    "example_vi": "Đăng ký thành viên mỗi lần mua sắm đều tích lũy điểm.",
+    "learned": false
+  },
+  {
+    "word": "积分",
+    "phonetic": "jīfēn",
+    "meaning": "Điểm tích lũy",
+    "example": "账户里的积分可以兑换电影票。",
+    "example_vi": "Điểm tích lũy trong tài khoản có thể đổi vé xem phim.",
+    "learned": false
+  },
+  {
+    "word": "银行",
+    "phonetic": "yínháng",
+    "meaning": "Ngân hàng",
+    "example": "我中午要去银行办一张新储蓄卡。",
+    "example_vi": "Trưa nay tôi phải ra ngân hàng làm một thẻ tiết kiệm mới.",
+    "learned": false
+  },
+  {
+    "word": "账户",
+    "phonetic": "zhànghù",
+    "meaning": "Tài khoản ngân hàng/trực tuyến",
+    "example": "请保护好个人账户和密码安全。",
+    "example_vi": "Xin bảo vệ an toàn tài khoản cá nhân và mật khẩu.",
+    "learned": false
+  },
+  {
+    "word": "存款",
+    "phonetic": "cúnkuǎn",
+    "meaning": "Tiền gửi tiết kiệm",
+    "example": "每月存下一部分工资增加存款。",
+    "example_vi": "Mỗi tháng trích một phần lương để tăng tiền tiết kiệm.",
+    "learned": false
+  },
+  {
+    "word": "取钱",
+    "phonetic": "qǔqián",
+    "meaning": "Rút tiền",
+    "example": "楼下就有自动取款机可以取钱。",
+    "example_vi": "Dưới nhà có ngay cây ATM để rút tiền.",
+    "learned": false
+  },
+  {
+    "word": "转账",
+    "phonetic": "zhuǎnzhàng",
+    "meaning": "Chuyển khoản",
+    "example": "我刚通过手机银行给您转账了。",
+    "example_vi": "Tôi vừa chuyển khoản cho bạn qua ứng dụng ngân hàng.",
+    "learned": false
+  },
+  {
+    "word": "费用",
+    "phonetic": "fèiyòng",
+    "meaning": "Chi phí, khoản phí",
+    "example": "公司承担此次培训的全部费用。",
+    "example_vi": "Công ty chi trả toàn bộ chi phí đợt đào tạo này.",
+    "learned": false
+  },
+  {
+    "word": "成本",
+    "phonetic": "chéngběn",
+    "meaning": "Giá thành, chi phí sản xuất",
+    "example": "优化流程有效降低了运营成本。",
+    "example_vi": "Tối ưu quy trình giúp giảm hiệu quả chi phí vận hành.",
+    "learned": false
+  },
+  {
+    "word": "利润",
+    "phonetic": "lìrùn",
+    "meaning": "Lợi nhuận",
+    "example": "今年上半年的净利润增长了一成。",
+    "example_vi": "Lợi nhuận ròng nửa đầu năm nay tăng mười phần trăm.",
+    "learned": false
+  },
+  {
+    "word": "收入",
+    "phonetic": "shōurù",
+    "meaning": "Thu nhập",
+    "example": "副业给她带来了额外的稳定收入。",
+    "example_vi": "Công việc tay trái mang lại cho cô ấy nguồn thu nhập ổn định thêm.",
+    "learned": false
+  },
+  {
+    "word": "支出",
+    "phonetic": "zhīchū",
+    "meaning": "Khoản chi tiêu",
+    "example": "记账软件能清楚记录每月支出。",
+    "example_vi": "Ứng dụng ghi chép giúp theo dõi rõ khoản chi hằng tháng.",
+    "learned": false
+  },
+  {
+    "word": "预算",
+    "phonetic": "yùsuàn",
+    "meaning": "Ngân sách dự kiến",
+    "example": "这次装修严格控制在预算之内。",
+    "example_vi": "Đợt sửa nhà này được kiểm soát chặt trong ngân sách.",
+    "learned": false
+  },
+  {
+    "word": "节省",
+    "phonetic": "jiéshěng",
+    "meaning": "Tiết kiệm (tiền, thời gian)",
+    "example": "坐地铁上班能节省不少通勤时间。",
+    "example_vi": "Đi tàu điện ngầm đi làm tiết kiệm được khá nhiều thời gian.",
+    "learned": false
+  },
+  {
+    "word": "浪费",
+    "phonetic": "làngfèi",
+    "meaning": "Lãng phí",
+    "example": "点菜要适量，不要浪费粮食。",
+    "example_vi": "Gọi món vừa đủ, đừng lãng phí thức ăn.",
+    "learned": false
+  },
+  {
+    "word": "经济",
+    "phonetic": "jīngjì",
+    "meaning": "Kinh tế; tiết kiệm",
+    "example": "随着经济发展，大家的生活越来越好。",
+    "example_vi": "Cùng với phát triển kinh tế, đời sống mọi người ngày càng tốt hơn.",
+    "learned": false
+  },
+  {
+    "word": "生意",
+    "phonetic": "shēngyi",
+    "meaning": "Việc làm ăn, kinh doanh",
+    "example": "那家早餐店的生意每天都很红火。",
+    "example_vi": "Quán ăn sáng kia làm ăn mỗi ngày đều rất phát đạt.",
+    "learned": false
+  },
+  {
+    "word": "营业",
+    "phonetic": "yíngyè",
+    "meaning": "Mở cửa kinh doanh",
+    "example": "这家便利店二十四小时全天营业。",
+    "example_vi": "Cửa hàng tiện lợi này mở cửa suốt 24 giờ.",
+    "learned": false
+  },
+  {
+    "word": "顾客",
+    "phonetic": "gùkè",
+    "meaning": "Khách hàng (mua lẻ/nhà hàng)",
+    "example": "店员面带微笑迎接每一位顾客。",
+    "example_vi": "Nhân viên cửa hàng mỉm cười chào đón từng vị khách.",
+    "learned": false
+  },
+  {
+    "word": "服务",
+    "phonetic": "fúwù",
+    "meaning": "Dịch vụ, phục vụ",
+    "example": "这家酒店的周到服务赢得了好口碑。",
+    "example_vi": "Dịch vụ chu đáo của khách sạn này nhận được tiếng thơm.",
+    "learned": false
+  },
+  {
+    "word": "标准",
+    "phonetic": "biāozhǔn",
+    "meaning": "Tiêu chuẩn",
+    "example": "所有出口商品都符合国际质量标准。",
+    "example_vi": "Mọi hàng xuất khẩu đều đạt tiêu chuẩn chất lượng quốc tế.",
+    "learned": false
+  },
+  {
+    "word": "要求",
+    "phonetic": "yāoqiú",
+    "meaning": "Yêu cầu, đòi hỏi",
+    "example": "客户对交货时间提出了很高要求。",
+    "example_vi": "Khách hàng đặt yêu cầu rất cao về thời gian giao hàng.",
+    "learned": false
+  },
+  {
+    "word": "条件",
+    "phonetic": "tiáojiàn",
+    "meaning": "Điều kiện",
+    "example": "这家公司的办公条件非常舒适。",
+    "example_vi": "Điều kiện làm việc văn phòng của công ty này rất thoải mái.",
+    "learned": false
+  },
+  {
+    "word": "规定",
+    "phonetic": "guīdìng",
+    "meaning": "Quy định",
+    "example": "请大家自觉遵守公司考勤规定。",
+    "example_vi": "Mọi người vui lòng tự giác tuân thủ quy định chấm công.",
+    "learned": false
+  },
+  {
+    "word": "制度",
+    "phonetic": "zhìdù",
+    "meaning": "Chế độ, hệ thống quy chế",
+    "example": "透明的奖惩制度激发了工作热情。",
+    "example_vi": "Chế độ thưởng phạt minh bạch khơi dậy nhiệt huyết làm việc.",
+    "learned": false
+  },
+  {
+    "word": "管理",
+    "phonetic": "guǎnlǐ",
+    "meaning": "Quản lý",
+    "example": "时间管理能力决定了日常效率。",
+    "example_vi": "Khả năng quản lý thời gian quyết định hiệu suất hằng ngày.",
+    "learned": false
+  },
+  {
+    "word": "组织",
+    "phonetic": "zǔzhī",
+    "meaning": "Tổ chức (sự kiện, đội nhóm)",
+    "example": "工会组织大家周末去郊外徒步。",
+    "example_vi": "Công đoàn tổ chức cho mọi người đi bộ ngoại ô cuối tuần.",
+    "learned": false
+  },
+  {
+    "word": "参加",
+    "phonetic": "cānjiā",
+    "meaning": "Tham gia",
+    "example": "我下周将参加行业交流展览会。",
+    "example_vi": "Tuần sau tôi sẽ tham gia triển lãm giao lưu ngành.",
+    "learned": false
+  },
+  {
+    "word": "举办",
+    "phonetic": "jǔbàn",
+    "meaning": "Đăng cai, tổ chức sự kiện",
+    "example": "今年秋季本市将举办国际贸易节。",
+    "example_vi": "Mùa thu năm nay thành phố sẽ tổ chức lễ hội thương mại quốc tế.",
+    "learned": false
+  },
+  {
+    "word": "代表",
+    "phonetic": "dàibiǎo",
+    "meaning": "Đại diện",
+    "example": "他代表公司出席了签约仪式。",
+    "example_vi": "Anh ấy đại diện công ty tham dự lễ ký kết.",
+    "learned": false
+  },
+  {
+    "word": "邀请",
+    "phonetic": "yāoqǐng",
+    "meaning": "Mời, lời mời",
+    "example": "我们诚挚邀请您参加新品体验会。",
+    "example_vi": "Chúng tôi trân trọng mời bạn tham dự buổi trải nghiệm sản phẩm mới.",
+    "learned": false
+  },
+  {
+    "word": "接受",
+    "phonetic": "jiēshòu",
+    "meaning": "Chấp nhận, tiếp nhận",
+    "example": "她愉快地接受了这份新工作邀请。",
+    "example_vi": "Cô ấy vui vẻ chấp nhận lời mời làm việc mới này.",
+    "learned": false
+  },
+  {
+    "word": "支持",
+    "phonetic": "zhīchí",
+    "meaning": "Ủng hộ, hỗ trợ",
+    "example": "感谢各位领导一直以来的大力支持。",
+    "example_vi": "Cảm ơn các lãnh đạo đã luôn ủng hộ hết mình.",
+    "learned": false
+  },
+  {
+    "word": "鼓励",
+    "phonetic": "gǔlì",
+    "meaning": "Khích lệ, động viên",
+    "example": "主管的鼓励让实习生充满信心。",
+    "example_vi": "Lời động viên của trưởng nhóm giúp thực tập sinh tràn đầy tự tin.",
+    "learned": false
+  },
+  {
+    "word": "信任",
+    "phonetic": "xìnrèn",
+    "meaning": "Tin tưởng, tín nhiệm",
+    "example": "诚实守信才能赢得客户的信任。",
+    "example_vi": "Trung thực giữ chữ tín mới giành được niềm tin của khách.",
+    "learned": false
+  },
+  {
+    "word": "尊重",
+    "phonetic": "zūnzhòng",
+    "meaning": "Tôn trọng",
+    "example": "团队里要学会尊重不同观点。",
+    "example_vi": "Trong nhóm cần học cách tôn trọng những quan điểm khác nhau.",
+    "learned": false
+  },
+  {
+    "word": "理解",
+    "phonetic": "lǐjiě",
+    "meaning": "Thấu hiểu, hiểu rõ",
+    "example": "多换位思考就能更好地理解对方。",
+    "example_vi": "Đặt mình vào vị trí đối phương sẽ dễ thấu hiểu nhau hơn.",
+    "learned": false
+  },
+  {
+    "word": "耐心",
+    "phonetic": "nàixīn",
+    "meaning": "Kiên nhẫn",
+    "example": "销售人员耐心解答了所有疑问。",
+    "example_vi": "Nhân viên bán hàng kiên nhẫn giải đáp mọi thắc mắc.",
+    "learned": false
+  },
+  {
+    "word": "礼貌",
+    "phonetic": "lǐmào",
+    "meaning": "Lịch sự, lễ phép",
+    "example": "接听商务电话时要注意语气礼貌。",
+    "example_vi": "Khi nghe điện thoại công việc cần chú ý giọng điệu lịch sự.",
+    "learned": false
+  },
+  {
+    "word": "诚实",
+    "phonetic": "chéngshí",
+    "meaning": "Trung thực",
+    "example": "诚实经营是百年老店的立身之本。",
+    "example_vi": "Kinh doanh trung thực là gốc rễ của các cửa hiệu trăm năm.",
+    "learned": false
+  },
+  {
+    "word": "可靠",
+    "phonetic": "kěkào",
+    "meaning": "Đáng tin cậy",
+    "example": "我们找到了一家供货可靠的厂家。",
+    "example_vi": "Chúng tôi đã tìm được một nhà xưởng cung ứng đáng tin cậy.",
+    "learned": false
+  },
+  {
+    "word": "及时",
+    "phonetic": "jíshí",
+    "meaning": "Kịp thời",
+    "example": "发现库存不足时要及时补货。",
+    "example_vi": "Khi thấy tồn kho thiếu cần bổ sung hàng kịp thời.",
+    "learned": false
+  },
+  {
+    "word": "准确",
+    "phonetic": "zhǔnquè",
+    "meaning": "Chính xác",
+    "example": "财务报表上的每个数据都必须准确。",
+    "example_vi": "Mỗi con số trên báo cáo tài chính đều phải chính xác.",
+    "learned": false
+  },
+  {
+    "word": "详细",
+    "phonetic": "xiángxì",
+    "meaning": "Chi tiết, tường tận",
+    "example": "说明书里详细介绍了使用方法。",
+    "example_vi": "Sách hướng dẫn giới thiệu chi tiết cách sử dụng.",
+    "learned": false
+  },
+  {
+    "word": "简单",
+    "phonetic": "jiǎndān",
+    "meaning": "Đơn giản, gọn nhẹ",
+    "example": "这款软件界面简单，上手很快。",
+    "example_vi": "Phần mềm này giao diện đơn giản, làm quen rất nhanh.",
+    "learned": false
+  },
+  {
+    "word": "复杂",
+    "phonetic": "fùzá",
+    "meaning": "Phức tạp",
+    "example": "把复杂流程简化后出错率降低了。",
+    "example_vi": "Đơn giản hóa quy trình phức tạp giúp giảm tỷ lệ sai sót.",
+    "learned": false
+  },
+  {
+    "word": "丰富",
+    "phonetic": "fēngfù",
+    "meaning": "Phong phú, dồi dào",
+    "example": "商店里的节日礼盒种类非常丰富。",
+    "example_vi": "Các loại hộp quà lễ hội trong cửa hàng rất phong phú.",
+    "learned": false
+  },
+  {
+    "word": "流行",
+    "phonetic": "liúxíng",
+    "meaning": "Thịnh hành, phổ biến",
+    "example": "低碳环保的生活方式正越来越流行。",
+    "example_vi": "Lối sống ít carbon thân thiện môi trường ngày càng thịnh hành.",
+    "learned": false
+  },
+  {
+    "word": "实用",
+    "phonetic": "shíyòng",
+    "meaning": "Thiết thực, tiện dụng",
+    "example": "这本商务汉语手册非常实用。",
+    "example_vi": "Cuốn sổ tay tiếng Trung thương mại này rất thiết thực.",
+    "learned": false
+  },
+  {
+    "word": "目标",
+    "phonetic": "mùbiāo",
+    "meaning": "Mục tiêu",
+    "example": "今年我们团队的销售目标已经达成。",
+    "example_vi": "Mục tiêu doanh số năm nay của nhóm chúng tôi đã đạt được.",
+    "learned": false
+  },
+  {
+    "word": "收获",
+    "phonetic": "shōuhuò",
+    "meaning": "Thu hoạch, gặt hái",
+    "example": "这次出差考察让我收获非常大。",
+    "example_vi": "Chuyến công tác khảo sát lần này giúp tôi gặt hái rất nhiều.",
+    "learned": false
+  },
+  {
+    "word": "保证",
+    "phonetic": "bǎozhèng",
+    "meaning": "Bảo đảm, cam kết",
+    "example": "我保证明天中午前把方案发给您。",
+    "example_vi": "Tôi cam kết gửi phương án cho bạn trước trưa mai.",
+    "learned": false
+  },
+  {
+    "word": "提高",
+    "phonetic": "tígāo",
+    "meaning": "Nâng cao, cải thiện",
+    "example": "多听多练能快速提高口语水平。",
+    "example_vi": "Nghe nhiều luyện nhiều giúp nâng cao trình độ nói nhanh chóng.",
+    "learned": false
+  },
+  {
+    "word": "增加",
+    "phonetic": "zēngjiā",
+    "meaning": "Tăng thêm",
+    "example": "新品上市后店铺客流量明显增加。",
+    "example_vi": "Sau khi ra sản phẩm mới lượng khách đến tiệm tăng rõ rệt.",
+    "learned": false
+  },
+  {
+    "word": "减少",
+    "phonetic": "jiǎnshǎo",
+    "meaning": "Giảm bớt",
+    "example": "无纸化办公减少了大量纸张消耗。",
+    "example_vi": "Văn phòng không giấy tờ giúp giảm lượng lớn giấy tiêu thụ.",
+    "learned": false
+  },
+  {
+    "word": "改变",
+    "phonetic": "gǎibiàn",
+    "meaning": "Thay đổi",
+    "example": "移动支付彻底改变了购物习惯。",
+    "example_vi": "Thanh toán di động đã thay đổi hoàn toàn thói quen mua sắm.",
+    "learned": false
+  },
+  {
+    "word": "完成",
+    "phonetic": "wánchéng",
+    "meaning": "Hoàn thành",
+    "example": "终于在截止日期前完成了全部工作。",
+    "example_vi": "Cuối cùng đã hoàn thành toàn bộ công việc trước hạn chót.",
+    "learned": false
+  }
+]

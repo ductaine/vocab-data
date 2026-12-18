@@ -3,90 +3,416 @@
     "word": "空港",
     "phonetic": "くうこう (kūkō)",
     "meaning": "Sân bay",
-    "example": "電車で空港まで行きます。",
-    "example_vi": "Tôi đi tàu điện tới sân bay.",
-    "topic": "Du lịch",
+    "example": "空港までバスで行きます。",
+    "example_vi": "Tôi đi đến sân bay bằng xe buýt.",
     "learned": false
   },
   {
-    "word": "切符",
-    "phonetic": "きっぷ (kippu)",
-    "meaning": "Vé (tàu, xe)",
-    "example": "駅で新幹線の切符を買います。",
-    "example_vi": "Tôi mua vé tàu Shinkansen ở nhà ga.",
-    "topic": "Du lịch",
+    "word": "飛行機",
+    "phonetic": "ひこうき (hikōki)",
+    "meaning": "Máy bay",
+    "example": "飛行機は十時に出発します。",
+    "example_vi": "Máy bay khởi hành lúc 10 giờ.",
     "learned": false
   },
   {
-    "word": "予約",
-    "phonetic": "よやく (yoyaku)",
-    "meaning": "Đặt trước (phòng, bàn)",
-    "example": "京都のホテルを予約しました。",
-    "example_vi": "Tôi đã đặt trước khách sạn ở Kyoto.",
-    "topic": "Du lịch",
+    "word": "パスポート",
+    "phonetic": "ぱすぽーと (pasupōto)",
+    "meaning": "Hộ chiếu",
+    "example": "パスポートを見せてください。",
+    "example_vi": "Vui lòng cho tôi xem hộ chiếu.",
     "learned": false
   },
   {
-    "word": "地図",
-    "phonetic": "ちず (chizu)",
-    "meaning": "Bản đồ",
-    "example": "スマホで地図を見ながら歩きます。",
-    "example_vi": "Tôi vừa xem bản đồ trên điện thoại vừa đi bộ.",
-    "topic": "Du lịch",
+    "word": "ビザ",
+    "phonetic": "びざ (biza)",
+    "meaning": "Thị thực (visa)",
+    "example": "日本へ行くにはビザが必要です。",
+    "example_vi": "Cần có thị thực để đi Nhật Bản.",
     "learned": false
   },
   {
-    "word": "お土産",
-    "phonetic": "おみやげ (omiyage)",
-    "meaning": "Quà lưu niệm, đặc sản",
-    "example": "家族にお土産を買いました。",
-    "example_vi": "Tôi đã mua quà lưu niệm cho gia đình.",
-    "topic": "Du lịch",
+    "word": "航空券",
+    "phonetic": "こうくうけん (kōkūken)",
+    "meaning": "Vé máy bay",
+    "example": "ネットで航空券を買いました。",
+    "example_vi": "Tôi đã mua vé máy bay trên mạng.",
     "learned": false
   },
   {
-    "word": "駅",
-    "phonetic": "えき (eki)",
-    "meaning": "Nhà ga",
-    "example": "このホテルは駅から近いです。",
-    "example_vi": "Khách sạn này ở gần nhà ga.",
-    "topic": "Du lịch",
+    "word": "搭乗口",
+    "phonetic": "とうじょうぐち (tōjōguchi)",
+    "meaning": "Cổng lên máy bay",
+    "example": "搭乗口は五番です。",
+    "example_vi": "Cổng lên máy bay là cửa số 5.",
+    "learned": false
+  },
+  {
+    "word": "出発",
+    "phonetic": "しゅっぱつ (shuppatsu)",
+    "meaning": "Khởi hành",
+    "example": "電車はもうすぐ出発します。",
+    "example_vi": "Tàu sắp khởi hành rồi.",
+    "learned": false
+  },
+  {
+    "word": "到着",
+    "phonetic": "とうちゃく (tōchaku)",
+    "meaning": "Đến nơi",
+    "example": "東京に午後三時に到着します。",
+    "example_vi": "Sẽ đến Tokyo lúc 3 giờ chiều.",
     "learned": false
   },
   {
     "word": "荷物",
     "phonetic": "にもつ (nimotsu)",
     "meaning": "Hành lý",
-    "example": "フロントに荷物を預けます。",
-    "example_vi": "Tôi gửi hành lý ở quầy lễ tân.",
-    "topic": "Du lịch",
+    "example": "荷物がとても重いです。",
+    "example_vi": "Hành lý rất nặng.",
     "learned": false
   },
   {
-    "word": "写真",
-    "phonetic": "しゃしん (shashin)",
-    "meaning": "Ảnh chụp",
-    "example": "ここで写真を撮ってもいいですか。",
-    "example_vi": "Tôi chụp ảnh ở đây có được không?",
-    "topic": "Du lịch",
+    "word": "スーツケース",
+    "phonetic": "すーつけーす (sūtsukēsu)",
+    "meaning": "Va li",
+    "example": "大きいスーツケースを持っています。",
+    "example_vi": "Tôi có một chiếc va li lớn.",
     "learned": false
   },
   {
-    "word": "旅行",
-    "phonetic": "りょこう (ryokō)",
-    "meaning": "Chuyến du lịch",
-    "example": "来月日本へ旅行します。",
-    "example_vi": "Tháng sau tôi sẽ đi du lịch Nhật Bản.",
-    "topic": "Du lịch",
+    "word": "手荷物",
+    "phonetic": "てにもつ (tenimotsu)",
+    "meaning": "Hành lý xách tay",
+    "example": "手荷物は一つだけです。",
+    "example_vi": "Tôi chỉ có một kiện hành lý xách tay.",
     "learned": false
   },
   {
-    "word": "入口",
-    "phonetic": "いりぐち (iriguchi)",
-    "meaning": "Lối vào",
-    "example": "公園の入口で待ちましょう。",
-    "example_vi": "Hãy đợi nhau ở lối vào công viên nhé.",
-    "topic": "Du lịch",
+    "word": "税関",
+    "phonetic": "ぜいかん (zeikan)",
+    "meaning": "Hải quan",
+    "example": "税関でカバンを開けました。",
+    "example_vi": "Tôi đã mở túi ở khu vực hải quan.",
+    "learned": false
+  },
+  {
+    "word": "入国",
+    "phonetic": "にゅうこく (nyūkoku)",
+    "meaning": "Nhập cảnh",
+    "example": "入国の手続きは簡単でした。",
+    "example_vi": "Thủ tục nhập cảnh rất đơn giản.",
+    "learned": false
+  },
+  {
+    "word": "出国",
+    "phonetic": "しゅっこく (shukkoku)",
+    "meaning": "Xuất cảnh",
+    "example": "出国する前に土産を買いました。",
+    "example_vi": "Tôi đã mua quà lưu niệm trước khi xuất cảnh.",
+    "learned": false
+  },
+  {
+    "word": "便",
+    "phonetic": "びん (bin)",
+    "meaning": "Chuyến bay",
+    "example": "次の便に変更できますか。",
+    "example_vi": "Tôi có thể đổi sang chuyến bay tiếp theo không?",
+    "learned": false
+  },
+  {
+    "word": "座席",
+    "phonetic": "ざせき (zaseki)",
+    "meaning": "Chỗ ngồi",
+    "example": "窓側の座席をお願いします。",
+    "example_vi": "Cho tôi xin chỗ ngồi cạnh cửa sổ.",
+    "learned": false
+  },
+  {
+    "word": "窓側",
+    "phonetic": "まどがわ (madogawa)",
+    "meaning": "Phía cửa sổ",
+    "example": "窓側の席が好きです。",
+    "example_vi": "Tôi thích ghế cạnh cửa sổ.",
+    "learned": false
+  },
+  {
+    "word": "通路側",
+    "phonetic": "つうろがわ (tsūrogawa)",
+    "meaning": "Phía lối đi",
+    "example": "通路側の席にしてください。",
+    "example_vi": "Vui lòng xếp cho tôi ghế cạnh lối đi.",
+    "learned": false
+  },
+  {
+    "word": "遅延",
+    "phonetic": "ちえん (chien)",
+    "meaning": "Bị trễ, hoãn",
+    "example": "雪で飛行機が遅延しました。",
+    "example_vi": "Máy bay bị hoãn do tuyết rơi.",
+    "learned": false
+  },
+  {
+    "word": "欠航",
+    "phonetic": "けっこう (kekkō)",
+    "meaning": "Hủy chuyến bay",
+    "example": "台風のため今日の便は欠航です。",
+    "example_vi": "Chuyến bay hôm nay bị hủy do bão.",
+    "learned": false
+  },
+  {
+    "word": "両替",
+    "phonetic": "りょうがえ (ryōgae)",
+    "meaning": "Đổi tiền",
+    "example": "空港で円に両替しました。",
+    "example_vi": "Tôi đã đổi sang tiền Yên ở sân bay.",
+    "learned": false
+  },
+  {
+    "word": "免税店",
+    "phonetic": "めんぜいてん (menzeiten)",
+    "meaning": "Cửa hàng miễn thuế",
+    "example": "免税店でチョコレートを買いました。",
+    "example_vi": "Tôi đã mua sô-cô-la ở cửa hàng miễn thuế.",
+    "learned": false
+  },
+  {
+    "word": "案内所",
+    "phonetic": "あんないじょ (annaijo)",
+    "meaning": "Quầy thông tin",
+    "example": "案内所で地図をもらいました。",
+    "example_vi": "Tôi đã lấy bản đồ ở quầy thông tin.",
+    "learned": false
+  },
+  {
+    "word": "ロビー",
+    "phonetic": "ろびー (robī)",
+    "meaning": "Sảnh lớn",
+    "example": "ロビーで友達を待っています。",
+    "example_vi": "Tôi đang đợi bạn ở sảnh.",
+    "learned": false
+  },
+  {
+    "word": "待ち時間",
+    "phonetic": "まちじかん (machijikan)",
+    "meaning": "Thời gian chờ",
+    "example": "待ち時間は三十分くらいです。",
+    "example_vi": "Thời gian chờ khoảng 30 phút.",
+    "learned": false
+  },
+  {
+    "word": "駅",
+    "phonetic": "えき (eki)",
+    "meaning": "Nhà ga",
+    "example": "駅から家まで歩いて五分です。",
+    "example_vi": "Từ nhà ga đi bộ về nhà mất 5 phút.",
+    "learned": false
+  },
+  {
+    "word": "電車",
+    "phonetic": "でんしゃ (densha)",
+    "meaning": "Tàu điện",
+    "example": "毎日電車で通っています。",
+    "example_vi": "Mỗi ngày tôi đều đi bằng tàu điện.",
+    "learned": false
+  },
+  {
+    "word": "地下鉄",
+    "phonetic": "ちかてつ (chikatetsu)",
+    "meaning": "Tàu điện ngầm",
+    "example": "東京では地下鉄が便利です。",
+    "example_vi": "Ở Tokyo đi tàu điện ngầm rất tiện lợi.",
+    "learned": false
+  },
+  {
+    "word": "新幹線",
+    "phonetic": "しんかんせん (shinkansen)",
+    "meaning": "Tàu cao tốc Shinkansen",
+    "example": "新幹線で大阪へ行きます。",
+    "example_vi": "Tôi đi Osaka bằng tàu Shinkansen.",
+    "learned": false
+  },
+  {
+    "word": "バス",
+    "phonetic": "ばす (basu)",
+    "meaning": "Xe buýt",
+    "example": "次のバスは何時に来ますか。",
+    "example_vi": "Chuyến xe buýt tiếp theo mấy giờ đến?",
+    "learned": false
+  },
+  {
+    "word": "バス停",
+    "phonetic": "ばすてい (basutei)",
+    "meaning": "Trạm xe buýt",
+    "example": "ホテルの前にバス停があります。",
+    "example_vi": "Trước khách sạn có một trạm xe buýt.",
+    "learned": false
+  },
+  {
+    "word": "タクシー",
+    "phonetic": "たくしー (takushī)",
+    "meaning": "Xe taxi",
+    "example": "雨ですからタクシーに乗りましょう。",
+    "example_vi": "Trời mưa nên chúng ta đi taxi thôi.",
+    "learned": false
+  },
+  {
+    "word": "自転車",
+    "phonetic": "じてんしゃ (jitensha)",
+    "meaning": "Xe đạp",
+    "example": "自転車を借りて町を走りました。",
+    "example_vi": "Tôi đã thuê xe đạp chạy quanh thị trấn.",
+    "learned": false
+  },
+  {
+    "word": "車",
+    "phonetic": "くるま (kuruma)",
+    "meaning": "Xe ô tô",
+    "example": "レンタカーの車を運転します。",
+    "example_vi": "Tôi lái xe ô tô thuê.",
+    "learned": false
+  },
+  {
+    "word": "船",
+    "phonetic": "ふね (fune)",
+    "meaning": "Tàu thủy, thuyền",
+    "example": "船で島まで渡りました。",
+    "example_vi": "Tôi đã đi tàu thủy qua đảo.",
+    "learned": false
+  },
+  {
+    "word": "切符",
+    "phonetic": "きっぷ (kippu)",
+    "meaning": "Vé tàu, vé xe",
+    "example": "券売機で切符を買います。",
+    "example_vi": "Tôi mua vé ở máy bán vé tự động.",
+    "learned": false
+  },
+  {
+    "word": "乗車券",
+    "phonetic": "じょうしゃけん (jōshaken)",
+    "meaning": "Vé lên tàu/xe",
+    "example": "乗車券を改札に入れます。",
+    "example_vi": "Tôi đưa vé vào cổng soát vé.",
+    "learned": false
+  },
+  {
+    "word": "特急",
+    "phonetic": "とっきゅう (tokkyū)",
+    "meaning": "Tàu tốc hành đặc biệt",
+    "example": "特急に乗ると早く着きます。",
+    "example_vi": "Đi tàu tốc hành đặc biệt sẽ đến sớm.",
+    "learned": false
+  },
+  {
+    "word": "急行",
+    "phonetic": "きゅうこう (kyūkō)",
+    "meaning": "Tàu tốc hành",
+    "example": "この急行は渋谷に止まりますか。",
+    "example_vi": "Chuyến tàu nhanh này có dừng ở Shibuya không?",
+    "learned": false
+  },
+  {
+    "word": "各駅停車",
+    "phonetic": "かくえきていしゃ (kakuekiteisha)",
+    "meaning": "Tàu dừng mọi ga",
+    "example": "各駅停車でゆっくり行きます。",
+    "example_vi": "Tôi đi chậm rãi bằng tàu dừng mọi ga.",
+    "learned": false
+  },
+  {
+    "word": "改札",
+    "phonetic": "かいさつ (kaisatsu)",
+    "meaning": "Cổng soát vé",
+    "example": "改札の前で会いましょう。",
+    "example_vi": "Chúng ta gặp nhau trước cổng soát vé nhé.",
+    "learned": false
+  },
+  {
+    "word": "ホーム",
+    "phonetic": "ほーむ (hōmu)",
+    "meaning": "Sân ga",
+    "example": "二番ホームから電車が出ます。",
+    "example_vi": "Tàu sẽ xuất phát từ sân ga số 2.",
+    "learned": false
+  },
+  {
+    "word": "乗り換え",
+    "phonetic": "のりかえ (norikae)",
+    "meaning": "Chuyển tàu, đổi chuyến",
+    "example": "新宿駅で乗り換えが必要です。",
+    "example_vi": "Cần phải chuyển tàu ở ga Shinjuku.",
+    "learned": false
+  },
+  {
+    "word": "終電",
+    "phonetic": "しゅうでん (shūden)",
+    "meaning": "Chuyến tàu cuối cùng",
+    "example": "終電に間に合いました。",
+    "example_vi": "Tôi đã kịp chuyến tàu cuối.",
+    "learned": false
+  },
+  {
+    "word": "始発",
+    "phonetic": "しはつ (shihatsu)",
+    "meaning": "Chuyến tàu đầu tiên",
+    "example": "明日は始発の電車に乗ります。",
+    "example_vi": "Ngày mai tôi sẽ đi chuyến tàu đầu tiên.",
+    "learned": false
+  },
+  {
+    "word": "片道",
+    "phonetic": "かたみち (katamichi)",
+    "meaning": "Một chiều",
+    "example": "片道の切符をください。",
+    "example_vi": "Cho tôi một vé một chiều.",
+    "learned": false
+  },
+  {
+    "word": "往復",
+    "phonetic": "おうふく (ōfuku)",
+    "meaning": "Khứ hồi",
+    "example": "往復の切符のほうが安いです。",
+    "example_vi": "Vé khứ hồi rẻ hơn.",
+    "learned": false
+  },
+  {
+    "word": "運賃",
+    "phonetic": "うんちん (unchin)",
+    "meaning": "Tiền vé, cước phí",
+    "example": "京都までの運賃はいくらですか。",
+    "example_vi": "Tiền vé đến Kyoto là bao nhiêu?",
+    "learned": false
+  },
+  {
+    "word": "時刻表",
+    "phonetic": "じこくひょう (jikokuhyō)",
+    "meaning": "Bảng giờ tàu chạy",
+    "example": "時刻表を見て時間を確認します。",
+    "example_vi": "Tôi xem bảng giờ tàu để kiểm tra thời gian.",
+    "learned": false
+  },
+  {
+    "word": "路線図",
+    "phonetic": "ろせんず (rosenzu)",
+    "meaning": "Sơ đồ tuyến tàu",
+    "example": "路線図を見ると分かりやすいです。",
+    "example_vi": "Xem sơ đồ tuyến tàu thì rất dễ hiểu.",
+    "learned": false
+  },
+  {
+    "word": "満員",
+    "phonetic": "まんいん (man'in)",
+    "meaning": "Chật kín người",
+    "example": "朝の電車はいつも満員です。",
+    "example_vi": "Tàu điện buổi sáng lúc nào cũng chật kín.",
+    "learned": false
+  },
+  {
+    "word": "優先席",
+    "phonetic": "ゆうせんせき (yūsenseki)",
+    "meaning": "Ghế ưu tiên",
+    "example": "お年寄りに優先席を譲りました。",
+    "example_vi": "Tôi đã nhường ghế ưu tiên cho người lớn tuổi.",
     "learned": false
   },
   {
@@ -94,17 +420,1183 @@
     "phonetic": "でぐち (deguchi)",
     "meaning": "Lối ra",
     "example": "東の出口から出てください。",
-    "example_vi": "Xin hãy đi ra từ lối ra phía Đông.",
-    "topic": "Du lịch",
+    "example_vi": "Hãy đi ra từ lối ra phía Đông.",
+    "learned": false
+  },
+  {
+    "word": "入口",
+    "phonetic": "いりぐち (iriguchi)",
+    "meaning": "Lối vào",
+    "example": "入口は建物の右側にあります。",
+    "example_vi": "Lối vào ở phía bên phải tòa nhà.",
+    "learned": false
+  },
+  {
+    "word": "エレベーター",
+    "phonetic": "えれべーたー (erebētā)",
+    "meaning": "Thang máy",
+    "example": "荷物が多いのでエレベーターを使います。",
+    "example_vi": "Vì hành lý nhiều nên tôi dùng thang máy.",
+    "learned": false
+  },
+  {
+    "word": "エスカレーター",
+    "phonetic": "えすかれーたー (esukarētā)",
+    "meaning": "Thang cuốn",
+    "example": "エスカレーターで二階へ上がります。",
+    "example_vi": "Tôi đi thang cuốn lên tầng hai.",
+    "learned": false
+  },
+  {
+    "word": "階段",
+    "phonetic": "かいだん (kaidan)",
+    "meaning": "Cầu thang bộ",
+    "example": "階段を上って左に曲がります。",
+    "example_vi": "Đi lên cầu thang rồi rẽ trái.",
+    "learned": false
+  },
+  {
+    "word": "地図",
+    "phonetic": "ちず (chizu)",
+    "meaning": "Bản đồ",
+    "example": "スマホで地図を見ています。",
+    "example_vi": "Tôi đang xem bản đồ trên điện thoại.",
+    "learned": false
+  },
+  {
+    "word": "道",
+    "phonetic": "みち (michi)",
+    "meaning": "Con đường",
+    "example": "駅への道を教えてください。",
+    "example_vi": "Xin hãy chỉ cho tôi đường ra ga.",
+    "learned": false
+  },
+  {
+    "word": "通り",
+    "phonetic": "とおり (tōri)",
+    "meaning": "Đại lộ, phố",
+    "example": "この通りはいつも賑やかです。",
+    "example_vi": "Con phố này lúc nào cũng nhộn nhịp.",
+    "learned": false
+  },
+  {
+    "word": "交差点",
+    "phonetic": "こうさてん (kōsaten)",
+    "meaning": "Ngã tư, giao lộ",
+    "example": "次の交差点を右に曲がってください。",
+    "example_vi": "Hãy rẽ phải ở ngã tư tiếp theo.",
+    "learned": false
+  },
+  {
+    "word": "信号",
+    "phonetic": "しんごう (shingō)",
+    "meaning": "Đèn giao thông",
+    "example": "信号が青になってから渡ります。",
+    "example_vi": "Đợi đèn chuyển xanh rồi mới sang đường.",
+    "learned": false
+  },
+  {
+    "word": "横断歩道",
+    "phonetic": "おうだんほどう (ōdanhodō)",
+    "meaning": "Vạch sang đường",
+    "example": "横断歩道を渡ってまっすぐ行きます。",
+    "example_vi": "Băng qua vạch sang đường rồi đi thẳng.",
+    "learned": false
+  },
+  {
+    "word": "角",
+    "phonetic": "かど (kado)",
+    "meaning": "Góc đường",
+    "example": "あの角にコンビニがあります。",
+    "example_vi": "Ở góc đường kia có một cửa hàng tiện lợi.",
+    "learned": false
+  },
+  {
+    "word": "橋",
+    "phonetic": "はし (hashi)",
+    "meaning": "Cây cầu",
+    "example": "大きい橋を渡ると公園です。",
+    "example_vi": "Qua cây cầu lớn là tới công viên.",
+    "learned": false
+  },
+  {
+    "word": "まっすぐ",
+    "phonetic": "まっすぐ (massugu)",
+    "meaning": "Đi thẳng",
+    "example": "この道をまっすぐ行ってください。",
+    "example_vi": "Xin hãy đi thẳng con đường này.",
+    "learned": false
+  },
+  {
+    "word": "右",
+    "phonetic": "みぎ (migi)",
+    "meaning": "Bên phải",
+    "example": "銀行は右側にあります。",
+    "example_vi": "Ngân hàng nằm ở phía bên phải.",
+    "learned": false
+  },
+  {
+    "word": "左",
+    "phonetic": "ひだり (hidari)",
+    "meaning": "Bên trái",
+    "example": "郵便局は左に曲がった所です。",
+    "example_vi": "Bưu điện nằm ở chỗ rẽ trái.",
+    "learned": false
+  },
+  {
+    "word": "前",
+    "phonetic": "まえ (mae)",
+    "meaning": "Phía trước",
+    "example": "駅の前に大きいデパートがあります。",
+    "example_vi": "Trước nhà ga có trung tâm thương mại lớn.",
+    "learned": false
+  },
+  {
+    "word": "後ろ",
+    "phonetic": "うしろ (ushiro)",
+    "meaning": "Phía sau",
+    "example": "ホテルの後ろに山が見えます。",
+    "example_vi": "Phía sau khách sạn có thể thấy núi.",
+    "learned": false
+  },
+  {
+    "word": "隣",
+    "phonetic": "となり (tonari)",
+    "meaning": "Bên cạnh",
+    "example": "カフェの隣に本屋があります。",
+    "example_vi": "Bên cạnh quán cà phê là hiệu sách.",
+    "learned": false
+  },
+  {
+    "word": "近く",
+    "phonetic": "ちかく (chikaku)",
+    "meaning": "Gần đây",
+    "example": "この近くにトイレはありますか。",
+    "example_vi": "Gần đây có nhà vệ sinh không?",
+    "learned": false
+  },
+  {
+    "word": "遠い",
+    "phonetic": "とおい (tōi)",
+    "meaning": "Xa",
+    "example": "ここから空港まで遠いですか。",
+    "example_vi": "Từ đây đến sân bay có xa không?",
+    "learned": false
+  },
+  {
+    "word": "北",
+    "phonetic": "きた (kita)",
+    "meaning": "Hướng Bắc",
+    "example": "北海道は日本の北にあります。",
+    "example_vi": "Hokkaido nằm ở phía Bắc Nhật Bản.",
+    "learned": false
+  },
+  {
+    "word": "南",
+    "phonetic": "みなみ (minami)",
+    "meaning": "Hướng Nam",
+    "example": "沖縄は日本の南にある島です。",
+    "example_vi": "Okinawa là hòn đảo ở phía Nam Nhật Bản.",
+    "learned": false
+  },
+  {
+    "word": "東",
+    "phonetic": "ひがし (higashi)",
+    "meaning": "Hướng Đông",
+    "example": "駅の東口で待っています。",
+    "example_vi": "Tôi đang đợi ở cửa Đông nhà ga.",
+    "learned": false
+  },
+  {
+    "word": "西",
+    "phonetic": "にし (nishi)",
+    "meaning": "Hướng Tây",
+    "example": "西の空が赤くなりました。",
+    "example_vi": "Bầu trời phía Tây đã đỏ rực.",
+    "learned": false
+  },
+  {
+    "word": "場所",
+    "phonetic": "ばしょ (basho)",
+    "meaning": "Địa điểm, nơi chốn",
+    "example": "待ち合わせの場所はどこですか。",
+    "example_vi": "Địa điểm hẹn gặp ở đâu vậy?",
+    "learned": false
+  },
+  {
+    "word": "住所",
+    "phonetic": "じゅうしょ (jūsho)",
+    "meaning": "Địa chỉ",
+    "example": "ホテルの住所を紙に書きました。",
+    "example_vi": "Tôi đã viết địa chỉ khách sạn ra giấy.",
+    "learned": false
+  },
+  {
+    "word": "距離",
+    "phonetic": "きょり (kyori)",
+    "meaning": "Khoảng cách",
+    "example": "歩いて行ける距離ですか。",
+    "example_vi": "Khoảng cách đó có đi bộ được không?",
+    "learned": false
+  },
+  {
+    "word": "迷う",
+    "phonetic": "まよう (mayou)",
+    "meaning": "Bị lạc đường",
+    "example": "新しい町で道に迷いました。",
+    "example_vi": "Tôi bị lạc đường ở thành phố mới.",
+    "learned": false
+  },
+  {
+    "word": "曲がる",
+    "phonetic": "まがる (magaru)",
+    "meaning": "Rẽ, quẹo",
+    "example": "二つ目の角を左に曲がります。",
+    "example_vi": "Rẽ trái ở góc đường thứ hai.",
+    "learned": false
+  },
+  {
+    "word": "渡る",
+    "phonetic": "わたる (wataru)",
+    "meaning": "Băng qua, đi qua",
+    "example": "気をつけて道を渡ってください。",
+    "example_vi": "Hãy cẩn thận khi băng qua đường.",
+    "learned": false
+  },
+  {
+    "word": "歩く",
+    "phonetic": "あるく (aruku)",
+    "meaning": "Đi bộ",
+    "example": "京都の古い町を歩きました。",
+    "example_vi": "Tôi đã đi bộ quanh phố cổ Kyoto.",
+    "learned": false
+  },
+  {
+    "word": "走る",
+    "phonetic": "はしる (hashiru)",
+    "meaning": "Chạy",
+    "example": "電車に遅れそうなので走りました。",
+    "example_vi": "Vì sắp trễ tàu nên tôi đã chạy.",
+    "learned": false
+  },
+  {
+    "word": "ホテル",
+    "phonetic": "ほてる (hoteru)",
+    "meaning": "Khách sạn",
+    "example": "駅に近いホテルを予約しました。",
+    "example_vi": "Tôi đã đặt một khách sạn gần nhà ga.",
+    "learned": false
+  },
+  {
+    "word": "旅館",
+    "phonetic": "りょかん (ryokan)",
+    "meaning": "Lữ quán kiểu Nhật",
+    "example": "箱根の旅館に一泊しました。",
+    "example_vi": "Tôi đã nghỉ một đêm ở lữ quán tại Hakone.",
+    "learned": false
+  },
+  {
+    "word": "予約",
+    "phonetic": "よやく (yoyaku)",
+    "meaning": "Đặt trước",
+    "example": "今夜の部屋の予約があります。",
+    "example_vi": "Tôi có đặt phòng cho tối nay.",
+    "learned": false
+  },
+  {
+    "word": "チェックイン",
+    "phonetic": "ちぇっくいん (chekkuin)",
+    "meaning": "Nhận phòng",
+    "example": "チェックインは三時からです。",
+    "example_vi": "Giờ nhận phòng bắt đầu từ 3 giờ.",
+    "learned": false
+  },
+  {
+    "word": "チェックアウト",
+    "phonetic": "ちぇっくあうと (chekkuauto)",
+    "meaning": "Trả phòng",
+    "example": "明日の朝十時にチェックアウトします。",
+    "example_vi": "Tôi sẽ trả phòng lúc 10 giờ sáng mai.",
+    "learned": false
+  },
+  {
+    "word": "フロント",
+    "phonetic": "ふろんと (furonto)",
+    "meaning": "Quầy lễ tân",
+    "example": "鍵をフロントに預けました。",
+    "example_vi": "Tôi đã gửi chìa khóa ở quầy lễ tân.",
+    "learned": false
+  },
+  {
+    "word": "部屋",
+    "phonetic": "へや (heya)",
+    "meaning": "Căn phòng",
+    "example": "とてもきれいで広い部屋です。",
+    "example_vi": "Đây là một căn phòng rất sạch và rộng.",
+    "learned": false
+  },
+  {
+    "word": "鍵",
+    "phonetic": "かぎ (kagi)",
+    "meaning": "Chìa khóa",
+    "example": "部屋の鍵を忘れてしまいました。",
+    "example_vi": "Tôi lỡ quên chìa khóa phòng mất rồi.",
+    "learned": false
+  },
+  {
+    "word": "カードキー",
+    "phonetic": "かーどきー (kādokī)",
+    "meaning": "Thẻ từ mở phòng",
+    "example": "カードキーをかざして入ります。",
+    "example_vi": "Chạm thẻ từ để mở cửa vào phòng.",
+    "learned": false
+  },
+  {
+    "word": "シングル",
+    "phonetic": "しんぐる (shinguru)",
+    "meaning": "Phòng đơn",
+    "example": "シングルの部屋を二泊お願いします。",
+    "example_vi": "Cho tôi đặt một phòng đơn hai đêm.",
+    "learned": false
+  },
+  {
+    "word": "ツイン",
+    "phonetic": "ついん (tsuin)",
+    "meaning": "Phòng hai giường đơn",
+    "example": "友達とツインの部屋に泊まります。",
+    "example_vi": "Tôi ở phòng hai giường đơn cùng bạn.",
+    "learned": false
+  },
+  {
+    "word": "ダブル",
+    "phonetic": "だぶる (daburu)",
+    "meaning": "Phòng một giường đôi",
+    "example": "ダブルの部屋は空いていますか。",
+    "example_vi": "Còn phòng giường đôi trống không?",
+    "learned": false
+  },
+  {
+    "word": "禁煙",
+    "phonetic": "きんえん (kin'en)",
+    "meaning": "Không hút thuốc",
+    "example": "禁煙の部屋を希望します。",
+    "example_vi": "Tôi muốn đặt phòng không hút thuốc.",
+    "learned": false
+  },
+  {
+    "word": "喫煙",
+    "phonetic": "きつえん (kitsuen)",
+    "meaning": "Được hút thuốc",
+    "example": "喫煙所は一階にあります。",
+    "example_vi": "Khu vực hút thuốc nằm ở tầng một.",
+    "learned": false
+  },
+  {
+    "word": "朝食",
+    "phonetic": "ちょうしょく (chōshoku)",
+    "meaning": "Bữa sáng",
+    "example": "朝食は七時から九時までです。",
+    "example_vi": "Bữa sáng phục vụ từ 7 giờ đến 9 giờ.",
+    "learned": false
+  },
+  {
+    "word": "夕食",
+    "phonetic": "ゆうしょく (yūshoku)",
+    "meaning": "Bữa tối",
+    "example": "旅館で美味しい夕食を食べました。",
+    "example_vi": "Tôi đã ăn bữa tối ngon miệng ở lữ quán.",
+    "learned": false
+  },
+  {
+    "word": "宿泊",
+    "phonetic": "しゅくはく (shukuhaku)",
+    "meaning": "Lưu trú, nghỉ trọ",
+    "example": "宿泊料金は一万円です。",
+    "example_vi": "Phí lưu trú là 10.000 Yên.",
+    "learned": false
+  },
+  {
+    "word": "泊まる",
+    "phonetic": "とまる (tomaru)",
+    "meaning": "Nghỉ lại qua đêm",
+    "example": "大阪に三日間泊まります。",
+    "example_vi": "Tôi sẽ nghỉ lại Osaka ba ngày.",
+    "learned": false
+  },
+  {
+    "word": "タオル",
+    "phonetic": "たおる (taoru)",
+    "meaning": "Khăn tắm",
+    "example": "新しいタオルをもらえますか。",
+    "example_vi": "Tôi có thể xin thêm khăn tắm mới không?",
+    "learned": false
+  },
+  {
+    "word": "石鹸",
+    "phonetic": "せっけん (sekken)",
+    "meaning": "Xà phòng",
+    "example": "お風呂場に石鹸があります。",
+    "example_vi": "Trong phòng tắm có xà phòng.",
+    "learned": false
+  },
+  {
+    "word": "歯ブラシ",
+    "phonetic": "はぶらし (haburashi)",
+    "meaning": "Bàn chải đánh răng",
+    "example": "ホテルに歯ブラシが置いてあります。",
+    "example_vi": "Trong khách sạn có đặt sẵn bàn chải đánh răng.",
+    "learned": false
+  },
+  {
+    "word": "布団",
+    "phonetic": "ふとん (futon)",
+    "meaning": "Nệm kiểu Nhật",
+    "example": "畳の部屋に布団を敷きました。",
+    "example_vi": "Tôi đã trải nệm futon trong phòng chiếu tatami.",
+    "learned": false
+  },
+  {
+    "word": "ベッド",
+    "phonetic": "べっど (beddo)",
+    "meaning": "Giường",
+    "example": "このベッドはとても柔らかいです。",
+    "example_vi": "Chiếc giường này rất êm.",
+    "learned": false
+  },
+  {
+    "word": "枕",
+    "phonetic": "まくら (makura)",
+    "meaning": "Gối",
+    "example": "少し高い枕が欲しいです。",
+    "example_vi": "Tôi muốn một chiếc gối cao hơn một chút.",
+    "learned": false
+  },
+  {
+    "word": "お風呂",
+    "phonetic": "おふろ (ofuro)",
+    "meaning": "Bồn tắm, nhà tắm",
+    "example": "旅行の疲れをお風呂で癒やします。",
+    "example_vi": "Tôi xua tan mệt mỏi chuyến đi bằng việc tắm bồn.",
+    "learned": false
+  },
+  {
+    "word": "シャワー",
+    "phonetic": "しゃわー (shawā)",
+    "meaning": "Vòi hoa sen",
+    "example": "朝起きてすぐにシャワーを浴びます。",
+    "example_vi": "Sáng thức dậy tôi tắm vòi sen ngay.",
+    "learned": false
+  },
+  {
+    "word": "浴衣",
+    "phonetic": "ゆかた (yukata)",
+    "meaning": "Áo Yukata",
+    "example": "旅館で浴衣を着て散歩しました。",
+    "example_vi": "Tôi mặc Yukata đi dạo ở lữ quán.",
+    "learned": false
+  },
+  {
+    "word": "ワイファイ",
+    "phonetic": "わいふぁい (waifai)",
+    "meaning": "Wi-Fi",
+    "example": "このホテルは無料ワイファイがあります。",
+    "example_vi": "Khách sạn này có Wi-Fi miễn phí.",
+    "learned": false
+  },
+  {
+    "word": "コンセント",
+    "phonetic": "こんせんと (konsento)",
+    "meaning": "Ổ cắm điện",
+    "example": "ベッドの横にコンセントがあります。",
+    "example_vi": "Bên cạnh giường có ổ cắm điện.",
+    "learned": false
+  },
+  {
+    "word": "エアコン",
+    "phonetic": "えあこん (eakon)",
+    "meaning": "Máy điều hòa",
+    "example": "暑いのでエアコンをつけました。",
+    "example_vi": "Vì nóng nên tôi đã bật điều hòa.",
+    "learned": false
+  },
+  {
+    "word": "旅行",
+    "phonetic": "りょこう (ryokō)",
+    "meaning": "Chuyến du lịch",
+    "example": "夏休みに日本へ旅行します。",
+    "example_vi": "Kỳ nghỉ hè tôi sẽ đi du lịch Nhật Bản.",
+    "learned": false
+  },
+  {
+    "word": "観光",
+    "phonetic": "かんこう (kankō)",
+    "meaning": "Tham quan, du lịch",
+    "example": "今日は京都を観光します。",
+    "example_vi": "Hôm nay tôi sẽ đi tham quan Kyoto.",
+    "learned": false
+  },
+  {
+    "word": "名所",
+    "phonetic": "めいしょ (meisho)",
+    "meaning": "Danh lam thắng cảnh",
+    "example": "桜の名所を見に行きました。",
+    "example_vi": "Tôi đã đi ngắm điểm ngắm hoa anh đào nổi tiếng.",
+    "learned": false
+  },
+  {
+    "word": "お寺",
+    "phonetic": "おてら (otera)",
+    "meaning": "Ngôi chùa",
+    "example": "京都には古いお寺がたくさんあります。",
+    "example_vi": "Ở Kyoto có rất nhiều ngôi chùa cổ.",
+    "learned": false
+  },
+  {
+    "word": "神社",
+    "phonetic": "じんじゃ (jinja)",
+    "meaning": "Đền thờ Thần đạo",
+    "example": "神社でお祈りをしました。",
+    "example_vi": "Tôi đã cầu nguyện ở đền thờ.",
+    "learned": false
+  },
+  {
+    "word": "お城",
+    "phonetic": "おしろ (oshiro)",
+    "meaning": "Lâu đài",
+    "example": "姫路のお城は白くて美しいです。",
+    "example_vi": "Lâu đài Himeji màu trắng và rất đẹp.",
+    "learned": false
+  },
+  {
+    "word": "公園",
+    "phonetic": "こうえん (kōen)",
+    "meaning": "Công viên",
+    "example": "上野公園で花見をしました。",
+    "example_vi": "Tôi đã ngắm hoa ở công viên Ueno.",
+    "learned": false
+  },
+  {
+    "word": "動物園",
+    "phonetic": "どうぶつえん (dōbutsuen)",
+    "meaning": "Sở thú",
+    "example": "動物園でパンダを見ました。",
+    "example_vi": "Tôi đã xem gấu trúc ở sở thú.",
+    "learned": false
+  },
+  {
+    "word": "水族館",
+    "phonetic": "すいぞくかん (suizokukan)",
+    "meaning": "Thủy cung",
+    "example": "水族館のイルカショーが楽しかったです。",
+    "example_vi": "Màn trình diễn cá heo ở thủy cung rất vui.",
+    "learned": false
+  },
+  {
+    "word": "美術館",
+    "phonetic": "びじゅつかん (bijutsukan)",
+    "meaning": "Bảo tàng mỹ thuật",
+    "example": "有名な美術館へ絵を見に行きました。",
+    "example_vi": "Tôi đã đến bảo tàng mỹ thuật nổi tiếng để xem tranh.",
+    "learned": false
+  },
+  {
+    "word": "博物館",
+    "phonetic": "はくぶつかん (hakubutsukan)",
+    "meaning": "Bảo tàng",
+    "example": "博物館で日本の歴史を学びました。",
+    "example_vi": "Tôi đã tìm hiểu lịch sử Nhật Bản ở bảo tàng.",
     "learned": false
   },
   {
     "word": "温泉",
     "phonetic": "おんせん (onsen)",
     "meaning": "Suối nước nóng",
-    "example": "寒い日に温泉に入りたいです。",
-    "example_vi": "Ngày lạnh tôi muốn ngâm mình ở suối nước nóng.",
-    "topic": "Du lịch",
+    "example": "冬に温泉に入るのは最高です。",
+    "example_vi": "Mùa đông ngâm mình trong suối nước nóng thật tuyệt.",
+    "learned": false
+  },
+  {
+    "word": "山",
+    "phonetic": "やま (yama)",
+    "meaning": "Ngọn núi",
+    "example": "富士山は日本で一番高い山です。",
+    "example_vi": "Núi Phú Sĩ là ngọn núi cao nhất Nhật Bản.",
+    "learned": false
+  },
+  {
+    "word": "海",
+    "phonetic": "うみ (umi)",
+    "meaning": "Biển",
+    "example": "沖縄の海はとても青いです。",
+    "example_vi": "Biển Okinawa rất xanh.",
+    "learned": false
+  },
+  {
+    "word": "川",
+    "phonetic": "かわ (kawa)",
+    "meaning": "Con sông",
+    "example": "川のそばをゆっくり散歩しました。",
+    "example_vi": "Tôi đi dạo thong thả bên bờ sông.",
+    "learned": false
+  },
+  {
+    "word": "湖",
+    "phonetic": "みずうみ (mizuumi)",
+    "meaning": "Hồ nước",
+    "example": "湖の周りで写真を撮りました。",
+    "example_vi": "Tôi đã chụp ảnh quanh hồ.",
+    "learned": false
+  },
+  {
+    "word": "島",
+    "phonetic": "しま (shima)",
+    "meaning": "Hòn đảo",
+    "example": "小さい島へ日帰り旅行をしました。",
+    "example_vi": "Tôi đã đi du lịch trong ngày tới một hòn đảo nhỏ.",
+    "learned": false
+  },
+  {
+    "word": "森",
+    "phonetic": "もり (mori)",
+    "meaning": "Khu rừng",
+    "example": "森の中は空気がきれいです。",
+    "example_vi": "Không khí trong rừng rất trong lành.",
+    "learned": false
+  },
+  {
+    "word": "滝",
+    "phonetic": "たき (taki)",
+    "meaning": "Thác nước",
+    "example": "大きくて迫力のある滝を見ました。",
+    "example_vi": "Tôi đã nhìn thấy một thác nước lớn và hùng vĩ.",
+    "learned": false
+  },
+  {
+    "word": "景色",
+    "phonetic": "けしき (keshiki)",
+    "meaning": "Phong cảnh",
+    "example": "ここからの景色は素晴らしいです。",
+    "example_vi": "Phong cảnh nhìn từ đây thật tuyệt vời.",
+    "learned": false
+  },
+  {
+    "word": "夜景",
+    "phonetic": "やけい (yakei)",
+    "meaning": "Cảnh đêm",
+    "example": "タワーから東京の夜景を見ました。",
+    "example_vi": "Tôi đã ngắm cảnh đêm Tokyo từ trên tháp.",
+    "learned": false
+  },
+  {
+    "word": "桜",
+    "phonetic": "さくら (sakura)",
+    "meaning": "Hoa anh đào",
+    "example": "春になると桜が咲きます。",
+    "example_vi": "Khi mùa xuân đến hoa anh đào sẽ nở.",
+    "learned": false
+  },
+  {
+    "word": "紅葉",
+    "phonetic": "もみじ (momiji)",
+    "meaning": "Lá đỏ mùa thu",
+    "example": "秋の京都は紅葉がきれいです。",
+    "example_vi": "Kyoto mùa thu có lá đỏ rất đẹp.",
+    "learned": false
+  },
+  {
+    "word": "写真",
+    "phonetic": "しゃしん (shashin)",
+    "meaning": "Bức ảnh",
+    "example": "ここで写真を撮ってもいいですか。",
+    "example_vi": "Tôi có thể chụp ảnh ở đây không?",
+    "learned": false
+  },
+  {
+    "word": "カメラ",
+    "phonetic": "かめら (kamera)",
+    "meaning": "Máy ảnh",
+    "example": "新しいカメラで景色を撮りました。",
+    "example_vi": "Tôi đã chụp phong cảnh bằng máy ảnh mới.",
+    "learned": false
+  },
+  {
+    "word": "入場料",
+    "phonetic": "にゅうじょうりょう (nyūjōryō)",
+    "meaning": "Phí vào cửa",
+    "example": "この博物館の入場料は五百円です。",
+    "example_vi": "Phí vào cửa bảo tàng này là 500 Yên.",
+    "learned": false
+  },
+  {
+    "word": "無料",
+    "phonetic": "むりょう (muryō)",
+    "meaning": "Miễn phí",
+    "example": "この公園は入場無料です。",
+    "example_vi": "Công viên này miễn phí vé vào cửa.",
+    "learned": false
+  },
+  {
+    "word": "営業時間",
+    "phonetic": "えいぎょうじかん (eigyōjikan)",
+    "meaning": "Giờ mở cửa",
+    "example": "お店の営業時間を調べました。",
+    "example_vi": "Tôi đã tra cứu giờ mở cửa của cửa hàng.",
+    "learned": false
+  },
+  {
+    "word": "定休日",
+    "phonetic": "ていきゅうび (teikyūbi)",
+    "meaning": "Ngày nghỉ cố định",
+    "example": "月曜日は美術館の定休日です。",
+    "example_vi": "Thứ Hai là ngày nghỉ định kỳ của bảo tàng mỹ thuật.",
+    "learned": false
+  },
+  {
+    "word": "ガイド",
+    "phonetic": "がいど (gaido)",
+    "meaning": "Hướng dẫn viên",
+    "example": "親切なガイドが町を案内してくれました。",
+    "example_vi": "Hướng dẫn viên thân thiện đã dẫn chúng tôi đi tham quan thành phố.",
+    "learned": false
+  },
+  {
+    "word": "お土産",
+    "phonetic": "おみやげ (omiyage)",
+    "meaning": "Quà lưu niệm",
+    "example": "家族にお土産を買いました。",
+    "example_vi": "Tôi đã mua quà lưu niệm cho gia đình.",
+    "learned": false
+  },
+  {
+    "word": "買い物",
+    "phonetic": "かいもの (kaimono)",
+    "meaning": "Mua sắm",
+    "example": "銀座で買い物を楽しみました。",
+    "example_vi": "Tôi đã tận hưởng việc mua sắm ở Ginza.",
+    "learned": false
+  },
+  {
+    "word": "店",
+    "phonetic": "みせ (mise)",
+    "meaning": "Cửa hàng",
+    "example": "駅の中に面白い店があります。",
+    "example_vi": "Bên trong nhà ga có một cửa hàng thú vị.",
+    "learned": false
+  },
+  {
+    "word": "デパート",
+    "phonetic": "でぱーと (depāto)",
+    "meaning": "Trung tâm thương mại",
+    "example": "デパートの地下で弁当を買います。",
+    "example_vi": "Tôi mua cơm hộp ở tầng hầm trung tâm thương mại.",
+    "learned": false
+  },
+  {
+    "word": "コンビニ",
+    "phonetic": "こんびに (konbini)",
+    "meaning": "Cửa hàng tiện lợi",
+    "example": "コンビニで水とおにぎりを買いました。",
+    "example_vi": "Tôi đã mua nước và cơm nắm ở cửa hàng tiện lợi.",
+    "learned": false
+  },
+  {
+    "word": "スーパー",
+    "phonetic": "すーぱー (sūpā)",
+    "meaning": "Siêu thị",
+    "example": "スーパーで果物を買いました。",
+    "example_vi": "Tôi đã mua trái cây ở siêu thị.",
+    "learned": false
+  },
+  {
+    "word": "薬局",
+    "phonetic": "やっきょく (yakkyoku)",
+    "meaning": "Hiệu thuốc",
+    "example": "薬局で風邪薬を買いました。",
+    "example_vi": "Tôi đã mua thuốc cảm ở hiệu thuốc.",
+    "learned": false
+  },
+  {
+    "word": "お金",
+    "phonetic": "おかね (okane)",
+    "meaning": "Tiền bạc",
+    "example": "旅行のためにお金を貯めました。",
+    "example_vi": "Tôi đã tiết kiệm tiền để đi du lịch.",
+    "learned": false
+  },
+  {
+    "word": "現金",
+    "phonetic": "げんきん (genkin)",
+    "meaning": "Tiền mặt",
+    "example": "この店は現金しか使えません。",
+    "example_vi": "Cửa hàng này chỉ chấp nhận tiền mặt.",
+    "learned": false
+  },
+  {
+    "word": "クレジットカード",
+    "phonetic": "くれじっとかーど (kurejittokādo)",
+    "meaning": "Thẻ tín dụng",
+    "example": "クレジットカードで払えますか。",
+    "example_vi": "Tôi có thể thanh toán bằng thẻ tín dụng không?",
+    "learned": false
+  },
+  {
+    "word": "レシート",
+    "phonetic": "れしーと (reshīto)",
+    "meaning": "Hóa đơn, biên lai",
+    "example": "レシートをください。",
+    "example_vi": "Vui lòng cho tôi xin hóa đơn.",
+    "learned": false
+  },
+  {
+    "word": "お釣り",
+    "phonetic": "おつり (otsuri)",
+    "meaning": "Tiền thừa",
+    "example": "お釣りは三百円です。",
+    "example_vi": "Tiền thừa là 300 Yên.",
+    "learned": false
+  },
+  {
+    "word": "値段",
+    "phonetic": "ねだん (nedan)",
+    "meaning": "Giá cả",
+    "example": "このカバンの値段はいくらですか。",
+    "example_vi": "Giá của chiếc túi này là bao nhiêu?",
+    "learned": false
+  },
+  {
+    "word": "安い",
+    "phonetic": "やすい (yasui)",
+    "meaning": "Rẻ",
+    "example": "このお店のお土産は安いです。",
+    "example_vi": "Quà lưu niệm ở tiệm này rất rẻ.",
+    "learned": false
+  },
+  {
+    "word": "高い",
+    "phonetic": "たかい (takai)",
+    "meaning": "Đắt",
+    "example": "少し高いですが品質がいいです。",
+    "example_vi": "Hơi đắt một chút nhưng chất lượng tốt.",
+    "learned": false
+  },
+  {
+    "word": "割引",
+    "phonetic": "わりびき (waribiki)",
+    "meaning": "Giảm giá",
+    "example": "学生割引はありますか。",
+    "example_vi": "Có giảm giá cho sinh viên không?",
+    "learned": false
+  },
+  {
+    "word": "レジ",
+    "phonetic": "れじ (reji)",
+    "meaning": "Quầy thu ngân",
+    "example": "あちらのレジでお支払いください。",
+    "example_vi": "Xin vui lòng thanh toán ở quầy thu ngân đằng kia.",
+    "learned": false
+  },
+  {
+    "word": "袋",
+    "phonetic": "ふくろ (fukuro)",
+    "meaning": "Túi đựng",
+    "example": "レジ袋はいりません。",
+    "example_vi": "Tôi không cần túi ni-lông đâu.",
+    "learned": false
+  },
+  {
+    "word": "財布",
+    "phonetic": "さいふ (saifu)",
+    "meaning": "Ví tiền",
+    "example": "財布を落とさないように気をつけます。",
+    "example_vi": "Tôi cẩn thận để không làm rơi ví tiền.",
+    "learned": false
+  },
+  {
+    "word": "傘",
+    "phonetic": "かさ (kasa)",
+    "meaning": "Cái ô, dù",
+    "example": "雨が降りそうなので傘を買いました。",
+    "example_vi": "Trời sắp mưa nên tôi đã mua một chiếc ô.",
+    "learned": false
+  },
+  {
+    "word": "天気",
+    "phonetic": "てんき (tenki)",
+    "meaning": "Thời tiết",
+    "example": "明日の天気は晴れだそうです。",
+    "example_vi": "Nghe nói thời tiết ngày mai sẽ nắng.",
+    "learned": false
+  },
+  {
+    "word": "晴れ",
+    "phonetic": "はれ (hare)",
+    "meaning": "Trời nắng",
+    "example": "今日は晴れで旅行日和です。",
+    "example_vi": "Hôm nay trời nắng rất đẹp để đi du lịch.",
+    "learned": false
+  },
+  {
+    "word": "雨",
+    "phonetic": "あめ (ame)",
+    "meaning": "Mưa",
+    "example": "午後から雨が降ってきました。",
+    "example_vi": "Từ chiều trời bắt đầu đổ mưa.",
+    "learned": false
+  },
+  {
+    "word": "雪",
+    "phonetic": "ゆき (yuki)",
+    "meaning": "Tuyết",
+    "example": "札幌で初めて雪を見ました。",
+    "example_vi": "Tôi đã lần đầu tiên thấy tuyết ở Sapporo.",
+    "learned": false
+  },
+  {
+    "word": "風",
+    "phonetic": "かぜ (kaze)",
+    "meaning": "Gió",
+    "example": "海辺は風が強いです。",
+    "example_vi": "Ở ven biển gió thổi rất mạnh.",
+    "learned": false
+  },
+  {
+    "word": "暑い",
+    "phonetic": "あつい (atsui)",
+    "meaning": "Nóng (thời tiết)",
+    "example": "日本の夏はとても暑いです。",
+    "example_vi": "Mùa hè ở Nhật Bản rất nóng.",
+    "learned": false
+  },
+  {
+    "word": "寒い",
+    "phonetic": "さむい (samui)",
+    "meaning": "Lạnh (thời tiết)",
+    "example": "冬は寒いのでコートが必要です。",
+    "example_vi": "Mùa đông rất lạnh nên cần áo khoác.",
+    "learned": false
+  },
+  {
+    "word": "暖かい",
+    "phonetic": "あたたかい (atatakai)",
+    "meaning": "Ấm áp",
+    "example": "春の午後は暖かくて気持ちいいです。",
+    "example_vi": "Buổi chiều mùa xuân ấm áp và dễ chịu.",
+    "learned": false
+  },
+  {
+    "word": "涼しい",
+    "phonetic": "すずしい (suzushii)",
+    "meaning": "Mát mẻ",
+    "example": "山の上はとても涼しいです。",
+    "example_vi": "Trên đỉnh núi rất mát mẻ.",
+    "learned": false
+  },
+  {
+    "word": "季節",
+    "phonetic": "きせつ (kisetsu)",
+    "meaning": "Mùa",
+    "example": "日本には四つの季節があります。",
+    "example_vi": "Nhật Bản có bốn mùa.",
+    "learned": false
+  },
+  {
+    "word": "乗る",
+    "phonetic": "のる (noru)",
+    "meaning": "Lên xe, đi phương tiện",
+    "example": "九時の新幹線に乗ります。",
+    "example_vi": "Tôi sẽ lên chuyến Shinkansen lúc 9 giờ.",
+    "learned": false
+  },
+  {
+    "word": "降りる",
+    "phonetic": "おりる (oriru)",
+    "meaning": "Xuống xe, xuống tàu",
+    "example": "次の駅で降ります。",
+    "example_vi": "Tôi sẽ xuống ở ga tiếp theo.",
+    "learned": false
+  },
+  {
+    "word": "着く",
+    "phonetic": "つく (tsuku)",
+    "meaning": "Đến nơi",
+    "example": "ホテルには夕方六時に着きました。",
+    "example_vi": "Tôi đã đến khách sạn lúc 6 giờ chiều.",
+    "learned": false
+  },
+  {
+    "word": "待つ",
+    "phonetic": "まつ (matsu)",
+    "meaning": "Chờ đợi",
+    "example": "ここで少し待ってください。",
+    "example_vi": "Xin hãy đợi ở đây một lát.",
+    "learned": false
+  },
+  {
+    "word": "探す",
+    "phonetic": "さがす (sagasu)",
+    "meaning": "Tìm kiếm",
+    "example": "美味しいラーメン屋を探しています。",
+    "example_vi": "Tôi đang tìm một quán ramen ngon.",
+    "learned": false
+  },
+  {
+    "word": "見つける",
+    "phonetic": "みつける (mitsukeru)",
+    "meaning": "Tìm thấy",
+    "example": "駅の近くでいいカフェを見つけました。",
+    "example_vi": "Tôi đã tìm thấy một quán cà phê đẹp gần ga.",
+    "learned": false
+  },
+  {
+    "word": "借りる",
+    "phonetic": "かりる (kariru)",
+    "meaning": "Thuê, mượn",
+    "example": "空港でポケットワイファイを借りました。",
+    "example_vi": "Tôi đã thuê cục phát Wi-Fi bỏ túi ở sân bay.",
+    "learned": false
+  },
+  {
+    "word": "返す",
+    "phonetic": "かえす (kaesu)",
+    "meaning": "Trả lại",
+    "example": "帰る前に車を返します。",
+    "example_vi": "Tôi sẽ trả xe trước khi về.",
+    "learned": false
+  },
+  {
+    "word": "預ける",
+    "phonetic": "あずける (azukeru)",
+    "meaning": "Gửi giữ đồ",
+    "example": "コインロッカーに荷物を預けました。",
+    "example_vi": "Tôi đã gửi hành lý vào tủ khóa tự động.",
+    "learned": false
+  },
+  {
+    "word": "忘れる",
+    "phonetic": "わすれる (wasureru)",
+    "meaning": "Quên",
+    "example": "電車に傘を忘れてしまいました。",
+    "example_vi": "Tôi lỡ để quên ô trên tàu điện rồi.",
+    "learned": false
+  },
+  {
+    "word": "なくす",
+    "phonetic": "なくす (nakusu)",
+    "meaning": "Làm mất",
+    "example": "切符をなくしてしまいました。",
+    "example_vi": "Tôi làm mất vé tàu mất rồi.",
+    "learned": false
+  },
+  {
+    "word": "助ける",
+    "phonetic": "たすける (tasukeru)",
+    "meaning": "Giúp đỡ",
+    "example": "困ったときに駅員さんが助けてくれました。",
+    "example_vi": "Lúc gặp khó khăn nhân viên nhà ga đã giúp tôi.",
+    "learned": false
+  },
+  {
+    "word": "警察",
+    "phonetic": "けいさつ (keisatsu)",
+    "meaning": "Cảnh sát",
+    "example": "財布をなくしたので警察に行きました。",
+    "example_vi": "Vì bị mất ví nên tôi đã đến đồn cảnh sát.",
+    "learned": false
+  },
+  {
+    "word": "交番",
+    "phonetic": "こうばん (kōban)",
+    "meaning": "Đồn cảnh sát khu vực",
+    "example": "交番でホテルへの道を聞きました。",
+    "example_vi": "Tôi đã hỏi đường đến khách sạn ở đồn cảnh sát.",
+    "learned": false
+  },
+  {
+    "word": "病院",
+    "phonetic": "びょういん (byōin)",
+    "meaning": "Bệnh viện",
+    "example": "熱が出たので病院へ行きました。",
+    "example_vi": "Vì bị sốt nên tôi đã đến bệnh viện.",
+    "learned": false
+  },
+  {
+    "word": "救急車",
+    "phonetic": "きゅうきゅうしゃ (kyūkyūsha)",
+    "meaning": "Xe cứu thương",
+    "example": "急病の人がいるので救急車を呼びます。",
+    "example_vi": "Có người bị bệnh đột ngột nên tôi gọi xe cứu thương.",
+    "learned": false
+  },
+  {
+    "word": "大使館",
+    "phonetic": "たいしかん (taishikan)",
+    "meaning": "Đại sứ quán",
+    "example": "パスポートをなくしたら大使館へ連絡します。",
+    "example_vi": "Nếu mất hộ chiếu thì liên hệ đại sứ quán.",
+    "learned": false
+  },
+  {
+    "word": "トイレ",
+    "phonetic": "といれ (toire)",
+    "meaning": "Nhà vệ sinh",
+    "example": "すみません、トイレはどこですか。",
+    "example_vi": "Xin lỗi, nhà vệ sinh ở đâu vậy ạ?",
+    "learned": false
+  },
+  {
+    "word": "銀行",
+    "phonetic": "ぎんこう (ginkō)",
+    "meaning": "Ngân hàng",
+    "example": "銀行でお金を下ろしました。",
+    "example_vi": "Tôi đã rút tiền ở ngân hàng.",
+    "learned": false
+  },
+  {
+    "word": "郵便局",
+    "phonetic": "ゆうびんきょく (yūbinkyoku)",
+    "meaning": "Bưu điện",
+    "example": "郵便局から日本のはがきを送りました。",
+    "example_vi": "Tôi đã gửi bưu thiếp Nhật Bản từ bưu điện.",
+    "learned": false
+  },
+  {
+    "word": "電話",
+    "phonetic": "でんわ (denwa)",
+    "meaning": "Điện thoại",
+    "example": "ホテルに電話をして確認します。",
+    "example_vi": "Tôi gọi điện cho khách sạn để xác nhận.",
+    "learned": false
+  },
+  {
+    "word": "写真機",
+    "phonetic": "しゃしんき (shashinki)",
+    "meaning": "Máy chụp ảnh",
+    "example": "古い写真機で旅の思い出を残します。",
+    "example_vi": "Tôi lưu giữ kỷ niệm chuyến đi bằng máy ảnh cũ.",
+    "learned": false
+  },
+  {
+    "word": "予定",
+    "phonetic": "よてい (yotei)",
+    "meaning": "Lịch trình, dự định",
+    "example": "明日の旅行の予定を決めました。",
+    "example_vi": "Tôi đã quyết định lịch trình du lịch ngày mai.",
+    "learned": false
+  },
+  {
+    "word": "思い出",
+    "phonetic": "おもいで (omoide)",
+    "meaning": "Kỷ niệm",
+    "example": "日本旅行は一生の思い出です。",
+    "example_vi": "Chuyến du lịch Nhật Bản là kỷ niệm suốt đời.",
+    "learned": false
+  },
+  {
+    "word": "安全",
+    "phonetic": "あんぜん (anzen)",
+    "meaning": "An toàn",
+    "example": "安全で楽しい旅になりますように。",
+    "example_vi": "Chúc bạn có một chuyến đi an toàn và vui vẻ.",
     "learned": false
   }
 ]

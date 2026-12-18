@@ -1,0 +1,1602 @@
+[
+  {
+    "word": "University",
+    "phonetic": "/ˌjuː.nɪˈvɜː.sə.ti/",
+    "meaning": "Trường đại học",
+    "example": "Many students move to another city to attend university.",
+    "example_vi": "Nhiều sinh viên chuyển đến thành phố khác để theo học đại học.",
+    "learned": false
+  },
+  {
+    "word": "Campus",
+    "phonetic": "/ˈkæm.pəs/",
+    "meaning": "Khuôn viên trường đại học",
+    "example": "The science campus features modern laboratories and quiet libraries.",
+    "example_vi": "Khuôn viên khoa học có các phòng thí nghiệm hiện đại và thư viện yên tĩnh.",
+    "learned": false
+  },
+  {
+    "word": "Faculty",
+    "phonetic": "/ˈfæk.əl.ti/",
+    "meaning": "Khoa đại học; đội ngũ giảng viên",
+    "example": "The engineering faculty launched a new robotics degree this year.",
+    "example_vi": "Khoa kỹ thuật đã mở ngành robot mới trong năm nay.",
+    "learned": false
+  },
+  {
+    "word": "Department",
+    "phonetic": "/dɪˈpɑːt.mənt/",
+    "meaning": "Bộ môn, khoa chuyên ngành",
+    "example": "She works as a visiting lecturer in the history department.",
+    "example_vi": "Cô ấy làm giảng viên thỉnh giảng tại khoa lịch sử.",
+    "learned": false
+  },
+  {
+    "word": "Undergraduate",
+    "phonetic": "/ˌʌn.dəˈɡrædʒ.u.ət/",
+    "meaning": "Sinh viên bậc đại học",
+    "example": "Undergraduate students complete core courses during their first two years.",
+    "example_vi": "Sinh viên bậc đại học hoàn thành các môn nền tảng trong hai năm đầu.",
+    "learned": false
+  },
+  {
+    "word": "Postgraduate",
+    "phonetic": "/ˌpəʊstˈɡrædʒ.u.ət/",
+    "meaning": "Học viên sau đại học",
+    "example": "Postgraduate research demands independent critical thinking.",
+    "example_vi": "Nghiên cứu sau đại học đòi hỏi tư duy phản biện độc lập.",
+    "learned": false
+  },
+  {
+    "word": "Bachelor",
+    "phonetic": "/ˈbætʃ.əl.ər/",
+    "meaning": "Bằng cử nhân",
+    "example": "He earned a bachelor's degree in environmental economics.",
+    "example_vi": "Anh ấy nhận bằng cử nhân kinh tế môi trường.",
+    "learned": false
+  },
+  {
+    "word": "Master",
+    "phonetic": "/ˈmɑː.stər/",
+    "meaning": "Bằng thạc sĩ",
+    "example": "A master's program typically lasts one to two years.",
+    "example_vi": "Chương trình thạc sĩ thường kéo dài từ một đến hai năm.",
+    "learned": false
+  },
+  {
+    "word": "Doctorate",
+    "phonetic": "/ˈdɒk.tər.ət/",
+    "meaning": "Bằng tiến sĩ",
+    "example": "Completing a doctorate requires original academic research.",
+    "example_vi": "Hoàn thành bằng tiến sĩ đòi hỏi nghiên cứu học thuật nguyên bản.",
+    "learned": false
+  },
+  {
+    "word": "Diploma",
+    "phonetic": "/dɪˈpləʊ.mə/",
+    "meaning": "Chứng chỉ, bằng tốt nghiệp cao đẳng/nghề",
+    "example": "She completed a two-year diploma in graphic design.",
+    "example_vi": "Cô ấy hoàn thành chương trình cao đẳng hai năm ngành thiết kế đồ họa.",
+    "learned": false
+  },
+  {
+    "word": "Qualification",
+    "phonetic": "/ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/",
+    "meaning": "Bằng cấp, trình độ học vấn",
+    "example": "Higher qualifications often improve long-term career prospects.",
+    "example_vi": "Bằng cấp cao hơn thường cải thiện triển vọng nghề nghiệp lâu dài.",
+    "learned": false
+  },
+  {
+    "word": "Enrollment",
+    "phonetic": "/ɪnˈrəʊl.mənt/",
+    "meaning": "Sự ghi danh, tỷ lệ nhập học",
+    "example": "University enrollment rose sharply among international applicants.",
+    "example_vi": "Tỷ lệ nhập học đại học tăng mạnh trong nhóm ứng viên quốc tế.",
+    "learned": false
+  },
+  {
+    "word": "Admission",
+    "phonetic": "/ədˈmɪʃ.ən/",
+    "meaning": "Sự trúng tuyển, tuyển sinh",
+    "example": "Admission to medical school remains highly competitive.",
+    "example_vi": "Tuyển sinh vào trường y vẫn có mức độ cạnh tranh rất cao.",
+    "learned": false
+  },
+  {
+    "word": "Matriculate",
+    "phonetic": "/məˈtrɪk.jə.leɪt/",
+    "meaning": "Nhập học chính thức bậc đại học",
+    "example": "Over two thousand freshmen will matriculate this September.",
+    "example_vi": "Hơn hai nghìn tân sinh viên sẽ chính thức nhập học vào tháng Chín này.",
+    "learned": false
+  },
+  {
+    "word": "Tuition",
+    "phonetic": "/tjuːˈɪʃ.ən/",
+    "meaning": "Học phí",
+    "example": "Rising tuition fees create financial pressure for many families.",
+    "example_vi": "Học phí tăng cao tạo ra áp lực tài chính cho nhiều gia đình.",
+    "learned": false
+  },
+  {
+    "word": "Scholarship",
+    "phonetic": "/ˈskɒl.ə.ʃɪp/",
+    "meaning": "Học bổng",
+    "example": "Her outstanding grades earned a full tuition scholarship.",
+    "example_vi": "Điểm số xuất sắc đã mang lại cho cô ấy học bổng toàn phần.",
+    "learned": false
+  },
+  {
+    "word": "Fellowship",
+    "phonetic": "/ˈfel.əʊ.ʃɪp/",
+    "meaning": "Học bổng nghiên cứu sau đại học",
+    "example": "He won a research fellowship at a leading European institute.",
+    "example_vi": "Anh ấy giành được học bổng nghiên cứu tại một viện hàng đầu châu Âu.",
+    "learned": false
+  },
+  {
+    "word": "Bursary",
+    "phonetic": "/ˈbɜː.sər.i/",
+    "meaning": "Trợ cấp học tập theo hoàn cảnh",
+    "example": "Low-income students may apply for an annual study bursary.",
+    "example_vi": "Sinh viên có hoàn cảnh khó khăn có thể nộp đơn xin trợ cấp học tập hằng năm.",
+    "learned": false
+  },
+  {
+    "word": "Grant",
+    "phonetic": "/ɡrɑːnt/",
+    "meaning": "Khoản tài trợ nghiên cứu/học tập",
+    "example": "The university received a government grant for clean energy studies.",
+    "example_vi": "Trường đại học nhận khoản tài trợ của chính phủ cho nghiên cứu năng lượng sạch.",
+    "learned": false
+  },
+  {
+    "word": "Dormitory",
+    "phonetic": "/ˈdɔː.mɪ.tər.i/",
+    "meaning": "Ký túc xá sinh viên",
+    "example": "Living in a dormitory helps freshmen make friends quickly.",
+    "example_vi": "Sống ở ký túc xá giúp sinh viên năm nhất kết bạn nhanh chóng.",
+    "learned": false
+  },
+  {
+    "word": "Auditorium",
+    "phonetic": "/ˌɔː.dɪˈtɔː.ri.əm/",
+    "meaning": "Giảng đường lớn, hội trường",
+    "example": "The opening lecture took place in the main auditorium.",
+    "example_vi": "Bài giảng khai mạc diễn ra tại giảng đường lớn.",
+    "learned": false
+  },
+  {
+    "word": "Laboratory",
+    "phonetic": "/ləˈbɒr.ə.tər.i/",
+    "meaning": "Phòng thí nghiệm",
+    "example": "Chemistry students spend six hours a week in the laboratory.",
+    "example_vi": "Sinh viên hóa học dành sáu giờ mỗi tuần trong phòng thí nghiệm.",
+    "learned": false
+  },
+  {
+    "word": "Archive",
+    "phonetic": "/ˈɑː.kaɪv/",
+    "meaning": "Kho lưu trữ tài liệu học thuật",
+    "example": "Historians examined century-old letters in the university archive.",
+    "example_vi": "Các nhà sử học kiểm tra những bức thư trăm năm tuổi trong kho lưu trữ trường.",
+    "learned": false
+  },
+  {
+    "word": "Semester",
+    "phonetic": "/sɪˈmes.tər/",
+    "meaning": "Học kỳ (2 kỳ/năm)",
+    "example": "Each semester ends with two weeks of written examinations.",
+    "example_vi": "Mỗi học kỳ kết thúc bằng hai tuần thi viết.",
+    "learned": false
+  },
+  {
+    "word": "Trimester",
+    "phonetic": "/traɪˈmes.tər/",
+    "meaning": "Tam cá nguyệt (3 kỳ/năm)",
+    "example": "The business school follows a fast-paced trimester calendar.",
+    "example_vi": "Trường kinh doanh áp dụng lịch học ba kỳ tốc độ nhanh.",
+    "learned": false
+  },
+  {
+    "word": "Graduation",
+    "phonetic": "/ˌɡrædʒ.uˈeɪ.ʃən/",
+    "meaning": "Lễ tốt nghiệp",
+    "example": "Families gathered on the lawn to celebrate graduation day.",
+    "example_vi": "Các gia đình tụ họp trên bãi cỏ để chúc mừng ngày lễ tốt nghiệp.",
+    "learned": false
+  },
+  {
+    "word": "Alumnus",
+    "phonetic": "/əˈlʌm.nəs/",
+    "meaning": "Cựu sinh viên",
+    "example": "A distinguished alumnus funded the new engineering library.",
+    "example_vi": "Một cựu sinh viên tiêu biểu đã tài trợ thư viện kỹ thuật mới.",
+    "learned": false
+  },
+  {
+    "word": "Dean",
+    "phonetic": "/diːn/",
+    "meaning": "Trưởng khoa",
+    "example": "The dean congratulated students who made the honor roll.",
+    "example_vi": "Trưởng khoa chúc mừng những sinh viên đạt danh sách danh dự.",
+    "learned": false
+  },
+  {
+    "word": "Professor",
+    "phonetic": "/prəˈfes.ər/",
+    "meaning": "Giáo sư",
+    "example": "Professor Sato specializes in urban climate modeling.",
+    "example_vi": "Giáo sư Sato chuyên về mô hình khí hậu đô thị.",
+    "learned": false
+  },
+  {
+    "word": "Lecturer",
+    "phonetic": "/ˈlek.tʃər.ər/",
+    "meaning": "Giảng viên đại học",
+    "example": "Our economics lecturer uses real case studies in every class.",
+    "example_vi": "Giảng viên kinh tế của chúng tôi dùng các tình huống thực tế trong mỗi tiết học.",
+    "learned": false
+  },
+  {
+    "word": "Tutor",
+    "phonetic": "/ˈtjuː.tər/",
+    "meaning": "Gia sư, giảng viên hướng dẫn nhóm nhỏ",
+    "example": "Weekly meetings with a tutor helped clarify complex formulas.",
+    "example_vi": "Các buổi gặp hằng tuần với giảng viên hướng dẫn giúp làm rõ các công thức khó.",
+    "learned": false
+  },
+  {
+    "word": "Advisor",
+    "phonetic": "/ədˈvaɪ.zər/",
+    "meaning": "Cố vấn học tập",
+    "example": "Consult your academic advisor before dropping a required course.",
+    "example_vi": "Hãy trao đổi với cố vấn học tập trước khi hủy một môn bắt buộc.",
+    "learned": false
+  },
+  {
+    "word": "Chancellor",
+    "phonetic": "/ˈtʃɑːn.səl.ər/",
+    "meaning": "Hiệu trưởng / Viện trưởng đại học",
+    "example": "The chancellor delivered an inspiring speech to new graduates.",
+    "example_vi": "Hiệu trưởng đã có bài phát biểu truyền cảm hứng cho các tân cử nhân.",
+    "learned": false
+  },
+  {
+    "word": "Exchange",
+    "phonetic": "/ɪksˈtʃeɪndʒ/",
+    "meaning": "Chương trình trao đổi sinh viên",
+    "example": "A semester exchange abroad broadens cultural understanding.",
+    "example_vi": "Một học kỳ trao đổi nước ngoài mở rộng hiểu biết văn hóa.",
+    "learned": false
+  },
+  {
+    "word": "Extracurricular",
+    "phonetic": "/ˌek.strə.kəˈrɪk.jə.lər/",
+    "meaning": "Hoạt động ngoại khóa",
+    "example": "Extracurricular clubs help students develop teamwork skills.",
+    "example_vi": "Các câu lạc bộ ngoại khóa giúp học sinh phát triển kỹ năng làm việc nhóm.",
+    "learned": false
+  },
+  {
+    "word": "Curriculum",
+    "phonetic": "/kəˈrɪk.jə.ləm/",
+    "meaning": "Chương trình giảng dạy tổng thể",
+    "example": "Schools should update the national curriculum to include coding.",
+    "example_vi": "Các trường nên cập nhật chương trình giảng dạy quốc gia để thêm lập trình.",
+    "learned": false
+  },
+  {
+    "word": "Syllabus",
+    "phonetic": "/ˈsɪl.ə.bəs/",
+    "meaning": "Đề cương chi tiết môn học",
+    "example": "Read the course syllabus carefully for all assignment deadlines.",
+    "example_vi": "Hãy đọc kỹ đề cương môn học để nắm mọi hạn nộp bài tập.",
+    "learned": false
+  },
+  {
+    "word": "Pedagogy",
+    "phonetic": "/ˈped.ə.ɡɒdʒ.i/",
+    "meaning": "Phương pháp sư phạm",
+    "example": "Modern pedagogy favors active discussion over passive listening.",
+    "example_vi": "Phương pháp sư phạm hiện đại ưu tiên thảo luận chủ động hơn nghe thụ động.",
+    "learned": false
+  },
+  {
+    "word": "Instruction",
+    "phonetic": "/ɪnˈstrʌk.ʃən/",
+    "meaning": "Hoạt động giảng dạy, hướng dẫn",
+    "example": "Small class sizes allow more personalized instruction.",
+    "example_vi": "Quy mô lớp nhỏ cho phép giảng dạy cá nhân hóa hơn.",
+    "learned": false
+  },
+  {
+    "word": "Lecture",
+    "phonetic": "/ˈlek.tʃər/",
+    "meaning": "Bài giảng đại học",
+    "example": "Today's morning lecture explores renewable energy policies.",
+    "example_vi": "Bài giảng sáng nay khám phá các chính sách năng lượng tái tạo.",
+    "learned": false
+  },
+  {
+    "word": "Seminar",
+    "phonetic": "/ˈsem.ɪ.nɑːr/",
+    "meaning": "Lớp thảo luận chuyên đề",
+    "example": "Every student contributes actively during Friday seminars.",
+    "example_vi": "Mỗi sinh viên đều đóng góp tích cực trong các buổi thảo luận thứ Sáu.",
+    "learned": false
+  },
+  {
+    "word": "Tutorial",
+    "phonetic": "/tjuːˈtɔː.ri.əl/",
+    "meaning": "Buổi phụ đạo, hướng dẫn nhóm nhỏ",
+    "example": "Bring your draft essay to the afternoon tutorial.",
+    "example_vi": "Hãy mang bản nháp bài luận đến buổi hướng dẫn buổi chiều.",
+    "learned": false
+  },
+  {
+    "word": "Discipline",
+    "phonetic": "/ˈdɪs.ə.plɪn/",
+    "meaning": "Ngành học, lĩnh vực học thuật; kỷ luật",
+    "example": "Data science combines statistics with multiple academic disciplines.",
+    "example_vi": "Khoa học dữ liệu kết hợp thống kê với nhiều ngành học thuật.",
+    "learned": false
+  },
+  {
+    "word": "Interdisciplinary",
+    "phonetic": "/ˌɪn.təˈdɪs.ə.plɪ.nər.i/",
+    "meaning": "Liên ngành",
+    "example": "Climate challenges require interdisciplinary research teams.",
+    "example_vi": "Thách thức khí hậu đòi hỏi các nhóm nghiên cứu liên ngành.",
+    "learned": false
+  },
+  {
+    "word": "Compulsory",
+    "phonetic": "/kəmˈpʌl.sər.i/",
+    "meaning": "Bắt buộc (môn học, bậc học)",
+    "example": "Mathematics and language arts are compulsory in secondary school.",
+    "example_vi": "Toán học và ngữ văn là các môn bắt buộc ở bậc trung học.",
+    "learned": false
+  },
+  {
+    "word": "Elective",
+    "phonetic": "/ɪˈlek.tɪv/",
+    "meaning": "Môn học tự chọn",
+    "example": "She chose photography as her spring elective course.",
+    "example_vi": "Cô ấy chọn nhiếp ảnh làm môn tự chọn kỳ xuân.",
+    "learned": false
+  },
+  {
+    "word": "Core",
+    "phonetic": "/kɔːr/",
+    "meaning": "Cốt lõi, môn nền tảng bắt buộc",
+    "example": "All engineering freshmen take four core physics modules.",
+    "example_vi": "Tất cả sinh viên kỹ thuật năm nhất học bốn học phần vật lý cốt lõi.",
+    "learned": false
+  },
+  {
+    "word": "Module",
+    "phonetic": "/ˈmɒdʒ.uːl/",
+    "meaning": "Học phần",
+    "example": "Each online module ends with a short reflective quiz.",
+    "example_vi": "Mỗi học phần trực tuyến kết thúc bằng bài trắc nghiệm ngắn.",
+    "learned": false
+  },
+  {
+    "word": "Credit",
+    "phonetic": "/ˈkred.ɪt/",
+    "meaning": "Tín chỉ đại học",
+    "example": "Students need one hundred twenty credits to graduate.",
+    "example_vi": "Sinh viên cần một trăm hai mươi tín chỉ để tốt nghiệp.",
+    "learned": false
+  },
+  {
+    "word": "Prerequisite",
+    "phonetic": "/ˌpriːˈrek.wɪ.zɪt/",
+    "meaning": "Môn học tiên quyết",
+    "example": "Introductory calculus is a prerequisite for advanced mechanics.",
+    "example_vi": "Giải tích nhập môn là môn tiên quyết cho cơ học nâng cao.",
+    "learned": false
+  },
+  {
+    "word": "Vocational",
+    "phonetic": "/vəʊˈkeɪ.ʃən.əl/",
+    "meaning": "Đào tạo nghề, hướng nghiệp",
+    "example": "Vocational colleges train skilled technicians for local industry.",
+    "example_vi": "Các trường nghề đào tạo kỹ thuật viên lành nghề cho công nghiệp địa phương.",
+    "learned": false
+  },
+  {
+    "word": "Apprenticeship",
+    "phonetic": "/əˈpren.tɪs.ʃɪp/",
+    "meaning": "Chương trình học nghề thực tế",
+    "example": "An apprenticeship blends classroom study with paid workshop experience.",
+    "example_vi": "Chương trình học nghề kết hợp học lý thuyết với thực hành có lương.",
+    "learned": false
+  },
+  {
+    "word": "Theoretical",
+    "phonetic": "/ˌθɪəˈret.ɪ.kəl/",
+    "meaning": "Thuộc lý thuyết",
+    "example": "Courses should balance theoretical concepts with real projects.",
+    "example_vi": "Các khóa học nên cân bằng giữa khái niệm lý thuyết và dự án thực tế.",
+    "learned": false
+  },
+  {
+    "word": "Practical",
+    "phonetic": "/ˈpræk.tɪ.kəl/",
+    "meaning": "Thực hành, mang tính ứng dụng",
+    "example": "Internships give students valuable practical experience.",
+    "example_vi": "Kỳ thực tập mang lại cho sinh viên kinh nghiệm thực tế quý giá.",
+    "learned": false
+  },
+  {
+    "word": "Hands-on",
+    "phonetic": "/ˌhændzˈɒn/",
+    "meaning": "Thực hành trực tiếp",
+    "example": "Hands-on science experiments spark curiosity in young learners.",
+    "example_vi": "Các thí nghiệm khoa học trực tiếp khơi dậy sự tò mò ở học sinh nhỏ.",
+    "learned": false
+  },
+  {
+    "word": "Interactive",
+    "phonetic": "/ˌɪn.təˈræk.tɪv/",
+    "meaning": "Có tính tương tác cao",
+    "example": "Interactive simulations help visualize complex biological processes.",
+    "example_vi": "Mô phỏng tương tác giúp hình dung các quá trình sinh học phức tạp.",
+    "learned": false
+  },
+  {
+    "word": "Rote learning",
+    "phonetic": "/ˈrəʊt ˌlɜː.nɪŋ/",
+    "meaning": "Học vẹt, học thuộc lòng máy móc",
+    "example": "Critics argue that rote learning fails to build problem-solving skills.",
+    "example_vi": "Giới phê bình cho rằng học vẹt không xây dựng được kỹ năng giải quyết vấn đề.",
+    "learned": false
+  },
+  {
+    "word": "Literacy",
+    "phonetic": "/ˈlɪt.ər.ə.si/",
+    "meaning": "Khả năng đọc viết, hiểu biết nền tảng",
+    "example": "Early reading programs dramatically improve childhood literacy.",
+    "example_vi": "Các chương trình đọc sớm cải thiện vượt bậc khả năng đọc viết của trẻ.",
+    "learned": false
+  },
+  {
+    "word": "Numeracy",
+    "phonetic": "/ˈnjuː.mə.rə.si/",
+    "meaning": "Khả năng tính toán cơ bản",
+    "example": "Strong numeracy helps citizens manage personal finances wisely.",
+    "example_vi": "Năng lực tính toán tốt giúp công dân quản lý tài chính cá nhân khôn ngoan.",
+    "learned": false
+  },
+  {
+    "word": "Fluency",
+    "phonetic": "/ˈfluː.ən.si/",
+    "meaning": "Sự lưu loát (ngôn ngữ)",
+    "example": "Daily conversation practice accelerates language fluency.",
+    "example_vi": "Luyện hội thoại hằng ngày đẩy nhanh sự lưu loát ngoại ngữ.",
+    "learned": false
+  },
+  {
+    "word": "Immersion",
+    "phonetic": "/ɪˈmɜː.ʃən/",
+    "meaning": "Phương pháp học đắm mình trong ngôn ngữ",
+    "example": "Bilingual immersion classrooms help children acquire a second language naturally.",
+    "example_vi": "Lớp học hòa mình song ngữ giúp trẻ tiếp thu ngôn ngữ thứ hai tự nhiên.",
+    "learned": false
+  },
+  {
+    "word": "Bilingual",
+    "phonetic": "/baɪˈlɪŋ.ɡwəl/",
+    "meaning": "Song ngữ",
+    "example": "Bilingual education supports both cognitive flexibility and cultural awareness.",
+    "example_vi": "Giáo dục song ngữ hỗ trợ cả sự linh hoạt tư duy lẫn nhận thức văn hóa.",
+    "learned": false
+  },
+  {
+    "word": "Multilingual",
+    "phonetic": "/ˌmʌl.tiˈlɪŋ.ɡwəl/",
+    "meaning": "Đa ngôn ngữ",
+    "example": "Multilingual graduates have an edge in global diplomacy.",
+    "example_vi": "Sinh viên tốt nghiệp đa ngôn ngữ có lợi thế trong ngoại giao toàn cầu.",
+    "learned": false
+  },
+  {
+    "word": "Mentor",
+    "phonetic": "/ˈmen.tər/",
+    "meaning": "Người hướng dẫn học thuật/nghề nghiệp",
+    "example": "A supportive mentor guided her through her first publication.",
+    "example_vi": "Một người cố vấn tận tâm đã hướng dẫn cô ấy qua bài báo đầu tiên.",
+    "learned": false
+  },
+  {
+    "word": "Supervise",
+    "phonetic": "/ˈsuː.pə.vaɪz/",
+    "meaning": "Hướng dẫn luận văn/nghiên cứu",
+    "example": "Dr. Patel will supervise four master's theses this year.",
+    "example_vi": "Tiến sĩ Patel sẽ hướng dẫn bốn luận văn thạc sĩ năm nay.",
+    "learned": false
+  },
+  {
+    "word": "Facilitate",
+    "phonetic": "/fəˈsɪl.ɪ.teɪt/",
+    "meaning": "Tạo điều kiện, dẫn dắt thảo luận",
+    "example": "Teachers facilitate group debates rather than giving every answer.",
+    "example_vi": "Giáo viên dẫn dắt thảo luận nhóm thay vì đưa sẵn mọi đáp án.",
+    "learned": false
+  },
+  {
+    "word": "Stimulate",
+    "phonetic": "/ˈstɪm.jə.leɪt/",
+    "meaning": "Kích thích tư duy, khơi gợi hứng thú",
+    "example": "Open-ended questions stimulate deeper classroom discussion.",
+    "example_vi": "Câu hỏi mở kích thích thảo luận sâu sắc hơn trong lớp.",
+    "learned": false
+  },
+  {
+    "word": "Cultivate",
+    "phonetic": "/ˈkʌl.tɪ.veɪt/",
+    "meaning": "Nuôi dưỡng, rèn luyện (kỹ năng/thói quen)",
+    "example": "Primary schools should cultivate curiosity and empathy.",
+    "example_vi": "Trường tiểu học nên nuôi dưỡng sự tò mò và lòng thấu cảm.",
+    "learned": false
+  },
+  {
+    "word": "Foster",
+    "phonetic": "/ˈfɒs.tər/",
+    "meaning": "Thúc đẩy, bồi dưỡng",
+    "example": "Group projects foster collaboration and mutual respect.",
+    "example_vi": "Dự án nhóm thúc đẩy sự hợp tác và tôn trọng lẫn nhau.",
+    "learned": false
+  },
+  {
+    "word": "Instill",
+    "phonetic": "/ɪnˈstɪl/",
+    "meaning": "Truyền đạt, thấm nhuần (giá trị)",
+    "example": "Good educators instill a lifelong love of reading.",
+    "example_vi": "Nhà giáo giỏi truyền cảm hứng yêu thích đọc sách suốt đời.",
+    "learned": false
+  },
+  {
+    "word": "Research",
+    "phonetic": "/rɪˈsɜːtʃ/",
+    "meaning": "Nghiên cứu khoa học",
+    "example": "Long-term research shows that sleep strongly affects memory.",
+    "example_vi": "Nghiên cứu dài hạn cho thấy giấc ngủ ảnh hưởng mạnh đến trí nhớ.",
+    "learned": false
+  },
+  {
+    "word": "Hypothesis",
+    "phonetic": "/haɪˈpɒθ.ə.sɪs/",
+    "meaning": "Giả thuyết nghiên cứu",
+    "example": "The scientists designed three trials to test their hypothesis.",
+    "example_vi": "Các nhà khoa học thiết kế ba thử nghiệm để kiểm chứng giả thuyết.",
+    "learned": false
+  },
+  {
+    "word": "Theory",
+    "phonetic": "/ˈθɪə.ri/",
+    "meaning": "Học thuyết, lý thuyết",
+    "example": "New fossil discoveries challenged the prevailing evolutionary theory.",
+    "example_vi": "Những phát hiện hóa thạch mới đã thách thức học thuyết tiến hóa hiện hành.",
+    "learned": false
+  },
+  {
+    "word": "Methodology",
+    "phonetic": "/ˌmeθ.əˈdɒl.ə.dʒi/",
+    "meaning": "Phương pháp luận nghiên cứu",
+    "example": "Chapter three explains our data collection methodology in detail.",
+    "example_vi": "Chương ba giải thích chi tiết phương pháp thu thập dữ liệu của chúng tôi.",
+    "learned": false
+  },
+  {
+    "word": "Empirical",
+    "phonetic": "/ɪmˈpɪr.ɪ.kəl/",
+    "meaning": "Dựa trên thực nghiệm, bằng chứng thực tế",
+    "example": "Their argument is backed by strong empirical evidence.",
+    "example_vi": "Lập luận của họ được củng cố bởi bằng chứng thực nghiệm vững chắc.",
+    "learned": false
+  },
+  {
+    "word": "Qualitative",
+    "phonetic": "/ˈkwɒl.ɪ.tə.tɪv/",
+    "meaning": "Định tính (phỏng vấn, quan sát)",
+    "example": "Qualitative interviews revealed how teachers view new textbooks.",
+    "example_vi": "Các cuộc phỏng vấn định tính cho thấy cách giáo viên nhìn nhận sách giáo khoa mới.",
+    "learned": false
+  },
+  {
+    "word": "Quantitative",
+    "phonetic": "/ˈkwɒn.tɪ.tə.tɪv/",
+    "meaning": "Định lượng (số liệu, thống kê)",
+    "example": "Quantitative surveys measured test scores across fifty schools.",
+    "example_vi": "Khảo sát định lượng đo lường điểm kiểm tra trên năm mươi trường học.",
+    "learned": false
+  },
+  {
+    "word": "Variable",
+    "phonetic": "/ˈveə.ri.ə.bəl/",
+    "meaning": "Biến số trong thí nghiệm",
+    "example": "Researchers controlled every external variable during the experiment.",
+    "example_vi": "Các nhà nghiên cứu kiểm soát mọi biến số bên ngoài trong thí nghiệm.",
+    "learned": false
+  },
+  {
+    "word": "Correlation",
+    "phonetic": "/ˌkɒr.əˈleɪ.ʃən/",
+    "meaning": "Mối tương quan",
+    "example": "The study found a clear correlation between attendance and grades.",
+    "example_vi": "Nghiên cứu tìm thấy mối tương quan rõ rệt giữa chuyên cần và điểm số.",
+    "learned": false
+  },
+  {
+    "word": "Causation",
+    "phonetic": "/kɔːˈzeɪ.ʃən/",
+    "meaning": "Quan hệ nhân quả",
+    "example": "Statistics students learn that correlation does not prove causation.",
+    "example_vi": "Sinh viên thống kê học rằng tương quan không chứng minh quan hệ nhân quả.",
+    "learned": false
+  },
+  {
+    "word": "Validity",
+    "phonetic": "/vəˈlɪd.ə.ti/",
+    "meaning": "Tính hợp lệ, độ chính xác khoa học",
+    "example": "Peer reviewers carefully check the validity of all findings.",
+    "example_vi": "Người phản biện kiểm tra kỹ tính hợp lệ của mọi kết quả nghiên cứu.",
+    "learned": false
+  },
+  {
+    "word": "Reliability",
+    "phonetic": "/rɪˌlaɪ.əˈbɪl.ə.ti/",
+    "meaning": "Độ tin cậy (khả năng lặp lại kết quả)",
+    "example": "Repeated trials confirmed the reliability of the measurement tool.",
+    "example_vi": "Các thử nghiệm lặp lại xác nhận độ tin cậy của công cụ đo.",
+    "learned": false
+  },
+  {
+    "word": "Sample",
+    "phonetic": "/ˈsæm.pəl/",
+    "meaning": "Mẫu khảo sát nghiên cứu",
+    "example": "A larger sample size reduces statistical error.",
+    "example_vi": "Kích thước mẫu lớn hơn giúp giảm sai số thống kê.",
+    "learned": false
+  },
+  {
+    "word": "Bias",
+    "phonetic": "/ˈbaɪ.əs/",
+    "meaning": "Thiên kiến, sai lệch chủ quan",
+    "example": "Anonymous grading helps remove unconscious bias.",
+    "example_vi": "Chấm điểm ẩn danh giúp loại bỏ thiên kiến vô thức.",
+    "learned": false
+  },
+  {
+    "word": "Objective",
+    "phonetic": "/əbˈdʒek.tɪv/",
+    "meaning": "Khách quan; mục tiêu nghiên cứu",
+    "example": "Academic reports must remain strictly objective and evidence-based.",
+    "example_vi": "Báo cáo học thuật phải giữ tính khách quan tuyệt đối và dựa trên bằng chứng.",
+    "learned": false
+  },
+  {
+    "word": "Subjective",
+    "phonetic": "/səbˈdʒek.tɪv/",
+    "meaning": "Chủ quan",
+    "example": "Art appreciation often involves subjective personal judgment.",
+    "example_vi": "Cảm thụ nghệ thuật thường mang đánh giá cá nhân chủ quan.",
+    "learned": false
+  },
+  {
+    "word": "Evidence",
+    "phonetic": "/ˈev.ɪ.dəns/",
+    "meaning": "Bằng chứng, dẫn chứng",
+    "example": "Support every paragraph with credible academic evidence.",
+    "example_vi": "Hãy hỗ trợ mỗi đoạn văn bằng dẫn chứng học thuật đáng tin cậy.",
+    "learned": false
+  },
+  {
+    "word": "Data",
+    "phonetic": "/ˈdeɪ.tə/",
+    "meaning": "Dữ liệu nghiên cứu",
+    "example": "The team analyzed ten years of demographic data.",
+    "example_vi": "Nhóm đã phân tích mười năm dữ liệu nhân khẩu học.",
+    "learned": false
+  },
+  {
+    "word": "Statistic",
+    "phonetic": "/stəˈtɪs.tɪk/",
+    "meaning": "Số liệu thống kê",
+    "example": "Official statistics show steady growth in female STEM graduates.",
+    "example_vi": "Thống kê chính thức cho thấy mức tăng ổn định ở nữ cử nhân ngành STEM.",
+    "learned": false
+  },
+  {
+    "word": "Finding",
+    "phonetic": "/ˈfaɪn.dɪŋ/",
+    "meaning": "Phát hiện, kết quả nghiên cứu",
+    "example": "The lab published its latest findings in an international journal.",
+    "example_vi": "Phòng thí nghiệm công bố các phát hiện mới nhất trên tạp chí quốc tế.",
+    "learned": false
+  },
+  {
+    "word": "Conclusion",
+    "phonetic": "/kənˈkluː.ʒən/",
+    "meaning": "Kết luận",
+    "example": "Their conclusion aligns with earlier studies from Canada.",
+    "example_vi": "Kết luận của họ phù hợp với các nghiên cứu trước đó từ Canada.",
+    "learned": false
+  },
+  {
+    "word": "Thesis",
+    "phonetic": "/ˈθiː.sɪs/",
+    "meaning": "Luận văn; luận điểm chính",
+    "example": "State your central thesis clearly in the introduction.",
+    "example_vi": "Hãy nêu rõ luận điểm chính của bạn ngay phần mở bài.",
+    "learned": false
+  },
+  {
+    "word": "Dissertation",
+    "phonetic": "/ˌdɪs.əˈteɪ.ʃən/",
+    "meaning": "Luận án tiến sĩ / thạc sĩ",
+    "example": "She spent two years researching and writing her dissertation.",
+    "example_vi": "Cô ấy dành hai năm nghiên cứu và viết luận án.",
+    "learned": false
+  },
+  {
+    "word": "Journal",
+    "phonetic": "/ˈdʒɜː.nəl/",
+    "meaning": "Tạp chí khoa học chuyên ngành",
+    "example": "Getting published in a top journal boosts an academic career.",
+    "example_vi": "Được đăng bài trên tạp chí hàng đầu thúc đẩy sự nghiệp học thuật.",
+    "learned": false
+  },
+  {
+    "word": "Peer review",
+    "phonetic": "/ˌpɪə rɪˈvjuː/",
+    "meaning": "Quy trình phản biện khoa học đồng cấp",
+    "example": "Peer review ensures that published studies meet high standards.",
+    "example_vi": "Phản biện đồng cấp đảm bảo các nghiên cứu công bố đạt tiêu chuẩn cao.",
+    "learned": false
+  },
+  {
+    "word": "Citation",
+    "phonetic": "/saɪˈteɪ.ʃən/",
+    "meaning": "Trích dẫn nguồn tài liệu",
+    "example": "Every borrowed statistic requires an accurate citation.",
+    "example_vi": "Mọi số liệu trích dẫn đều cần ghi nguồn chính xác.",
+    "learned": false
+  },
+  {
+    "word": "Bibliography",
+    "phonetic": "/ˌbɪb.liˈɒɡ.rə.fi/",
+    "meaning": "Danh mục tài liệu tham khảo",
+    "example": "List all consulted books alphabetically in your bibliography.",
+    "example_vi": "Liệt kê mọi sách tham khảo theo thứ tự bảng chữ cái trong mục tài liệu.",
+    "learned": false
+  },
+  {
+    "word": "Plagiarism",
+    "phonetic": "/ˈpleɪ.dʒər.ɪ.zəm/",
+    "meaning": "Hành vi đạo văn",
+    "example": "Universities enforce strict penalties against plagiarism.",
+    "example_vi": "Các trường đại học áp dụng hình phạt nghiêm khắc với hành vi đạo văn.",
+    "learned": false
+  },
+  {
+    "word": "Paraphrase",
+    "phonetic": "/ˈpær.ə.freɪz/",
+    "meaning": "Diễn đạt lại bằng từ ngữ của mình",
+    "example": "Always paraphrase source ideas instead of copying sentences verbatim.",
+    "example_vi": "Luôn diễn đạt lại ý tưởng nguồn thay vì sao chép nguyên văn.",
+    "learned": false
+  },
+  {
+    "word": "Abstract",
+    "phonetic": "/ˈæb.strækt/",
+    "meaning": "Tóm tắt bài báo khoa học",
+    "example": "Read the abstract first to decide if the paper fits your topic.",
+    "example_vi": "Đọc phần tóm tắt trước để xem bài báo có phù hợp chủ đề không.",
+    "learned": false
+  },
+  {
+    "word": "Literature",
+    "phonetic": "/ˈlɪt.ər.ə.tʃər/",
+    "meaning": "Tổng quan tài liệu nghiên cứu",
+    "example": "A literature review summarizes what scholars already know.",
+    "example_vi": "Tổng quan tài liệu tóm lược những gì các học giả đã biết.",
+    "learned": false
+  },
+  {
+    "word": "Framework",
+    "phonetic": "/ˈfreɪm.wɜːk/",
+    "meaning": "Khung lý thuyết / khuôn khổ phân tích",
+    "example": "The authors proposed a clear framework for evaluating school quality.",
+    "example_vi": "Các tác giả đề xuất một khung phân tích rõ ràng để đánh giá chất lượng trường học.",
+    "learned": false
+  },
+  {
+    "word": "Concept",
+    "phonetic": "/ˈkɒn.sept/",
+    "meaning": "Khái niệm học thuật",
+    "example": "Visual diagrams make abstract physics concepts easier to grasp.",
+    "example_vi": "Sơ đồ trực quan giúp các khái niệm vật lý trừu tượng dễ nắm bắt hơn.",
+    "learned": false
+  },
+  {
+    "word": "Principle",
+    "phonetic": "/ˈprɪn.sə.pəl/",
+    "meaning": "Nguyên lý, nguyên tắc cơ bản",
+    "example": "First-year courses cover the fundamental principles of microeconomics.",
+    "example_vi": "Các môn năm nhất bao quát những nguyên lý cơ bản của kinh tế vi mô.",
+    "learned": false
+  },
+  {
+    "word": "Phenomenon",
+    "phonetic": "/fəˈnɒm.ɪ.nən/",
+    "meaning": "Hiện tượng (tự nhiên, xã hội)",
+    "example": "Sociologists studied the phenomenon of remote schooling.",
+    "example_vi": "Các nhà xã hội học nghiên cứu hiện tượng học từ xa.",
+    "learned": false
+  },
+  {
+    "word": "Analyze",
+    "phonetic": "/ˈæn.əl.aɪz/",
+    "meaning": "Phân tích chuyên sâu",
+    "example": "Students must analyze both sides of the policy debate.",
+    "example_vi": "Sinh viên phải phân tích cả hai mặt của cuộc tranh luận chính sách.",
+    "learned": false
+  },
+  {
+    "word": "Synthesize",
+    "phonetic": "/ˈsɪn.θə.saɪz/",
+    "meaning": "Tổng hợp từ nhiều nguồn",
+    "example": "Strong essays synthesize arguments from several credible studies.",
+    "example_vi": "Bài luận tốt tổng hợp lập luận từ nhiều nghiên cứu đáng tin cậy.",
+    "learned": false
+  },
+  {
+    "word": "Critique",
+    "phonetic": "/krɪˈtiːk/",
+    "meaning": "Phê bình học thuật, đánh giá phản biện",
+    "example": "Write a balanced critique of the article's main assumptions.",
+    "example_vi": "Hãy viết bài nhận xét phản biện cân bằng về các giả định chính của bài báo.",
+    "learned": false
+  },
+  {
+    "word": "Interpret",
+    "phonetic": "/ɪnˈtɜː.prɪt/",
+    "meaning": "Diễn giải, lý giải số liệu",
+    "example": "Learners should practice how to interpret complex charts.",
+    "example_vi": "Người học nên luyện cách diễn giải các biểu đồ phức tạp.",
+    "learned": false
+  },
+  {
+    "word": "Verify",
+    "phonetic": "/ˈver.ɪ.faɪ/",
+    "meaning": "Kiểm chứng, xác thực",
+    "example": "Always verify online facts using primary academic sources.",
+    "example_vi": "Luôn kiểm chứng thông tin mạng bằng các nguồn học thuật gốc.",
+    "learned": false
+  },
+  {
+    "word": "Assessment",
+    "phonetic": "/əˈses.mənt/",
+    "meaning": "Đánh giá học tập",
+    "example": "Continuous assessment reduces the pressure of a single final exam.",
+    "example_vi": "Đánh giá liên tục giúp giảm áp lực của một kỳ thi cuối duy nhất.",
+    "learned": false
+  },
+  {
+    "word": "Evaluation",
+    "phonetic": "/ɪˌvæl.juˈeɪ.ʃən/",
+    "meaning": "Sự đánh giá chất lượng",
+    "example": "End-of-term student evaluations help instructors refine their courses.",
+    "example_vi": "Đánh giá cuối kỳ của sinh viên giúp giảng viên cải thiện môn học.",
+    "learned": false
+  },
+  {
+    "word": "Examination",
+    "phonetic": "/ɪɡˌzæm.ɪˈneɪ.ʃən/",
+    "meaning": "Kỳ thi chính thức",
+    "example": "Silence must be maintained throughout the written examination.",
+    "example_vi": "Phải giữ im lặng trong suốt kỳ thi viết.",
+    "learned": false
+  },
+  {
+    "word": "Standardized",
+    "phonetic": "/ˈstæn.də.daɪzd/",
+    "meaning": "Được chuẩn hóa (bài thi chuẩn hóa)",
+    "example": "Standardized tests allow colleges to compare applicants fairly.",
+    "example_vi": "Các bài thi chuẩn hóa cho phép đại học so sánh ứng viên công bằng.",
+    "learned": false
+  },
+  {
+    "word": "Assignment",
+    "phonetic": "/əˈsaɪn.mənt/",
+    "meaning": "Bài tập được giao",
+    "example": "Submit your group assignment electronically before midnight.",
+    "example_vi": "Nộp bài tập nhóm trực tuyến trước nửa đêm.",
+    "learned": false
+  },
+  {
+    "word": "Coursework",
+    "phonetic": "/ˈkɔːs.wɜːk/",
+    "meaning": "Bài tập quá trình trong học kỳ",
+    "example": "Coursework accounts for forty percent of the final grade.",
+    "example_vi": "Bài tập quá trình chiếm bốn mươi phần trăm điểm tổng kết.",
+    "learned": false
+  },
+  {
+    "word": "Grade",
+    "phonetic": "/ɡreɪd/",
+    "meaning": "Điểm số, xếp loại học tập",
+    "example": "Consistent revision helped raise her final grade.",
+    "example_vi": "Ôn tập đều đặn giúp nâng cao điểm tổng kết của cô ấy.",
+    "learned": false
+  },
+  {
+    "word": "Score",
+    "phonetic": "/skɔːr/",
+    "meaning": "Số điểm đạt được",
+    "example": "Applicants need a minimum IELTS score of 6.5.",
+    "example_vi": "Ứng viên cần điểm IELTS tối thiểu là 6.5.",
+    "learned": false
+  },
+  {
+    "word": "Criterion",
+    "phonetic": "/kraɪˈtɪə.ri.ən/",
+    "meaning": "Tiêu chí chấm điểm / đánh giá",
+    "example": "Originality is a key criterion for top essay marks.",
+    "example_vi": "Tính sáng tạo là tiêu chí quan trọng để đạt điểm luận cao.",
+    "learned": false
+  },
+  {
+    "word": "Rubric",
+    "phonetic": "/ˈruː.brɪk/",
+    "meaning": "Thang tiêu chí chấm bài",
+    "example": "Review the grading rubric before drafting your presentation.",
+    "example_vi": "Xem kỹ thang chấm điểm trước khi soạn bài thuyết trình.",
+    "learned": false
+  },
+  {
+    "word": "Benchmark",
+    "phonetic": "/ˈbentʃ.mɑːk/",
+    "meaning": "Chuẩn đối chiếu năng lực",
+    "example": "International reading tests provide a useful global benchmark.",
+    "example_vi": "Các bài kiểm tra đọc quốc tế cung cấp chuẩn đối chiếu toàn cầu hữu ích.",
+    "learned": false
+  },
+  {
+    "word": "Proficiency",
+    "phonetic": "/prəˈfɪʃ.ən.si/",
+    "meaning": "Trình độ thành thạo",
+    "example": "Many universities verify English proficiency before admission.",
+    "example_vi": "Nhiều đại học kiểm tra trình độ tiếng Anh trước khi tuyển sinh.",
+    "learned": false
+  },
+  {
+    "word": "Competence",
+    "phonetic": "/ˈkɒm.pɪ.təns/",
+    "meaning": "Năng lực đạt chuẩn",
+    "example": "Clinical exams test medical students' practical competence.",
+    "example_vi": "Kỳ thi lâm sàng kiểm tra năng lực thực hành của sinh viên y.",
+    "learned": false
+  },
+  {
+    "word": "Mastery",
+    "phonetic": "/ˈmɑː.stər.i/",
+    "meaning": "Sự thông thạo bậc cao",
+    "example": "True mastery of a subject comes from teaching it to others.",
+    "example_vi": "Sự thông thạo thực sự một môn học đến từ việc giảng lại cho người khác.",
+    "learned": false
+  },
+  {
+    "word": "Achievement",
+    "phonetic": "/əˈtʃiːv.mənt/",
+    "meaning": "Thành tích học tập",
+    "example": "Parental encouragement strongly supports academic achievement.",
+    "example_vi": "Sự động viên của cha mẹ hỗ trợ mạnh mẽ thành tích học tập.",
+    "learned": false
+  },
+  {
+    "word": "Attainment",
+    "phonetic": "/əˈteɪn.mənt/",
+    "meaning": "Trình độ học vấn đạt được",
+    "example": "Higher educational attainment often correlates with stable income.",
+    "example_vi": "Trình độ học vấn cao hơn thường tương quan với thu nhập ổn định.",
+    "learned": false
+  },
+  {
+    "word": "Merit",
+    "phonetic": "/ˈmer.ɪt/",
+    "meaning": "Thành tích xuất sắc, năng lực thực chất",
+    "example": "Scholarships are awarded strictly on academic merit.",
+    "example_vi": "Học bổng được trao hoàn toàn dựa trên thành tích học tập.",
+    "learned": false
+  },
+  {
+    "word": "Distinction",
+    "phonetic": "/dɪˈstɪŋk.ʃən/",
+    "meaning": "Loại xuất sắc (tốt nghiệp)",
+    "example": "He graduated with distinction in mechanical engineering.",
+    "example_vi": "Anh ấy tốt nghiệp loại xuất sắc ngành kỹ thuật cơ khí.",
+    "learned": false
+  },
+  {
+    "word": "Plunge",
+    "phonetic": "/plʌndʒ/",
+    "meaning": "Giảm mạnh (điểm số/tỷ lệ)",
+    "example": "Attendance tends to plunge during severe winter storms.",
+    "example_vi": "Tỷ lệ đi học thường giảm mạnh trong các trận bão tuyết lớn.",
+    "learned": false
+  },
+  {
+    "word": "Revise",
+    "phonetic": "/rɪˈvaɪz/",
+    "meaning": "Ôn tập; chỉnh sửa bài viết",
+    "example": "Start to revise lecture notes at least two weeks before exams.",
+    "example_vi": "Hãy bắt đầu ôn lại ghi chú bài giảng ít nhất hai tuần trước kỳ thi.",
+    "learned": false
+  },
+  {
+    "word": "Memorize",
+    "phonetic": "/ˈmem.ə.raɪz/",
+    "meaning": "Ghi nhớ, học thuộc",
+    "example": "Flashcards make it easier to memorize academic vocabulary.",
+    "example_vi": "Thẻ ghi nhớ giúp việc học thuộc từ vựng học thuật dễ dàng hơn.",
+    "learned": false
+  },
+  {
+    "word": "Comprehension",
+    "phonetic": "/ˌkɒm.prɪˈhen.ʃən/",
+    "meaning": "Khả năng đọc/nghe hiểu",
+    "example": "Summarizing paragraphs in your own words deepens comprehension.",
+    "example_vi": "Tóm tắt đoạn văn bằng lời mình giúp hiểu sâu hơn.",
+    "learned": false
+  },
+  {
+    "word": "Retention",
+    "phonetic": "/rɪˈten.ʃən/",
+    "meaning": "Khả năng lưu giữ kiến thức lâu dài",
+    "example": "Spaced repetition dramatically improves long-term memory retention.",
+    "example_vi": "Lặp lại ngắt quãng cải thiện vượt bậc khả năng ghi nhớ dài hạn.",
+    "learned": false
+  },
+  {
+    "word": "Concentration",
+    "phonetic": "/ˌkɒn.sənˈtreɪ.ʃən/",
+    "meaning": "Sự tập trung học tập",
+    "example": "Turning off phone alerts protects deep concentration.",
+    "example_vi": "Tắt thông báo điện thoại bảo vệ sự tập trung sâu.",
+    "learned": false
+  },
+  {
+    "word": "Procrastination",
+    "phonetic": "/prəˌkræs.tɪˈneɪ.ʃən/",
+    "meaning": "Sự trì hoãn (học/làm bài)",
+    "example": "Breaking large essays into small steps helps overcome procrastination.",
+    "example_vi": "Chia bài luận lớn thành các bước nhỏ giúp vượt qua sự trì hoãn.",
+    "learned": false
+  },
+  {
+    "word": "Perseverance",
+    "phonetic": "/ˌpɜː.sɪˈvɪə.rəns/",
+    "meaning": "Sự kiên trì bền bỉ",
+    "example": "Learning a foreign language rewards daily perseverance.",
+    "example_vi": "Học ngoại ngữ đền đáp sự kiên trì mỗi ngày.",
+    "learned": false
+  },
+  {
+    "word": "Diligent",
+    "phonetic": "/ˈdɪl.ɪ.dʒənt/",
+    "meaning": "Chăm chỉ, cần cù",
+    "example": "Diligent preparation builds calm confidence on exam day.",
+    "example_vi": "Sự chuẩn bị chăm chỉ tạo nên sự tự tin bình tĩnh vào ngày thi.",
+    "learned": false
+  },
+  {
+    "word": "Motivation",
+    "phonetic": "/ˌməʊ.tɪˈveɪ.ʃən/",
+    "meaning": "Động lực học tập",
+    "example": "Clear personal goals keep student motivation strong.",
+    "example_vi": "Mục tiêu cá nhân rõ ràng giữ động lực học tập bền vững.",
+    "learned": false
+  },
+  {
+    "word": "Intrinsic",
+    "phonetic": "/ɪnˈtrɪn.zɪk/",
+    "meaning": "Nội tại (động lực từ bên trong)",
+    "example": "Intrinsic curiosity drives deeper learning than grades alone.",
+    "example_vi": "Sự tò mò nội tại thúc đẩy việc học sâu hơn chỉ riêng điểm số.",
+    "learned": false
+  },
+  {
+    "word": "Extrinsic",
+    "phonetic": "/ekˈstrɪn.zɪk/",
+    "meaning": "Từ bên ngoài (phần thưởng, điểm số)",
+    "example": "Prizes offer extrinsic motivation but may fade over time.",
+    "example_vi": "Phần thưởng tạo động lực bên ngoài nhưng có thể giảm dần theo thời gian.",
+    "learned": false
+  },
+  {
+    "word": "Feedback",
+    "phonetic": "/ˈfiːd.bæk/",
+    "meaning": "Nhận xét góp ý từ giảng viên",
+    "example": "Timely written feedback shows students exactly how to improve.",
+    "example_vi": "Nhận xét viết kịp thời chỉ rõ cho sinh viên cách tiến bộ.",
+    "learned": false
+  },
+  {
+    "word": "Remedial",
+    "phonetic": "/rɪˈmiː.di.əl/",
+    "meaning": "Bổ trợ, củng cố kiến thức hổng",
+    "example": "Remedial math workshops help struggling freshmen catch up.",
+    "example_vi": "Các lớp toán bổ trợ giúp sinh viên năm nhất còn yếu theo kịp chương trình.",
+    "learned": false
+  },
+  {
+    "word": "Dropout",
+    "phonetic": "/ˈdrɒp.aʊt/",
+    "meaning": "Tình trạng/người bỏ học giữa chừng",
+    "example": "Mentoring programs have cut high school dropout rates in half.",
+    "example_vi": "Các chương trình cố vấn đã giảm một nửa tỷ lệ bỏ học trung học.",
+    "learned": false
+  },
+  {
+    "word": "Truancy",
+    "phonetic": "/ˈtruː.ən.si/",
+    "meaning": "Tình trạng trốn học",
+    "example": "Schools collaborate with parents to address chronic truancy.",
+    "example_vi": "Nhà trường phối hợp với phụ huynh để giải quyết tình trạng trốn học kéo dài.",
+    "learned": false
+  },
+  {
+    "word": "Integrity",
+    "phonetic": "/ɪnˈteɡ.rə.ti/",
+    "meaning": "Sự liêm chính học thuật",
+    "example": "Academic integrity requires honesty in every exam and essay.",
+    "example_vi": "Liêm chính học thuật đòi hỏi sự trung thực trong mọi kỳ thi và bài luận.",
+    "learned": false
+  },
+  {
+    "word": "Reform",
+    "phonetic": "/rɪˈfɔːm/",
+    "meaning": "Cải cách giáo dục",
+    "example": "Recent education reform emphasized critical thinking over memorization.",
+    "example_vi": "Cải cách giáo dục gần đây nhấn mạnh tư duy phản biện hơn học thuộc.",
+    "learned": false
+  },
+  {
+    "word": "Policy",
+    "phonetic": "/ˈpɒl.ə.si/",
+    "meaning": "Chính sách giáo dục",
+    "example": "Public policy should guarantee equal resources for rural schools.",
+    "example_vi": "Chính sách công cần đảm bảo nguồn lực công bằng cho trường nông thôn.",
+    "learned": false
+  },
+  {
+    "word": "Funding",
+    "phonetic": "/ˈfʌn.dɪŋ/",
+    "meaning": "Nguồn ngân sách tài trợ",
+    "example": "Adequate public funding allows schools to hire qualified teachers.",
+    "example_vi": "Ngân sách công đầy đủ giúp trường học tuyển được giáo viên giỏi.",
+    "learned": false
+  },
+  {
+    "word": "Subsidize",
+    "phonetic": "/ˈsʌb.sɪ.daɪz/",
+    "meaning": "Trợ cấp, hỗ trợ chi phí",
+    "example": "Many governments subsidize higher education to broaden access.",
+    "example_vi": "Nhiều chính phủ trợ cấp giáo dục đại học để mở rộng cơ hội tiếp cận.",
+    "learned": false
+  },
+  {
+    "word": "Budget",
+    "phonetic": "/ˈbʌdʒ.ɪt/",
+    "meaning": "Ngân sách nhà trường/giáo dục",
+    "example": "District leaders allocated more budget to science laboratories.",
+    "example_vi": "Lãnh đạo địa phương phân bổ thêm ngân sách cho phòng thí nghiệm khoa học.",
+    "learned": false
+  },
+  {
+    "word": "Allocate",
+    "phonetic": "/ˈæl.ə.keɪt/",
+    "meaning": "Phân bổ nguồn lực",
+    "example": "Authorities should allocate funds fairly between urban and rural schools.",
+    "example_vi": "Chính quyền nên phân bổ kinh phí công bằng giữa trường thành thị và nông thôn.",
+    "learned": false
+  },
+  {
+    "word": "Accessibility",
+    "phonetic": "/əkˌses.əˈbɪl.ə.ti/",
+    "meaning": "Khả năng tiếp cận giáo dục",
+    "example": "Online courses have expanded the accessibility of college degrees.",
+    "example_vi": "Khóa học trực tuyến đã mở rộng khả năng tiếp cận bằng đại học.",
+    "learned": false
+  },
+  {
+    "word": "Equity",
+    "phonetic": "/ˈek.wɪ.ti/",
+    "meaning": "Sự công bằng trong giáo dục",
+    "example": "Providing free laptops promotes digital equity among pupils.",
+    "example_vi": "Cung cấp máy tính miễn phí thúc đẩy công bằng số giữa học sinh.",
+    "learned": false
+  },
+  {
+    "word": "Disparity",
+    "phonetic": "/dɪˈspær.ə.ti/",
+    "meaning": "Sự chênh lệch, khoảng cách",
+    "example": "Targeted scholarships help narrow the regional disparity in schooling.",
+    "example_vi": "Học bổng có mục tiêu giúp thu hẹp khoảng cách giáo dục giữa các vùng.",
+    "learned": false
+  },
+  {
+    "word": "Inclusive",
+    "phonetic": "/ɪnˈkluː.sɪv/",
+    "meaning": "Hòa nhập (giáo dục cho mọi đối tượng)",
+    "example": "Inclusive classrooms support learners of all abilities.",
+    "example_vi": "Lớp học hòa nhập hỗ trợ người học với mọi năng lực khác nhau.",
+    "learned": false
+  },
+  {
+    "word": "Primary",
+    "phonetic": "/ˈpraɪ.mər.i/",
+    "meaning": "Bậc tiểu học",
+    "example": "Primary education lays the foundation for literacy and curiosity.",
+    "example_vi": "Giáo dục tiểu học đặt nền móng cho kỹ năng đọc viết và sự tò mò.",
+    "learned": false
+  },
+  {
+    "word": "Secondary",
+    "phonetic": "/ˈsek.ən.dər.i/",
+    "meaning": "Bậc trung học",
+    "example": "Secondary schools introduce specialized science and humanities subjects.",
+    "example_vi": "Trường trung học giới thiệu các môn khoa học và nhân văn chuyên sâu.",
+    "learned": false
+  },
+  {
+    "word": "Tertiary",
+    "phonetic": "/ˈtɜː.ʃər.i/",
+    "meaning": "Giáo dục bậc cao (đại học/cao đẳng)",
+    "example": "Demand for tertiary education continues to rise worldwide.",
+    "example_vi": "Nhu cầu giáo dục bậc cao tiếp tục gia tăng trên toàn cầu.",
+    "learned": false
+  },
+  {
+    "word": "Preschool",
+    "phonetic": "/ˈpriː.skuːl/",
+    "meaning": "Giáo dục mầm non",
+    "example": "Quality preschool programs strengthen early social skills.",
+    "example_vi": "Chương trình mầm non chất lượng củng cố kỹ năng xã hội sớm.",
+    "learned": false
+  },
+  {
+    "word": "Coeducational",
+    "phonetic": "/ˌkəʊ.edʒ.ʊˈkeɪ.ʃən.əl/",
+    "meaning": "Giáo dục chung cả nam và nữ",
+    "example": "Coeducational schools reflect the diversity of modern workplaces.",
+    "example_vi": "Trường học chung nam nữ phản ánh sự đa dạng của môi trường làm việc hiện đại.",
+    "learned": false
+  },
+  {
+    "word": "Boarding school",
+    "phonetic": "/ˈbɔː.dɪŋ skuːl/",
+    "meaning": "Trường nội trú",
+    "example": "Students at a boarding school develop strong independence early.",
+    "example_vi": "Học sinh trường nội trú phát triển tính tự lập cao từ sớm.",
+    "learned": false
+  },
+  {
+    "word": "Homeschooling",
+    "phonetic": "/ˌhəʊmˈskuː.lɪŋ/",
+    "meaning": "Giáo dục tại nhà",
+    "example": "Homeschooling allows parents to tailor lessons to a child's pace.",
+    "example_vi": "Học tại nhà cho phép phụ huynh điều chỉnh bài học theo tốc độ của trẻ.",
+    "learned": false
+  },
+  {
+    "word": "Accreditation",
+    "phonetic": "/əˌkred.ɪˈteɪ.ʃən/",
+    "meaning": "Sự kiểm định chất lượng trường/ngành",
+    "example": "Check international accreditation before enrolling in an online degree.",
+    "example_vi": "Kiểm tra kiểm định quốc tế trước khi đăng ký bằng trực tuyến.",
+    "learned": false
+  },
+  {
+    "word": "Standard",
+    "phonetic": "/ˈstæn.dəd/",
+    "meaning": "Tiêu chuẩn chất lượng giáo dục",
+    "example": "Regular inspections help maintain high teaching standards.",
+    "example_vi": "Thanh tra định kỳ giúp duy trì tiêu chuẩn giảng dạy cao.",
+    "learned": false
+  },
+  {
+    "word": "Accountability",
+    "phonetic": "/əˌkaʊn.təˈbɪl.ə.ti/",
+    "meaning": "Trách nhiệm giải trình",
+    "example": "Transparent reporting strengthens school accountability to parents.",
+    "example_vi": "Báo cáo minh bạch tăng cường trách nhiệm giải trình của trường với phụ huynh.",
+    "learned": false
+  },
+  {
+    "word": "Autonomy",
+    "phonetic": "/ɔːˈtɒn.ə.mi/",
+    "meaning": "Quyền tự chủ (nhà trường/người học)",
+    "example": "Greater teacher autonomy encourages creative lesson design.",
+    "example_vi": "Quyền tự chủ cao hơn cho giáo viên khuyến khích thiết kế bài giảng sáng tạo.",
+    "learned": false
+  },
+  {
+    "word": "Overcrowded",
+    "phonetic": "/ˌəʊ.vəˈkraʊ.dɪd/",
+    "meaning": "Quá tải, đông đúc (lớp học)",
+    "example": "Overcrowded classrooms make individual attention difficult.",
+    "example_vi": "Lớp học quá đông khiến việc quan tâm từng học sinh trở nên khó khăn.",
+    "learned": false
+  },
+  {
+    "word": "Shortage",
+    "phonetic": "/ˈʃɔː.tɪdʒ/",
+    "meaning": "Sự thiếu hụt (giáo viên, thiết bị)",
+    "example": "Better salaries can ease the shortage of science teachers.",
+    "example_vi": "Mức lương tốt hơn có thể giảm tình trạng thiếu giáo viên khoa học.",
+    "learned": false
+  },
+  {
+    "word": "Employability",
+    "phonetic": "/ɪmˌplɔɪ.əˈbɪl.ə.ti/",
+    "meaning": "Khả năng có việc làm sau tốt nghiệp",
+    "example": "Practical internships greatly enhance graduate employability.",
+    "example_vi": "Thực tập thực tế nâng cao đáng kể khả năng có việc làm của sinh viên.",
+    "learned": false
+  },
+  {
+    "word": "Career",
+    "phonetic": "/kəˈrɪər/",
+    "meaning": "Sự nghiệp lâu dài",
+    "example": "Career counselors help students align their majors with job markets.",
+    "example_vi": "Chuyên viên hướng nghiệp giúp sinh viên chọn ngành phù hợp thị trường.",
+    "learned": false
+  },
+  {
+    "word": "Prestigious",
+    "phonetic": "/presˈtɪdʒ.əs/",
+    "meaning": "Danh giá, uy tín cao",
+    "example": "Graduating from a prestigious university opens global networks.",
+    "example_vi": "Tốt nghiệp một đại học danh giá mở ra mạng lưới quan hệ toàn cầu.",
+    "learned": false
+  },
+  {
+    "word": "Universal",
+    "phonetic": "/ˌjuː.nɪˈvɜː.səl/",
+    "meaning": "Phổ cập toàn dân",
+    "example": "Universal primary schooling is a cornerstone of national development.",
+    "example_vi": "Phổ cập giáo dục tiểu học là nền tảng của sự phát triển quốc gia.",
+    "learned": false
+  },
+  {
+    "word": "Compulsory education",
+    "phonetic": "/kəmˌpʌl.sər.i edʒ.ʊˈkeɪ.ʃən/",
+    "meaning": "Giáo dục bắt buộc",
+    "example": "Most countries require at least nine years of compulsory education.",
+    "example_vi": "Hầu hết các quốc gia yêu cầu ít nhất chín năm giáo dục bắt buộc.",
+    "learned": false
+  },
+  {
+    "word": "Brain drain",
+    "phonetic": "/ˈbreɪn dreɪn/",
+    "meaning": "Chảy máu chất xám",
+    "example": "Investing in local research hubs helps reverse brain drain.",
+    "example_vi": "Đầu tư vào các trung tâm nghiên cứu trong nước giúp đảo ngược chảy máu chất xám.",
+    "learned": false
+  },
+  {
+    "word": "Mobility",
+    "phonetic": "/məʊˈbɪl.ə.ti/",
+    "meaning": "Sự dịch chuyển xã hội / du học",
+    "example": "Quality public education promotes upward social mobility.",
+    "example_vi": "Giáo dục công chất lượng thúc đẩy sự thăng tiến xã hội.",
+    "learned": false
+  },
+  {
+    "word": "Critical thinking",
+    "phonetic": "/ˌkrɪt.ɪ.kəl ˈθɪŋ.kɪŋ/",
+    "meaning": "Tư duy phản biện",
+    "example": "Critical thinking helps learners distinguish facts from opinions.",
+    "example_vi": "Tư duy phản biện giúp người học phân biệt sự thật với ý kiến chủ quan.",
+    "learned": false
+  },
+  {
+    "word": "Analytical",
+    "phonetic": "/ˌæn.əˈlɪt.ɪ.kəl/",
+    "meaning": "Có tính phân tích cao",
+    "example": "Case debates sharpen students' analytical reasoning.",
+    "example_vi": "Tranh biện tình huống mài giũa khả năng lập luận phân tích của sinh viên.",
+    "learned": false
+  },
+  {
+    "word": "Cognitive",
+    "phonetic": "/ˈkɒɡ.nə.tɪv/",
+    "meaning": "Thuộc nhận thức, trí tuệ",
+    "example": "Playing music supports cognitive development in young children.",
+    "example_vi": "Chơi nhạc hỗ trợ sự phát triển nhận thức ở trẻ nhỏ.",
+    "learned": false
+  },
+  {
+    "word": "Intellectual",
+    "phonetic": "/ˌɪn.təlˈek.tʃu.əl/",
+    "meaning": "Thuộc trí tuệ, học thức",
+    "example": "University seminars encourage lively intellectual exchange.",
+    "example_vi": "Các buổi hội thảo đại học khuyến khích trao đổi trí tuệ sôi nổi.",
+    "learned": false
+  },
+  {
+    "word": "Creativity",
+    "phonetic": "/ˌkriː.eɪˈtɪv.ə.ti/",
+    "meaning": "Óc sáng tạo",
+    "example": "Art and design classes nurture originality and creativity.",
+    "example_vi": "Các lớp nghệ thuật và thiết kế nuôi dưỡng tính độc đáo và sáng tạo.",
+    "learned": false
+  },
+  {
+    "word": "Curiosity",
+    "phonetic": "/ˌkjʊə.riˈɒs.ə.ti/",
+    "meaning": "Sự tò mò, ham học hỏi",
+    "example": "Lifelong curiosity keeps learners open to new discoveries.",
+    "example_vi": "Sự tò mò suốt đời giữ cho người học luôn cởi mở với khám phá mới.",
+    "learned": false
+  },
+  {
+    "word": "Problem-solving",
+    "phonetic": "/ˈprɒb.ləmˌsɒl.vɪŋ/",
+    "meaning": "Kỹ năng giải quyết vấn đề",
+    "example": "Employers rank problem-solving among the top graduate skills.",
+    "example_vi": "Nhà tuyển dụng xếp giải quyết vấn đề vào nhóm kỹ năng hàng đầu của cử nhân.",
+    "learned": false
+  },
+  {
+    "word": "Collaboration",
+    "phonetic": "/kəˌlæb.əˈreɪ.ʃən/",
+    "meaning": "Sự hợp tác nhóm",
+    "example": "Cross-cultural collaboration prepares students for global careers.",
+    "example_vi": "Hợp tác đa văn hóa chuẩn bị cho sinh viên sự nghiệp toàn cầu.",
+    "learned": false
+  },
+  {
+    "word": "Communication",
+    "phonetic": "/kəˌmjuː.nɪˈkeɪ.ʃən/",
+    "meaning": "Kỹ năng giao tiếp, truyền đạt",
+    "example": "Oral presentations strengthen public communication confidence.",
+    "example_vi": "Thuyết trình miệng củng cố sự tự tin khi giao tiếp trước đám đông.",
+    "learned": false
+  },
+  {
+    "word": "Adaptability",
+    "phonetic": "/əˌdæp.təˈbɪl.ə.ti/",
+    "meaning": "Khả năng thích ứng linh hoạt",
+    "example": "Rapid technological change makes adaptability indispensable.",
+    "example_vi": "Thay đổi công nghệ nhanh khiến khả năng thích ứng trở nên không thể thiếu.",
+    "learned": false
+  },
+  {
+    "word": "Resilience",
+    "phonetic": "/rɪˈzɪl.jəns/",
+    "meaning": "Khả năng vượt khó, bền bỉ tinh thần",
+    "example": "Constructive challenges build emotional resilience in teenagers.",
+    "example_vi": "Những thử thách mang tính xây dựng rèn luyện bản lĩnh vượt khó cho thanh thiếu niên.",
+    "learned": false
+  },
+  {
+    "word": "Self-directed",
+    "phonetic": "/ˌself.daɪˈrek.tɪd/",
+    "meaning": "Tự định hướng học tập",
+    "example": "Online degrees require disciplined self-directed study habits.",
+    "example_vi": "Bằng cấp trực tuyến đòi hỏi thói quen tự học kỷ luật.",
+    "learned": false
+  },
+  {
+    "word": "Lifelong learning",
+    "phonetic": "/ˌlaɪf.lɒŋ ˈlɜː.nɪŋ/",
+    "meaning": "Học tập suốt đời",
+    "example": "Lifelong learning helps adults stay competitive in evolving careers.",
+    "example_vi": "Học tập suốt đời giúp người lớn giữ vững lợi thế trong sự nghiệp biến đổi.",
+    "learned": false
+  },
+  {
+    "word": "E-learning",
+    "phonetic": "/ˈiːˌlɜː.nɪŋ/",
+    "meaning": "Học trực tuyến qua nền tảng số",
+    "example": "E-learning platforms let working adults study in the evening.",
+    "example_vi": "Nền tảng học trực tuyến giúp người đi làm học vào buổi tối.",
+    "learned": false
+  },
+  {
+    "word": "Blended learning",
+    "phonetic": "/ˌblen.dɪd ˈlɜː.nɪŋ/",
+    "meaning": "Học kết hợp trực tuyến và trực tiếp",
+    "example": "Blended learning merges video lessons with classroom practice.",
+    "example_vi": "Học kết hợp gắn kết bài giảng video với thực hành trên lớp.",
+    "learned": false
+  },
+  {
+    "word": "Distance learning",
+    "phonetic": "/ˌdɪs.təns ˈlɜː.nɪŋ/",
+    "meaning": "Đào tạo từ xa",
+    "example": "Distance learning connects rural students with top professors.",
+    "example_vi": "Đào tạo từ xa kết nối sinh viên vùng xa với các giáo sư hàng đầu.",
+    "learned": false
+  },
+  {
+    "word": "Virtual",
+    "phonetic": "/ˈvɜː.tʃu.əl/",
+    "meaning": "Ảo (lớp học ảo, phòng thí nghiệm ảo)",
+    "example": "Virtual field trips let students explore ancient ruins from class.",
+    "example_vi": "Chuyến tham quan ảo giúp học sinh khám phá di tích cổ ngay tại lớp.",
+    "learned": false
+  },
+  {
+    "word": "Digital literacy",
+    "phonetic": "/ˌdɪdʒ.ɪ.təl ˈlɪt.ər.ə.si/",
+    "meaning": "Năng lực sử dụng công nghệ số",
+    "example": "Digital literacy includes evaluating the credibility of online sources.",
+    "example_vi": "Năng lực số bao gồm việc đánh giá độ tin cậy của nguồn tin trực tuyến.",
+    "learned": false
+  },
+  {
+    "word": "Multimedia",
+    "phonetic": "/ˌmʌl.tiˈmiː.di.ə/",
+    "meaning": "Đa phương tiện (âm thanh, hình ảnh, video)",
+    "example": "Multimedia slides make science lectures more engaging.",
+    "example_vi": "Bài trình chiếu đa phương tiện làm tiết khoa học sinh động hơn.",
+    "learned": false
+  },
+  {
+    "word": "Simulation",
+    "phonetic": "/ˌsɪm.jəˈleɪ.ʃən/",
+    "meaning": "Mô phỏng học tập/thí nghiệm",
+    "example": "Medical simulations let trainees practice procedures safely.",
+    "example_vi": "Mô phỏng y khoa cho phép học viên thực hành thao tác an toàn.",
+    "learned": false
+  },
+  {
+    "word": "Gamification",
+    "phonetic": "/ˌɡeɪ.mɪ.fɪˈkeɪ.ʃən/",
+    "meaning": "Trò chơi hóa việc học",
+    "example": "Gamification turns daily vocabulary review into a fun habit.",
+    "example_vi": "Trò chơi hóa biến việc ôn từ vựng hằng ngày thành thói quen thú vị.",
+    "learned": false
+  },
+  {
+    "word": "Personalized",
+    "phonetic": "/ˈpɜː.sən.əl.aɪzd/",
+    "meaning": "Cá nhân hóa theo từng người học",
+    "example": "Adaptive apps deliver personalized exercises for weak topics.",
+    "example_vi": "Ứng dụng thích ứng cung cấp bài tập cá nhân hóa cho các chủ đề còn yếu.",
+    "learned": false
+  },
+  {
+    "word": "Plenary",
+    "phonetic": "/ˈpliː.nər.i/",
+    "meaning": "Phiên toàn thể (hội nghị học thuật)",
+    "example": "All delegates attended the morning plenary on climate education.",
+    "example_vi": "Tất cả đại biểu tham dự phiên toàn thể buổi sáng về giáo dục khí hậu.",
+    "learned": false
+  },
+  {
+    "word": "Symposium",
+    "phonetic": "/sɪmˈpəʊ.zi.əm/",
+    "meaning": "Hội thảo khoa học chuyên sâu",
+    "example": "Scholars from twelve countries spoke at the linguistics symposium.",
+    "example_vi": "Các học giả từ mười hai quốc gia đã phát biểu tại hội thảo ngôn ngữ học.",
+    "learned": false
+  },
+  {
+    "word": "Enlightenment",
+    "phonetic": "/ɪnˈlaɪ.tən.mənt/",
+    "meaning": "Sự khai sáng tri thức",
+    "example": "Broad humanities reading brings intellectual enrichment and enlightenment.",
+    "example_vi": "Đọc rộng các môn nhân văn mang lại sự giàu có tri thức và khai sáng.",
+    "learned": false
+  }
+]

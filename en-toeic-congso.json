@@ -5,106 +5,1598 @@
     "meaning": "Hạn chót hoàn thành",
     "example": "Please submit the report before Friday's deadline.",
     "example_vi": "Vui lòng nộp báo cáo trước hạn chót thứ Sáu.",
-    "topic": "Công sở",
-    "learned": false
-  },
-  {
-    "word": "Collaborate",
-    "phonetic": "/kəˈlæb.ə.reɪt/",
-    "meaning": "Cộng tác, phối hợp",
-    "example": "Our teams collaborate closely on every launch.",
-    "example_vi": "Các nhóm của chúng tôi phối hợp chặt chẽ trong mỗi lần ra mắt.",
-    "topic": "Công sở",
     "learned": false
   },
   {
     "word": "Agenda",
     "phonetic": "/əˈdʒen.də/",
     "meaning": "Chương trình cuộc họp",
-    "example": "I sent the meeting agenda to everyone.",
-    "example_vi": "Tôi đã gửi chương trình cuộc họp cho mọi người.",
-    "topic": "Công sở",
+    "example": "I emailed the meeting agenda to the whole team.",
+    "example_vi": "Tôi đã gửi chương trình cuộc họp qua email cho cả nhóm.",
+    "learned": false
+  },
+  {
+    "word": "Collaborate",
+    "phonetic": "/kəˈlæb.ə.reɪt/",
+    "meaning": "Cộng tác, phối hợp",
+    "example": "Designers and engineers collaborate closely on every release.",
+    "example_vi": "Nhà thiết kế và kỹ sư phối hợp chặt chẽ trong mỗi bản phát hành.",
     "learned": false
   },
   {
     "word": "Prioritize",
     "phonetic": "/praɪˈɒr.ə.taɪz/",
-    "meaning": "Ưu tiên giải quyết trước",
-    "example": "We must prioritize urgent client requests.",
-    "example_vi": "Chúng ta phải ưu tiên các yêu cầu khẩn cấp từ khách hàng.",
-    "topic": "Công sở",
+    "meaning": "Ưu tiên xử lý trước",
+    "example": "We must prioritize urgent client requests today.",
+    "example_vi": "Hôm nay chúng ta phải ưu tiên các yêu cầu khẩn cấp từ khách hàng.",
     "learned": false
   },
   {
     "word": "Feedback",
     "phonetic": "/ˈfiːd.bæk/",
     "meaning": "Phản hồi, góp ý",
-    "example": "Thank you for your helpful feedback today.",
-    "example_vi": "Cảm ơn góp ý hữu ích của bạn hôm nay.",
-    "topic": "Công sở",
+    "example": "Thank you for your constructive feedback on my slides.",
+    "example_vi": "Cảm ơn góp ý mang tính xây dựng của bạn cho bài trình bày.",
     "learned": false
   },
   {
     "word": "Milestone",
     "phonetic": "/ˈmaɪl.stəʊn/",
     "meaning": "Cột mốc quan trọng",
-    "example": "Reaching ten thousand users is a big milestone.",
-    "example_vi": "Đạt mười nghìn người dùng là một cột mốc lớn.",
-    "topic": "Công sở",
+    "example": "Launching version two is a major milestone for us.",
+    "example_vi": "Ra mắt phiên bản hai là một cột mốc lớn với chúng tôi.",
     "learned": false
   },
   {
     "word": "Proposal",
     "phonetic": "/prəˈpəʊ.zəl/",
     "meaning": "Đề xuất, bản kế hoạch",
-    "example": "The manager approved our budget proposal.",
-    "example_vi": "Quản lý đã phê duyệt đề xuất ngân sách của chúng tôi.",
-    "topic": "Công sở",
+    "example": "The director approved our revised budget proposal.",
+    "example_vi": "Giám đốc đã phê duyệt bản đề xuất ngân sách chỉnh sửa.",
     "learned": false
   },
   {
     "word": "Schedule",
     "phonetic": "/ˈskedʒ.uːl/",
     "meaning": "Lịch trình, sắp xếp lịch",
-    "example": "Let's check the schedule for next week.",
-    "example_vi": "Hãy kiểm tra lịch trình cho tuần tới nhé.",
-    "topic": "Công sở",
+    "example": "Let's check the schedule for next week's training.",
+    "example_vi": "Hãy kiểm tra lịch trình cho buổi đào tạo tuần tới.",
     "learned": false
   },
   {
     "word": "Negotiate",
     "phonetic": "/nɪˈɡəʊ.ʃi.eɪt/",
     "meaning": "Đàm phán, thương lượng",
-    "example": "They will negotiate the new contract tomorrow.",
-    "example_vi": "Họ sẽ đàm phán hợp đồng mới vào ngày mai.",
-    "topic": "Công sở",
+    "example": "Both teams will negotiate the contract terms tomorrow.",
+    "example_vi": "Hai bên sẽ đàm phán các điều khoản hợp đồng vào ngày mai.",
     "learned": false
   },
   {
     "word": "Delegate",
     "phonetic": "/ˈdel.ɪ.ɡeɪt/",
     "meaning": "Ủy quyền, giao việc",
-    "example": "Good leaders know how to delegate tasks.",
-    "example_vi": "Lãnh đạo giỏi biết cách phân công công việc.",
-    "topic": "Công sở",
+    "example": "Effective managers delegate routine tasks clearly.",
+    "example_vi": "Quản lý hiệu quả phân công các công việc thường ngày rất rõ ràng.",
     "learned": false
   },
   {
     "word": "Invoice",
     "phonetic": "/ˈɪn.vɔɪs/",
     "meaning": "Hóa đơn thanh toán",
-    "example": "Please pay the invoice within seven days.",
-    "example_vi": "Vui lòng thanh toán hóa đơn trong vòng bảy ngày.",
-    "topic": "Công sở",
+    "example": "Please settle the invoice within seven business days.",
+    "example_vi": "Vui lòng thanh toán hóa đơn trong vòng bảy ngày làm việc.",
     "learned": false
   },
   {
     "word": "Quarterly",
     "phonetic": "/ˈkwɔː.tə.li/",
     "meaning": "Hằng quý (3 tháng/lần)",
-    "example": "We review sales at the quarterly meeting.",
-    "example_vi": "Chúng tôi tổng kết doanh số tại cuộc họp hằng quý.",
-    "topic": "Công sở",
+    "example": "We review sales growth at the quarterly meeting.",
+    "example_vi": "Chúng tôi tổng kết tăng trưởng doanh số tại cuộc họp hằng quý.",
+    "learned": false
+  },
+  {
+    "word": "Memo",
+    "phonetic": "/ˈmem.əʊ/",
+    "meaning": "Thông báo nội bộ",
+    "example": "HR sent a memo regarding the new holiday policy.",
+    "example_vi": "Phòng nhân sự đã gửi thông báo nội bộ về chính sách nghỉ lễ mới.",
+    "learned": false
+  },
+  {
+    "word": "Postpone",
+    "phonetic": "/pəʊstˈpəʊn/",
+    "meaning": "Hoãn lại",
+    "example": "We had to postpone the workshop until next month.",
+    "example_vi": "Chúng tôi phải hoãn hội thảo sang tháng sau.",
+    "learned": false
+  },
+  {
+    "word": "Reschedule",
+    "phonetic": "/ˌriːˈʃedʒ.uːl/",
+    "meaning": "Đổi lịch hẹn",
+    "example": "Could we reschedule our call to Thursday afternoon?",
+    "example_vi": "Chúng ta có thể đổi lịch gọi sang chiều thứ Năm không?",
+    "learned": false
+  },
+  {
+    "word": "Confirm",
+    "phonetic": "/kənˈfɜːm/",
+    "meaning": "Xác nhận",
+    "example": "Please confirm your attendance by tomorrow noon.",
+    "example_vi": "Vui lòng xác nhận sự tham dự của bạn trước trưa mai.",
+    "learned": false
+  },
+  {
+    "word": "Attendee",
+    "phonetic": "/əˌtenˈdiː/",
+    "meaning": "Người tham dự",
+    "example": "Each attendee received a printed copy of the slides.",
+    "example_vi": "Mỗi người tham dự đều nhận được một bản in slide.",
+    "learned": false
+  },
+  {
+    "word": "Minutes",
+    "phonetic": "/ˈmɪn.ɪts/",
+    "meaning": "Biên bản cuộc họp",
+    "example": "Sarah took detailed minutes during the board meeting.",
+    "example_vi": "Sarah đã ghi chép biên bản chi tiết trong cuộc họp hội đồng.",
+    "learned": false
+  },
+  {
+    "word": "Briefing",
+    "phonetic": "/ˈbriː.fɪŋ/",
+    "meaning": "Cuộc họp ngắn phổ biến thông tin",
+    "example": "The manager held a quick briefing before the event.",
+    "example_vi": "Quản lý đã tổ chức cuộc họp ngắn trước sự kiện.",
+    "learned": false
+  },
+  {
+    "word": "Conference",
+    "phonetic": "/ˈkɒn.fər.əns/",
+    "meaning": "Hội nghị",
+    "example": "Three engineers will attend the tech conference in Seoul.",
+    "example_vi": "Ba kỹ sư sẽ tham dự hội nghị công nghệ tại Seoul.",
+    "learned": false
+  },
+  {
+    "word": "Presentation",
+    "phonetic": "/ˌprez.ənˈteɪ.ʃən/",
+    "meaning": "Bài thuyết trình",
+    "example": "His presentation on market trends was very clear.",
+    "example_vi": "Bài thuyết trình của anh ấy về xu hướng thị trường rất rõ ràng.",
+    "learned": false
+  },
+  {
+    "word": "Handout",
+    "phonetic": "/ˈhænd.aʊt/",
+    "meaning": "Tài liệu phát tay",
+    "example": "Please distribute this handout to all participants.",
+    "example_vi": "Vui lòng phát tài liệu này cho tất cả người tham gia.",
+    "learned": false
+  },
+  {
+    "word": "Projector",
+    "phonetic": "/prəˈdʒek.tər/",
+    "meaning": "Máy chiếu",
+    "example": "Check the projector in room four before the guests arrive.",
+    "example_vi": "Hãy kiểm tra máy chiếu ở phòng bốn trước khi khách đến.",
+    "learned": false
+  },
+  {
+    "word": "Stationery",
+    "phonetic": "/ˈsteɪ.ʃən.ər.i/",
+    "meaning": "Văn phòng phẩm",
+    "example": "We need to restock stationery for the admin desk.",
+    "example_vi": "Chúng ta cần nhập thêm văn phòng phẩm cho bàn hành chính.",
+    "learned": false
+  },
+  {
+    "word": "Photocopier",
+    "phonetic": "/ˈfəʊ.təʊˌkɒp.i.ər/",
+    "meaning": "Máy photocopy",
+    "example": "The office photocopier is currently out of paper.",
+    "example_vi": "Máy photocopy văn phòng hiện đang hết giấy.",
+    "learned": false
+  },
+  {
+    "word": "Maintenance",
+    "phonetic": "/ˈmeɪn.tən.əns/",
+    "meaning": "Bảo trì, bảo dưỡng",
+    "example": "Routine maintenance of the server starts at midnight.",
+    "example_vi": "Việc bảo trì định kỳ máy chủ bắt đầu vào nửa đêm.",
+    "learned": false
+  },
+  {
+    "word": "Facility",
+    "phonetic": "/fəˈsɪl.ə.ti/",
+    "meaning": "Cơ sở vật chất, tòa nhà",
+    "example": "Our new training facility opens next Monday.",
+    "example_vi": "Cơ sở đào tạo mới của chúng tôi mở cửa vào thứ Hai tới.",
+    "learned": false
+  },
+  {
+    "word": "Headquarters",
+    "phonetic": "/ˌhedˈkwɔː.təz/",
+    "meaning": "Trụ sở chính",
+    "example": "The company moved its headquarters to downtown.",
+    "example_vi": "Công ty đã chuyển trụ sở chính vào trung tâm thành phố.",
+    "learned": false
+  },
+  {
+    "word": "Branch",
+    "phonetic": "/brɑːntʃ/",
+    "meaning": "Chi nhánh",
+    "example": "They opened a new branch office in Da Nang.",
+    "example_vi": "Họ đã mở một văn phòng chi nhánh mới tại Đà Nẵng.",
+    "learned": false
+  },
+  {
+    "word": "Department",
+    "phonetic": "/dɪˈpɑːt.mənt/",
+    "meaning": "Phòng ban",
+    "example": "Contact the finance department for expense forms.",
+    "example_vi": "Hãy liên hệ phòng tài chính để lấy mẫu báo cáo chi phí.",
+    "learned": false
+  },
+  {
+    "word": "Colleague",
+    "phonetic": "/ˈkɒl.iːɡ/",
+    "meaning": "Đồng nghiệp",
+    "example": "My colleague helped me double-check the data.",
+    "example_vi": "Đồng nghiệp đã giúp tôi kiểm tra lại dữ liệu.",
+    "learned": false
+  },
+  {
+    "word": "Supervisor",
+    "phonetic": "/ˈsuː.pə.vaɪ.zər/",
+    "meaning": "Người giám sát, cấp trên",
+    "example": "Ask your supervisor before approving overtime.",
+    "example_vi": "Hãy hỏi cấp trên trước khi duyệt làm thêm giờ.",
+    "learned": false
+  },
+  {
+    "word": "Executive",
+    "phonetic": "/ɪɡˈzek.jə.tɪv/",
+    "meaning": "Giám đốc điều hành, cấp cao",
+    "example": "Every senior executive joined the annual retreat.",
+    "example_vi": "Mọi lãnh đạo cấp cao đều tham gia kỳ họp thường niên.",
+    "learned": false
+  },
+  {
+    "word": "Assistant",
+    "phonetic": "/əˈsɪs.tənt/",
+    "meaning": "Trợ lý",
+    "example": "Her administrative assistant manages the travel calendar.",
+    "example_vi": "Trợ lý hành chính của cô ấy quản lý lịch công tác.",
+    "learned": false
+  },
+  {
+    "word": "Receptionist",
+    "phonetic": "/rɪˈsep.ʃən.ɪst/",
+    "meaning": "Nhân viên lễ tân",
+    "example": "Please sign in with the receptionist at the lobby.",
+    "example_vi": "Vui lòng đăng ký với nhân viên lễ tân tại sảnh.",
+    "learned": false
+  },
+  {
+    "word": "Candidate",
+    "phonetic": "/ˈkæn.dɪ.dət/",
+    "meaning": "Ứng viên",
+    "example": "We interviewed five strong candidates for the role.",
+    "example_vi": "Chúng tôi đã phỏng vấn năm ứng viên tiềm năng cho vị trí này.",
+    "learned": false
+  },
+  {
+    "word": "Applicant",
+    "phonetic": "/ˈæp.lɪ.kənt/",
+    "meaning": "Người nộp đơn ứng tuyển",
+    "example": "Each applicant must attach a portfolio link.",
+    "example_vi": "Mỗi người nộp đơn phải đính kèm đường dẫn hồ sơ năng lực.",
+    "learned": false
+  },
+  {
+    "word": "Recruit",
+    "phonetic": "/rɪˈkruːt/",
+    "meaning": "Tuyển dụng",
+    "example": "The startup plans to recruit ten new developers.",
+    "example_vi": "Công ty khởi nghiệp dự định tuyển mười lập trình viên mới.",
+    "learned": false
+  },
+  {
+    "word": "Vacancy",
+    "phonetic": "/ˈveɪ.kən.si/",
+    "meaning": "Vị trí đang tuyển",
+    "example": "There is an immediate vacancy in customer support.",
+    "example_vi": "Đang có một vị trí tuyển gấp ở bộ phận chăm sóc khách hàng.",
+    "learned": false
+  },
+  {
+    "word": "Qualification",
+    "phonetic": "/ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/",
+    "meaning": "Trình độ, bằng cấp",
+    "example": "Review every qualification required for this job.",
+    "example_vi": "Hãy xem kỹ mọi tiêu chuẩn yêu cầu cho công việc này.",
+    "learned": false
+  },
+  {
+    "word": "Resume",
+    "phonetic": "/ˈrez.juː.meɪ/",
+    "meaning": "Sơ yếu lý lịch (CV)",
+    "example": "Update your resume before applying for the promotion.",
+    "example_vi": "Hãy cập nhật CV của bạn trước khi ứng tuyển thăng chức.",
+    "learned": false
+  },
+  {
+    "word": "Reference",
+    "phonetic": "/ˈref.ər.əns/",
+    "meaning": "Người tham chiếu, thư giới thiệu",
+    "example": "Please list two professional references on your form.",
+    "example_vi": "Vui lòng liệt kê hai người tham chiếu công việc trên biểu mẫu.",
+    "learned": false
+  },
+  {
+    "word": "Orientation",
+    "phonetic": "/ˌɔː.ri.enˈteɪ.ʃən/",
+    "meaning": "Buổi định hướng nhân viên mới",
+    "example": "All new hires attend orientation on their first day.",
+    "example_vi": "Tất cả nhân viên mới tham dự buổi định hướng vào ngày đầu tiên.",
+    "learned": false
+  },
+  {
+    "word": "Probation",
+    "phonetic": "/prəˈbeɪ.ʃən/",
+    "meaning": "Thời gian thử việc",
+    "example": "Staff receive full benefits after two months of probation.",
+    "example_vi": "Nhân viên nhận đủ phúc lợi sau hai tháng thử việc.",
+    "learned": false
+  },
+  {
+    "word": "Appraisal",
+    "phonetic": "/əˈpreɪ.zəl/",
+    "meaning": "Đánh giá hiệu suất",
+    "example": "Your annual performance appraisal is scheduled for Friday.",
+    "example_vi": "Buổi đánh giá hiệu suất hằng năm của bạn diễn ra vào thứ Sáu.",
+    "learned": false
+  },
+  {
+    "word": "Promotion",
+    "phonetic": "/prəˈməʊ.ʃən/",
+    "meaning": "Sự thăng chức",
+    "example": "She earned a well-deserved promotion to team lead.",
+    "example_vi": "Cô ấy xứng đáng được thăng chức lên trưởng nhóm.",
+    "learned": false
+  },
+  {
+    "word": "Transfer",
+    "phonetic": "/trænsˈfɜːr/",
+    "meaning": "Điều chuyển công tác",
+    "example": "He requested a transfer to the Singapore office.",
+    "example_vi": "Anh ấy đã đề nghị điều chuyển sang văn phòng Singapore.",
+    "learned": false
+  },
+  {
+    "word": "Resign",
+    "phonetic": "/rɪˈzaɪn/",
+    "meaning": "Từ chức, xin nghỉ việc",
+    "example": "Give two weeks' notice if you plan to resign.",
+    "example_vi": "Hãy báo trước hai tuần nếu bạn dự định nghỉ việc.",
+    "learned": false
+  },
+  {
+    "word": "Retire",
+    "phonetic": "/rɪˈtaɪər/",
+    "meaning": "Nghỉ hưu",
+    "example": "Our chief accountant will retire at the end of June.",
+    "example_vi": "Kế toán trưởng của chúng tôi sẽ nghỉ hưu vào cuối tháng Sáu.",
+    "learned": false
+  },
+  {
+    "word": "Payroll",
+    "phonetic": "/ˈpeɪ.rəʊl/",
+    "meaning": "Bảng lương",
+    "example": "Accounting completes monthly payroll processing by the 28th.",
+    "example_vi": "Phòng kế toán hoàn tất xử lý bảng lương tháng trước ngày 28.",
+    "learned": false
+  },
+  {
+    "word": "Salary",
+    "phonetic": "/ˈsæl.ər.i/",
+    "meaning": "Tiền lương",
+    "example": "The company offers a competitive starting salary.",
+    "example_vi": "Công ty đưa ra mức lương khởi điểm cạnh tranh.",
+    "learned": false
+  },
+  {
+    "word": "Bonus",
+    "phonetic": "/ˈbəʊ.nəs/",
+    "meaning": "Tiền thưởng",
+    "example": "Employees received a year-end bonus for strong results.",
+    "example_vi": "Nhân viên nhận tiền thưởng cuối năm nhờ kết quả tốt.",
+    "learned": false
+  },
+  {
+    "word": "Benefit",
+    "phonetic": "/ˈben.ɪ.fɪt/",
+    "meaning": "Phúc lợi",
+    "example": "Paid parental leave is a valued company benefit.",
+    "example_vi": "Nghỉ phép thai sản hưởng lương là phúc lợi được đánh giá cao.",
+    "learned": false
+  },
+  {
+    "word": "Allowance",
+    "phonetic": "/əˈlaʊ.əns/",
+    "meaning": "Phụ cấp",
+    "example": "Staff receive a monthly meal and parking allowance.",
+    "example_vi": "Nhân viên được nhận phụ cấp ăn trưa và gửi xe hằng tháng.",
+    "learned": false
+  },
+  {
+    "word": "Overtime",
+    "phonetic": "/ˈəʊ.və.taɪm/",
+    "meaning": "Làm thêm giờ",
+    "example": "We avoid unnecessary overtime during quiet weeks.",
+    "example_vi": "Chúng tôi tránh làm thêm giờ không cần thiết trong tuần ít việc.",
+    "learned": false
+  },
+  {
+    "word": "Absent",
+    "phonetic": "/ˈæb.sənt/",
+    "meaning": "Vắng mặt",
+    "example": "Notify your manager early if you will be absent.",
+    "example_vi": "Hãy báo sớm cho quản lý nếu bạn sẽ vắng mặt.",
+    "learned": false
+  },
+  {
+    "word": "Punctual",
+    "phonetic": "/ˈpʌŋk.tʃu.əl/",
+    "meaning": "Đúng giờ",
+    "example": "Being punctual shows respect for everyone's time.",
+    "example_vi": "Đúng giờ thể hiện sự tôn trọng thời gian của mọi người.",
+    "learned": false
+  },
+  {
+    "word": "Shift",
+    "phonetic": "/ʃɪft/",
+    "meaning": "Ca làm việc",
+    "example": "Customer support operates on a rotating morning shift.",
+    "example_vi": "Bộ phận hỗ trợ khách hàng làm việc theo ca sáng xoay vòng.",
+    "learned": false
+  },
+  {
+    "word": "Workload",
+    "phonetic": "/ˈwɜːk.ləʊd/",
+    "meaning": "Khối lượng công việc",
+    "example": "Hiring a contractor helped balance our heavy workload.",
+    "example_vi": "Thuê cộng tác viên giúp cân bằng khối lượng công việc lớn.",
+    "learned": false
+  },
+  {
+    "word": "Productivity",
+    "phonetic": "/ˌprɒd.ʌkˈtɪv.ə.ti/",
+    "meaning": "Năng suất làm việc",
+    "example": "Clear daily goals noticeably improve team productivity.",
+    "example_vi": "Mục tiêu hằng ngày rõ ràng giúp cải thiện rõ rệt năng suất nhóm.",
+    "learned": false
+  },
+  {
+    "word": "Efficiency",
+    "phonetic": "/ɪˈfɪʃ.ən.si/",
+    "meaning": "Hiệu suất, tính hiệu quả",
+    "example": "Automating invoices increased our office efficiency.",
+    "example_vi": "Tự động hóa hóa đơn đã nâng cao hiệu suất văn phòng.",
+    "learned": false
+  },
+  {
+    "word": "Workflow",
+    "phonetic": "/ˈwɜːk.fləʊ/",
+    "meaning": "Quy trình làm việc",
+    "example": "We simplified the approval workflow to save time.",
+    "example_vi": "Chúng tôi đã đơn giản hóa quy trình phê duyệt để tiết kiệm thời gian.",
+    "learned": false
+  },
+  {
+    "word": "Procedure",
+    "phonetic": "/prəˈsiː.dʒər/",
+    "meaning": "Thủ tục, quy trình",
+    "example": "Follow the standard procedure when reporting bugs.",
+    "example_vi": "Hãy tuân theo quy trình tiêu chuẩn khi báo cáo lỗi.",
+    "learned": false
+  },
+  {
+    "word": "Policy",
+    "phonetic": "/ˈpɒl.ə.si/",
+    "meaning": "Chính sách",
+    "example": "Read the updated remote work policy carefully.",
+    "example_vi": "Hãy đọc kỹ chính sách làm việc từ xa mới cập nhật.",
+    "learned": false
+  },
+  {
+    "word": "Guideline",
+    "phonetic": "/ˈɡaɪd.laɪn/",
+    "meaning": "Hướng dẫn, nguyên tắc",
+    "example": "Every brand banner must follow our design guideline.",
+    "example_vi": "Mọi biểu ngữ thương hiệu phải tuân theo hướng dẫn thiết kế.",
+    "learned": false
+  },
+  {
+    "word": "Regulation",
+    "phonetic": "/ˌreɡ.jəˈleɪ.ʃən/",
+    "meaning": "Quy định, luật lệ",
+    "example": "Our office strictly obeys local fire safety regulations.",
+    "example_vi": "Văn phòng chúng tôi tuân thủ nghiêm quy định phòng cháy địa phương.",
+    "learned": false
+  },
+  {
+    "word": "Compliance",
+    "phonetic": "/kəmˈplaɪ.əns/",
+    "meaning": "Sự tuân thủ",
+    "example": "The legal team checks compliance before product launch.",
+    "example_vi": "Đội pháp chế kiểm tra tính tuân thủ trước khi ra mắt sản phẩm.",
+    "learned": false
+  },
+  {
+    "word": "Confidential",
+    "phonetic": "/ˌkɒn.fɪˈden.ʃəl/",
+    "meaning": "Bảo mật, tuyệt mật",
+    "example": "Do not share confidential client files outside work.",
+    "example_vi": "Không chia sẻ tệp khách hàng bảo mật ra ngoài công ty.",
+    "learned": false
+  },
+  {
+    "word": "Authorize",
+    "phonetic": "/ˈɔː.θər.aɪz/",
+    "meaning": "Ủy quyền, cấp phép",
+    "example": "Only directors can authorize expenses over five thousand.",
+    "example_vi": "Chỉ giám đốc mới có thể duyệt chi phí trên năm nghìn.",
+    "learned": false
+  },
+  {
+    "word": "Approval",
+    "phonetic": "/əˈpruː.vəl/",
+    "meaning": "Sự phê duyệt",
+    "example": "Wait for written approval before printing the brochures.",
+    "example_vi": "Hãy chờ phê duyệt bằng văn bản trước khi in tờ rơi.",
+    "learned": false
+  },
+  {
+    "word": "Document",
+    "phonetic": "/ˈdɒk.jə.mənt/",
+    "meaning": "Tài liệu, văn bản",
+    "example": "Upload the signed document to the shared drive.",
+    "example_vi": "Hãy tải tài liệu đã ký lên ổ đĩa dùng chung.",
+    "learned": false
+  },
+  {
+    "word": "Attachment",
+    "phonetic": "/əˈtætʃ.mənt/",
+    "meaning": "Tệp đính kèm",
+    "example": "Please see the price list in the email attachment.",
+    "example_vi": "Vui lòng xem bảng giá trong tệp đính kèm email.",
+    "learned": false
+  },
+  {
+    "word": "Correspond",
+    "phonetic": "/ˌkɒr.ɪˈspɒnd/",
+    "meaning": "Trao đổi thư từ, liên hệ",
+    "example": "I regularly correspond with our partners in Japan.",
+    "example_vi": "Tôi thường xuyên trao đổi email với đối tác tại Nhật Bản.",
+    "learned": false
+  },
+  {
+    "word": "Inquire",
+    "phonetic": "/ɪnˈkwaɪər/",
+    "meaning": "Hỏi thăm, yêu cầu thông tin",
+    "example": "Clients often inquire about bulk order discounts.",
+    "example_vi": "Khách hàng thường hỏi về mức chiết khấu đơn hàng lớn.",
+    "learned": false
+  },
+  {
+    "word": "Clarify",
+    "phonetic": "/ˈklær.ɪ.faɪ/",
+    "meaning": "Làm rõ",
+    "example": "Could you clarify the delivery date in section two?",
+    "example_vi": "Bạn có thể làm rõ ngày giao hàng ở mục hai không?",
+    "learned": false
+  },
+  {
+    "word": "Notify",
+    "phonetic": "/ˈnəʊ.tɪ.faɪ/",
+    "meaning": "Thông báo",
+    "example": "We will notify all members once the update is live.",
+    "example_vi": "Chúng tôi sẽ thông báo cho mọi thành viên khi bản cập nhật xong.",
+    "learned": false
+  },
+  {
+    "word": "Acknowledge",
+    "phonetic": "/əkˈnɒl.ɪdʒ/",
+    "meaning": "Xác nhận đã nhận được",
+    "example": "Please acknowledge receipt of this contract by email.",
+    "example_vi": "Vui lòng xác nhận đã nhận hợp đồng này qua email.",
+    "learned": false
+  },
+  {
+    "word": "Respond",
+    "phonetic": "/rɪˈspɒnd/",
+    "meaning": "Phản hồi, trả lời",
+    "example": "Support agents respond to tickets within two hours.",
+    "example_vi": "Nhân viên hỗ trợ phản hồi yêu cầu trong vòng hai giờ.",
+    "learned": false
+  },
+  {
+    "word": "Follow-up",
+    "phonetic": "/ˈfɒl.əʊ.ʌp/",
+    "meaning": "Theo dõi tiếp sau đó",
+    "example": "Send a polite follow-up email after the meeting.",
+    "example_vi": "Hãy gửi email trao đổi tiếp thật lịch sự sau cuộc họp.",
+    "learned": false
+  },
+  {
+    "word": "Summary",
+    "phonetic": "/ˈsʌm.ər.i/",
+    "meaning": "Bản tóm tắt",
+    "example": "Write a one-page executive summary for the report.",
+    "example_vi": "Hãy viết bản tóm tắt một trang cho báo cáo.",
+    "learned": false
+  },
+  {
+    "word": "Draft",
+    "phonetic": "/drɑːft/",
+    "meaning": "Bản nháp",
+    "example": "I will share the first draft by Wednesday morning.",
+    "example_vi": "Tôi sẽ chia sẻ bản nháp đầu tiên vào sáng thứ Tư.",
+    "learned": false
+  },
+  {
+    "word": "Revise",
+    "phonetic": "/rɪˈvaɪz/",
+    "meaning": "Chỉnh sửa, sửa đổi",
+    "example": "Please revise paragraph three based on client notes.",
+    "example_vi": "Vui lòng chỉnh sửa đoạn ba theo ghi chú của khách hàng.",
+    "learned": false
+  },
+  {
+    "word": "Proofread",
+    "phonetic": "/ˈpruːf.riːd/",
+    "meaning": "Đọc soát lỗi",
+    "example": "Always proofread your proposal before sending it out.",
+    "example_vi": "Luôn soát lỗi bản đề xuất trước khi gửi đi.",
+    "learned": false
+  },
+  {
+    "word": "Archive",
+    "phonetic": "/ˈɑː.kaɪv/",
+    "meaning": "Lưu trữ (hồ sơ cũ)",
+    "example": "We archive past invoices securely for five years.",
+    "example_vi": "Chúng tôi lưu trữ an toàn hóa đơn cũ trong năm năm.",
+    "learned": false
+  },
+  {
+    "word": "Directory",
+    "phonetic": "/daɪˈrek.tər.i/",
+    "meaning": "Danh bạ nội bộ",
+    "example": "Find her extension number in the staff directory.",
+    "example_vi": "Hãy tìm số máy lẻ của cô ấy trong danh bạ nhân viên.",
+    "learned": false
+  },
+  {
+    "word": "Extension",
+    "phonetic": "/ɪkˈsten.ʃən/",
+    "meaning": "Số máy lẻ; gia hạn",
+    "example": "Dial extension 405 to reach the IT help desk.",
+    "example_vi": "Bấm số máy lẻ 405 để gặp bộ phận hỗ trợ IT.",
+    "learned": false
+  },
+  {
+    "word": "Voicemail",
+    "phonetic": "/ˈvɔɪs.meɪl/",
+    "meaning": "Hộp thư thoại",
+    "example": "Leave a short voicemail if nobody answers the phone.",
+    "example_vi": "Hãy để lại lời nhắn thoại ngắn nếu không ai bắt máy.",
+    "learned": false
+  },
+  {
+    "word": "Software",
+    "phonetic": "/ˈsɒft.weər/",
+    "meaning": "Phần mềm",
+    "example": "Install the latest security software on work laptops.",
+    "example_vi": "Hãy cài phần mềm bảo mật mới nhất trên máy tính công ty.",
+    "learned": false
+  },
+  {
+    "word": "Database",
+    "phonetic": "/ˈdeɪ.tə.beɪs/",
+    "meaning": "Cơ sở dữ liệu",
+    "example": "Back up the customer database every night at two.",
+    "example_vi": "Hãy sao lưu cơ sở dữ liệu khách hàng mỗi đêm lúc hai giờ.",
+    "learned": false
+  },
+  {
+    "word": "Upgrade",
+    "phonetic": "/ʌpˈɡreɪd/",
+    "meaning": "Nâng cấp",
+    "example": "IT will upgrade our Wi-Fi routers this weekend.",
+    "example_vi": "Bộ phận IT sẽ nâng cấp bộ phát Wi-Fi vào cuối tuần này.",
+    "learned": false
+  },
+  {
+    "word": "Troubleshoot",
+    "phonetic": "/ˈtrʌb.əl.ʃuːt/",
+    "meaning": "Khắc phục sự cố",
+    "example": "Technicians quickly troubleshoot network connection issues.",
+    "example_vi": "Kỹ thuật viên nhanh chóng khắc phục sự cố kết nối mạng.",
+    "learned": false
+  },
+  {
+    "word": "Outage",
+    "phonetic": "/ˈaʊ.tɪdʒ/",
+    "meaning": "Sự cố mất điện / mất mạng",
+    "example": "A brief power outage delayed the morning print job.",
+    "example_vi": "Sự cố mất điện ngắn đã làm chậm việc in ấn buổi sáng.",
+    "learned": false
+  },
+  {
+    "word": "Backup",
+    "phonetic": "/ˈbæk.ʌp/",
+    "meaning": "Bản sao lưu, phương án dự phòng",
+    "example": "Always keep a backup copy of presentation files.",
+    "example_vi": "Luôn giữ một bản sao lưu các tệp thuyết trình.",
+    "learned": false
+  },
+  {
+    "word": "Password",
+    "phonetic": "/ˈpɑːs.wɜːd/",
+    "meaning": "Mật khẩu",
+    "example": "Staff must update their email password every quarter.",
+    "example_vi": "Nhân viên phải đổi mật khẩu email mỗi quý một lần.",
+    "learned": false
+  },
+  {
+    "word": "Access",
+    "phonetic": "/ˈæk.ses/",
+    "meaning": "Quyền truy cập",
+    "example": "Request folder access from the project coordinator.",
+    "example_vi": "Hãy yêu cầu quyền truy cập thư mục từ điều phối viên dự án.",
+    "learned": false
+  },
+  {
+    "word": "Coordinate",
+    "phonetic": "/kəʊˈɔː.dɪ.neɪt/",
+    "meaning": "Điều phối, phối hợp",
+    "example": "She will coordinate shipping with three regional teams.",
+    "example_vi": "Cô ấy sẽ điều phối giao hàng với ba nhóm khu vực.",
+    "learned": false
+  },
+  {
+    "word": "Implement",
+    "phonetic": "/ˈɪm.plɪ.ment/",
+    "meaning": "Triển khai, thực thi",
+    "example": "We plan to implement the new CRM system in April.",
+    "example_vi": "Chúng tôi dự định triển khai hệ thống CRM mới vào tháng Tư.",
+    "learned": false
+  },
+  {
+    "word": "Evaluate",
+    "phonetic": "/ɪˈvæl.ju.eɪt/",
+    "meaning": "Đánh giá",
+    "example": "Let's evaluate the campaign results after thirty days.",
+    "example_vi": "Hãy đánh giá kết quả chiến dịch sau ba mươi ngày.",
+    "learned": false
+  },
+  {
+    "word": "Objective",
+    "phonetic": "/əbˈdʒek.tɪv/",
+    "meaning": "Mục tiêu",
+    "example": "Our primary objective is improving customer retention.",
+    "example_vi": "Mục tiêu chính của chúng tôi là cải thiện tỷ lệ giữ chân khách.",
+    "learned": false
+  },
+  {
+    "word": "Strategy",
+    "phonetic": "/ˈstræt.ə.dʒi/",
+    "meaning": "Chiến lược",
+    "example": "Management unveiled a five-year growth strategy.",
+    "example_vi": "Ban lãnh đạo đã công bố chiến lược tăng trưởng năm năm.",
+    "learned": false
+  },
+  {
+    "word": "Agreement",
+    "phonetic": "/əˈɡriː.mənt/",
+    "meaning": "Thỏa thuận, hợp đồng",
+    "example": "Both companies signed the distribution agreement today.",
+    "example_vi": "Cả hai công ty đã ký thỏa thuận phân phối hôm nay.",
+    "learned": false
+  },
+  {
+    "word": "Contract",
+    "phonetic": "/ˈkɒn.trækt/",
+    "meaning": "Hợp đồng",
+    "example": "Our legal advisor reviewed the service contract.",
+    "example_vi": "Cố vấn pháp lý đã xem xét hợp đồng dịch vụ.",
+    "learned": false
+  },
+  {
+    "word": "Clause",
+    "phonetic": "/klɔːz/",
+    "meaning": "Điều khoản hợp đồng",
+    "example": "Read the cancellation clause before signing the deal.",
+    "example_vi": "Hãy đọc kỹ điều khoản hủy bỏ trước khi ký thỏa thuận.",
+    "learned": false
+  },
+  {
+    "word": "Obligation",
+    "phonetic": "/ˌɒb.lɪˈɡeɪ.ʃən/",
+    "meaning": "Nghĩa vụ pháp lý",
+    "example": "Each partner must fulfill every financial obligation.",
+    "example_vi": "Mỗi đối tác phải hoàn thành mọi nghĩa vụ tài chính.",
+    "learned": false
+  },
+  {
+    "word": "Renew",
+    "phonetic": "/rɪˈnjuː/",
+    "meaning": "Gia hạn",
+    "example": "We decided to renew our office lease for three years.",
+    "example_vi": "Chúng tôi quyết định gia hạn hợp đồng thuê văn phòng ba năm.",
+    "learned": false
+  },
+  {
+    "word": "Terminate",
+    "phonetic": "/ˈtɜː.mɪ.neɪt/",
+    "meaning": "Chấm dứt (hợp đồng)",
+    "example": "Either party may terminate the agreement with notice.",
+    "example_vi": "Một trong hai bên có thể chấm dứt thỏa thuận nếu báo trước.",
+    "learned": false
+  },
+  {
+    "word": "Amendment",
+    "phonetic": "/əˈmend.mənt/",
+    "meaning": "Bản sửa đổi bổ sung",
+    "example": "Both sides agreed on a minor amendment to clause five.",
+    "example_vi": "Hai bên đã thống nhất một sửa đổi nhỏ cho điều khoản năm.",
+    "learned": false
+  },
+  {
+    "word": "Binding",
+    "phonetic": "/ˈbaɪn.dɪŋ/",
+    "meaning": "Có tính ràng buộc pháp lý",
+    "example": "This signed document is legally binding in court.",
+    "example_vi": "Văn bản đã ký này có giá trị ràng buộc trước pháp luật.",
+    "learned": false
+  },
+  {
+    "word": "Warranty",
+    "phonetic": "/ˈwɒr.ən.ti/",
+    "meaning": "Bảo hành",
+    "example": "Every laptop includes a two-year hardware warranty.",
+    "example_vi": "Mỗi máy tính xách tay đều kèm bảo hành phần cứng hai năm.",
+    "learned": false
+  },
+  {
+    "word": "Liability",
+    "phonetic": "/ˌlaɪ.əˈbɪl.ə.ti/",
+    "meaning": "Trách nhiệm pháp lý; khoản nợ",
+    "example": "Insurance helps limit business liability in accidents.",
+    "example_vi": "Bảo hiểm giúp giới hạn trách nhiệm pháp lý khi có sự cố.",
+    "learned": false
+  },
+  {
+    "word": "Dispute",
+    "phonetic": "/dɪˈspjuːt/",
+    "meaning": "Tranh chấp",
+    "example": "They resolved the billing dispute through calm talks.",
+    "example_vi": "Họ đã giải quyết tranh chấp hóa đơn qua trao đổi ôn hòa.",
+    "learned": false
+  },
+  {
+    "word": "Arbitration",
+    "phonetic": "/ˌɑː.bɪˈtreɪ.ʃən/",
+    "meaning": "Trọng tài phân xử",
+    "example": "Unresolved contract issues will go to arbitration.",
+    "example_vi": "Các vấn đề hợp đồng chưa giải quyết sẽ đưa ra trọng tài.",
+    "learned": false
+  },
+  {
+    "word": "Penalty",
+    "phonetic": "/ˈpen.əl.ti/",
+    "meaning": "Khoản phạt",
+    "example": "Late delivery incurs a five percent penalty fee.",
+    "example_vi": "Giao hàng trễ sẽ chịu mức phí phạt năm phần trăm.",
+    "learned": false
+  },
+  {
+    "word": "Signature",
+    "phonetic": "/ˈsɪɡ.nə.tʃər/",
+    "meaning": "Chữ ký",
+    "example": "Your signature is required at the bottom of page four.",
+    "example_vi": "Cần chữ ký của bạn ở cuối trang bốn.",
+    "learned": false
+  },
+  {
+    "word": "Budget",
+    "phonetic": "/ˈbʌdʒ.ɪt/",
+    "meaning": "Ngân sách",
+    "example": "The marketing team stayed strictly within budget.",
+    "example_vi": "Nhóm tiếp thị đã chi tiêu chặt chẽ trong ngân sách.",
+    "learned": false
+  },
+  {
+    "word": "Audit",
+    "phonetic": "/ˈɔː.dɪt/",
+    "meaning": "Kiểm toán",
+    "example": "An independent firm completes our financial audit yearly.",
+    "example_vi": "Một công ty độc lập thực hiện kiểm toán tài chính hằng năm.",
+    "learned": false
+  },
+  {
+    "word": "Reimburse",
+    "phonetic": "/ˌriː.ɪmˈbɜːs/",
+    "meaning": "Hoàn trả chi phí",
+    "example": "Finance will reimburse your hotel and taxi receipts.",
+    "example_vi": "Phòng tài chính sẽ hoàn trả hóa đơn khách sạn và taxi của bạn.",
+    "learned": false
+  },
+  {
+    "word": "Expense",
+    "phonetic": "/ɪkˈspens/",
+    "meaning": "Khoản chi phí",
+    "example": "Submit your monthly expense report before Friday.",
+    "example_vi": "Hãy nộp báo cáo chi phí tháng trước thứ Sáu.",
+    "learned": false
+  },
+  {
+    "word": "Receipt",
+    "phonetic": "/rɪˈsiːt/",
+    "meaning": "Biên lai, hóa đơn mua hàng",
+    "example": "Attach the original receipt for every meal claim.",
+    "example_vi": "Hãy đính kèm biên lai gốc cho mỗi khoản kê khai ăn uống.",
+    "learned": false
+  },
+  {
+    "word": "Forecast",
+    "phonetic": "/ˈfɔː.kɑːst/",
+    "meaning": "Dự báo (tài chính/doanh số)",
+    "example": "Our revenue forecast for autumn looks very strong.",
+    "example_vi": "Dự báo doanh thu cho mùa thu của chúng tôi rất khả quan.",
+    "learned": false
+  },
+  {
+    "word": "Revenue",
+    "phonetic": "/ˈrev.ən.juː/",
+    "meaning": "Doanh thu",
+    "example": "Subscription plans generated steady monthly revenue.",
+    "example_vi": "Các gói đăng ký mang lại doanh thu hằng tháng ổn định.",
+    "learned": false
+  },
+  {
+    "word": "Profit",
+    "phonetic": "/ˈprɒf.ɪt/",
+    "meaning": "Lợi nhuận",
+    "example": "Lower shipping costs boosted our annual net profit.",
+    "example_vi": "Chi phí vận chuyển thấp hơn đã tăng lợi nhuận ròng năm.",
+    "learned": false
+  },
+  {
+    "word": "Margin",
+    "phonetic": "/ˈmɑː.dʒɪn/",
+    "meaning": "Biên lợi nhuận",
+    "example": "Premium services deliver a higher profit margin.",
+    "example_vi": "Dịch vụ cao cấp mang lại biên lợi nhuận cao hơn.",
+    "learned": false
+  },
+  {
+    "word": "Deficit",
+    "phonetic": "/ˈdef.ɪ.sɪt/",
+    "meaning": "Thâm hụt",
+    "example": "Careful cost control reduced the quarterly deficit.",
+    "example_vi": "Kiểm soát chi phí chặt chẽ giúp giảm thâm hụt hằng quý.",
+    "learned": false
+  },
+  {
+    "word": "Surplus",
+    "phonetic": "/ˈsɜː.pləs/",
+    "meaning": "Thặng dư",
+    "example": "We invested the budget surplus into staff training.",
+    "example_vi": "Chúng tôi đầu tư phần ngân sách thặng dư vào đào tạo nhân sự.",
+    "learned": false
+  },
+  {
+    "word": "Transaction",
+    "phonetic": "/trænˈzæk.ʃən/",
+    "meaning": "Giao dịch tài chính",
+    "example": "Check each bank transaction against the ledger.",
+    "example_vi": "Hãy đối chiếu từng giao dịch ngân hàng với sổ cái.",
+    "learned": false
+  },
+  {
+    "word": "Balance",
+    "phonetic": "/ˈbæl.əns/",
+    "meaning": "Số dư tài khoản",
+    "example": "Please pay the remaining balance by the tenth.",
+    "example_vi": "Vui lòng thanh toán số dư còn lại trước ngày mười.",
+    "learned": false
+  },
+  {
+    "word": "Overdue",
+    "phonetic": "/ˌəʊ.vəˈdʒuː/",
+    "meaning": "Quá hạn thanh toán",
+    "example": "Send a friendly reminder for any overdue invoices.",
+    "example_vi": "Hãy gửi lời nhắc lịch sự cho các hóa đơn quá hạn.",
+    "learned": false
+  },
+  {
+    "word": "Installment",
+    "phonetic": "/ɪnˈstɔːl.mənt/",
+    "meaning": "Khoản trả góp / đợt thanh toán",
+    "example": "Clients can pay in three equal monthly installments.",
+    "example_vi": "Khách hàng có thể trả thành ba đợt bằng nhau mỗi tháng.",
+    "learned": false
+  },
+  {
+    "word": "Deposit",
+    "phonetic": "/dɪˈpɒz.ɪt/",
+    "meaning": "Tiền đặt cọc",
+    "example": "A twenty percent deposit secures the conference hall.",
+    "example_vi": "Đặt cọc hai mươi phần trăm để giữ hội trường.",
+    "learned": false
+  },
+  {
+    "word": "Refund",
+    "phonetic": "/ˈriː.fʌnd/",
+    "meaning": "Hoàn tiền",
+    "example": "We issued a full refund for the canceled order.",
+    "example_vi": "Chúng tôi đã hoàn tiền đầy đủ cho đơn hàng bị hủy.",
+    "learned": false
+  },
+  {
+    "word": "Estimate",
+    "phonetic": "/ˈes.tɪ.mət/",
+    "meaning": "Bản ước tính chi phí",
+    "example": "Ask the contractor for a written repair estimate.",
+    "example_vi": "Hãy yêu cầu nhà thầu gửi bản ước tính sửa chữa bằng văn bản.",
+    "learned": false
+  },
+  {
+    "word": "Quotation",
+    "phonetic": "/kwəʊˈteɪ.ʃən/",
+    "meaning": "Bảng báo giá",
+    "example": "Compare each supplier's quotation before ordering.",
+    "example_vi": "Hãy so sánh bảng báo giá của từng nhà cung cấp trước khi đặt.",
+    "learned": false
+  },
+  {
+    "word": "Asset",
+    "phonetic": "/ˈæs.et/",
+    "meaning": "Tài sản",
+    "example": "Skilled employees are our company's greatest asset.",
+    "example_vi": "Nhân viên giỏi là tài sản lớn nhất của công ty chúng tôi.",
+    "learned": false
+  },
+  {
+    "word": "Dividend",
+    "phonetic": "/ˈdɪv.ɪ.dend/",
+    "meaning": "Cổ tức",
+    "example": "Shareholders received a higher dividend this quarter.",
+    "example_vi": "Cổ đông nhận mức cổ tức cao hơn trong quý này.",
+    "learned": false
+  },
+  {
+    "word": "Merger",
+    "phonetic": "/ˈmɜː.dʒər/",
+    "meaning": "Sự sáp nhập doanh nghiệp",
+    "example": "The merger created the largest bank in the region.",
+    "example_vi": "Vụ sáp nhập đã tạo nên ngân hàng lớn nhất khu vực.",
+    "learned": false
+  },
+  {
+    "word": "Acquisition",
+    "phonetic": "/ˌæk.wɪˈzɪʃ.ən/",
+    "meaning": "Sự mua lại doanh nghiệp",
+    "example": "The acquisition expanded our retail network rapidly.",
+    "example_vi": "Thương vụ mua lại đã mở rộng nhanh mạng lưới bán lẻ.",
+    "learned": false
+  },
+  {
+    "word": "Stakeholder",
+    "phonetic": "/ˈsteɪkˌhəʊl.dər/",
+    "meaning": "Bên liên quan",
+    "example": "Keep every key stakeholder informed of project changes.",
+    "example_vi": "Hãy cập nhật thay đổi dự án cho mọi bên liên quan chính.",
+    "learned": false
+  },
+  {
+    "word": "Shareholder",
+    "phonetic": "/ˈʃeəˌhəʊl.dər/",
+    "meaning": "Cổ đông",
+    "example": "The annual shareholder meeting takes place in May.",
+    "example_vi": "Đại hội cổ đông thường niên diễn ra vào tháng Năm.",
+    "learned": false
+  },
+  {
+    "word": "Subsidiary",
+    "phonetic": "/səbˈsɪd.i.ər.i/",
+    "meaning": "Công ty con",
+    "example": "Our European subsidiary handles local distribution.",
+    "example_vi": "Công ty con tại châu Âu phụ trách phân phối địa phương.",
+    "learned": false
+  },
+  {
+    "word": "Campaign",
+    "phonetic": "/kæmˈpeɪn/",
+    "meaning": "Chiến dịch quảng cáo",
+    "example": "The holiday campaign doubled our website visits.",
+    "example_vi": "Chiến dịch dịp lễ đã tăng gấp đôi lượt truy cập trang web.",
+    "learned": false
+  },
+  {
+    "word": "Promote",
+    "phonetic": "/prəˈməʊt/",
+    "meaning": "Quảng bá, thúc đẩy",
+    "example": "We will promote the new app across social media.",
+    "example_vi": "Chúng tôi sẽ quảng bá ứng dụng mới trên mạng xã hội.",
+    "learned": false
+  },
+  {
+    "word": "Launch",
+    "phonetic": "/lɔːntʃ/",
+    "meaning": "Ra mắt sản phẩm",
+    "example": "The official product launch is set for October.",
+    "example_vi": "Lễ ra mắt sản phẩm chính thức ấn định vào tháng Mười.",
+    "learned": false
+  },
+  {
+    "word": "Brand",
+    "phonetic": "/brænd/",
+    "meaning": "Thương hiệu",
+    "example": "Consistent design builds a memorable brand identity.",
+    "example_vi": "Thiết kế nhất quán xây dựng nhận diện thương hiệu dễ nhớ.",
+    "learned": false
+  },
+  {
+    "word": "Consumer",
+    "phonetic": "/kənˈsjuː.mər/",
+    "meaning": "Người tiêu dùng",
+    "example": "Modern consumers value eco-friendly packaging.",
+    "example_vi": "Người tiêu dùng hiện đại coi trọng bao bì thân thiện môi trường.",
+    "learned": false
+  },
+  {
+    "word": "Competitor",
+    "phonetic": "/kəmˈpet.ɪ.tər/",
+    "meaning": "Đối thủ cạnh tranh",
+    "example": "We studied how our top competitor prices plans.",
+    "example_vi": "Chúng tôi nghiên cứu cách đối thủ hàng đầu định giá gói dịch vụ.",
+    "learned": false
+  },
+  {
+    "word": "Survey",
+    "phonetic": "/ˈsɜː.veɪ/",
+    "meaning": "Khảo sát",
+    "example": "Over five hundred users answered our online survey.",
+    "example_vi": "Hơn năm trăm người dùng đã trả lời khảo sát trực tuyến.",
+    "learned": false
+  },
+  {
+    "word": "Discount",
+    "phonetic": "/ˈdɪs.kaʊnt/",
+    "meaning": "Giảm giá, chiết khấu",
+    "example": "Early subscribers get a fifteen percent discount.",
+    "example_vi": "Người đăng ký sớm được giảm giá mười lăm phần trăm.",
+    "learned": false
+  },
+  {
+    "word": "Brochure",
+    "phonetic": "/ˈbrəʊ.ʃər/",
+    "meaning": "Tờ gấp quảng cáo",
+    "example": "Pick up a product brochure at our exhibition booth.",
+    "example_vi": "Hãy lấy tờ gấp sản phẩm tại gian hàng triển lãm của chúng tôi.",
+    "learned": false
+  },
+  {
+    "word": "Exhibition",
+    "phonetic": "/ˌek.sɪˈbɪʃ.ən/",
+    "meaning": "Triển lãm thương mại",
+    "example": "Our sales team met twenty leads at the exhibition.",
+    "example_vi": "Đội kinh doanh đã gặp hai mươi khách tiềm năng tại triển lãm.",
+    "learned": false
+  },
+  {
+    "word": "Sponsor",
+    "phonetic": "/ˈspɒn.sər/",
+    "meaning": "Nhà tài trợ; tài trợ",
+    "example": "Three tech firms agreed to sponsor the summit.",
+    "example_vi": "Ba hãng công nghệ đồng ý tài trợ cho hội nghị thượng đỉnh.",
+    "learned": false
+  },
+  {
+    "word": "Target",
+    "phonetic": "/ˈtɑː.ɡɪt/",
+    "meaning": "Mục tiêu, đối tượng mục tiêu",
+    "example": "We hit our quarterly sales target two weeks early.",
+    "example_vi": "Chúng tôi đạt mục tiêu doanh số quý sớm hơn hai tuần.",
+    "learned": false
+  },
+  {
+    "word": "Demand",
+    "phonetic": "/dɪˈmɑːnd/",
+    "meaning": "Nhu cầu thị trường",
+    "example": "Strong demand for electric bikes boosted output.",
+    "example_vi": "Nhu cầu xe đạp điện tăng mạnh đã đẩy cao sản lượng.",
+    "learned": false
+  },
+  {
+    "word": "Trend",
+    "phonetic": "/trend/",
+    "meaning": "Xu hướng",
+    "example": "Remote collaboration is a lasting workplace trend.",
+    "example_vi": "Cộng tác từ xa là xu hướng công sở lâu dài.",
+    "learned": false
+  },
+  {
+    "word": "Loyalty",
+    "phonetic": "/ˈlɔɪ.əl.ti/",
+    "meaning": "Lòng trung thành (khách hàng)",
+    "example": "Reward points encourage long-term customer loyalty.",
+    "example_vi": "Điểm thưởng khuyến khích sự gắn bó lâu dài của khách hàng.",
+    "learned": false
+  },
+  {
+    "word": "Retail",
+    "phonetic": "/ˈriː.teɪl/",
+    "meaning": "Bán lẻ",
+    "example": "Online sales now outpace traditional retail stores.",
+    "example_vi": "Doanh số trực tuyến hiện vượt các cửa hàng bán lẻ truyền thống.",
+    "learned": false
+  },
+  {
+    "word": "Wholesale",
+    "phonetic": "/ˈhəʊl.seɪl/",
+    "meaning": "Bán sỉ, bán buôn",
+    "example": "We offer lower wholesale rates for bulk buyers.",
+    "example_vi": "Chúng tôi áp dụng giá sỉ thấp hơn cho khách mua số lượng lớn.",
+    "learned": false
+  },
+  {
+    "word": "Merchandise",
+    "phonetic": "/ˈmɜː.tʃən.daɪz/",
+    "meaning": "Hàng hóa trưng bày/bán",
+    "example": "Staff arranged seasonal merchandise near the entrance.",
+    "example_vi": "Nhân viên bày hàng hóa theo mùa ngay gần lối vào.",
+    "learned": false
+  },
+  {
+    "word": "Client",
+    "phonetic": "/ˈklaɪ.ənt/",
+    "meaning": "Khách hàng (dịch vụ/B2B)",
+    "example": "Every client receives a dedicated account manager.",
+    "example_vi": "Mỗi khách hàng đều có một quản lý tài khoản riêng.",
+    "learned": false
+  },
+  {
+    "word": "Inquiry",
+    "phonetic": "/ɪnˈkwaɪə.ri/",
+    "meaning": "Yêu cầu hỏi thông tin",
+    "example": "Answer every sales inquiry before the end of the day.",
+    "example_vi": "Hãy trả lời mọi yêu cầu tư vấn trước khi hết ngày.",
+    "learned": false
+  },
+  {
+    "word": "Complaint",
+    "phonetic": "/kəmˈpleɪnt/",
+    "meaning": "Lời phàn nàn, khiếu nại",
+    "example": "Handle each customer complaint with calm empathy.",
+    "example_vi": "Hãy xử lý từng khiếu nại khách hàng bằng sự bình tĩnh và đồng cảm.",
+    "learned": false
+  },
+  {
+    "word": "Satisfaction",
+    "phonetic": "/ˌsæt.ɪsˈfæk.ʃən/",
+    "meaning": "Sự hài lòng",
+    "example": "Our customer satisfaction score reached ninety percent.",
+    "example_vi": "Điểm hài lòng khách hàng của chúng tôi đạt chín mươi phần trăm.",
+    "learned": false
+  },
+  {
+    "word": "Representative",
+    "phonetic": "/ˌrep.rɪˈzen.tə.tɪv/",
+    "meaning": "Nhân viên đại diện",
+    "example": "Speak with a customer representative for quick help.",
+    "example_vi": "Hãy trao đổi với nhân viên đại diện để được hỗ trợ nhanh.",
+    "learned": false
+  },
+  {
+    "word": "Consult",
+    "phonetic": "/kənˈsʌlt/",
+    "meaning": "Tham khảo ý kiến, tư vấn",
+    "example": "Please consult the legal team before replying.",
+    "example_vi": "Vui lòng tham khảo đội pháp lý trước khi phản hồi.",
+    "learned": false
+  },
+  {
+    "word": "Inventory",
+    "phonetic": "/ˈɪn.vən.tər.i/",
+    "meaning": "Hàng tồn kho",
+    "example": "Automated scanners track warehouse inventory daily.",
+    "example_vi": "Máy quét tự động theo dõi tồn kho nhà kho hằng ngày.",
+    "learned": false
+  },
+  {
+    "word": "Shipment",
+    "phonetic": "/ˈʃɪp.mənt/",
+    "meaning": "Lô hàng vận chuyển",
+    "example": "Your express shipment will arrive tomorrow morning.",
+    "example_vi": "Lô hàng chuyển phát nhanh của bạn sẽ đến sáng mai.",
+    "learned": false
+  },
+  {
+    "word": "Warehouse",
+    "phonetic": "/ˈweə.haʊs/",
+    "meaning": "Nhà kho",
+    "example": "All spare parts are stored in the central warehouse.",
+    "example_vi": "Mọi phụ tùng thay thế được lưu tại kho trung tâm.",
+    "learned": false
+  },
+  {
+    "word": "Supplier",
+    "phonetic": "/səˈplaɪ.ər/",
+    "meaning": "Nhà cung cấp",
+    "example": "We partnered with a certified paper supplier.",
+    "example_vi": "Chúng tôi hợp tác với một nhà cung cấp giấy đạt chuẩn.",
+    "learned": false
+  },
+  {
+    "word": "Vendor",
+    "phonetic": "/ˈven.dər/",
+    "meaning": "Đơn vị cung ứng, người bán",
+    "example": "Select the vendor with the fastest delivery record.",
+    "example_vi": "Hãy chọn đơn vị cung ứng có lịch sử giao hàng nhanh nhất.",
+    "learned": false
+  },
+  {
+    "word": "Procurement",
+    "phonetic": "/prəˈkjʊə.mənt/",
+    "meaning": "Hoạt động thu mua",
+    "example": "The procurement office handles all equipment orders.",
+    "example_vi": "Phòng thu mua phụ trách mọi đơn đặt thiết bị.",
+    "learned": false
+  },
+  {
+    "word": "Defect",
+    "phonetic": "/ˈdiː.fekt/",
+    "meaning": "Lỗi sản phẩm, khuyết tật",
+    "example": "Quality staff inspect every batch for any defect.",
+    "example_vi": "Nhân viên chất lượng kiểm tra từng lô hàng xem có lỗi không.",
+    "learned": false
+  },
+  {
+    "word": "Inspect",
+    "phonetic": "/ɪnˈspekt/",
+    "meaning": "Kiểm tra, thanh tra",
+    "example": "Technicians inspect the machinery before each shift.",
+    "example_vi": "Kỹ thuật viên kiểm tra máy móc trước mỗi ca làm.",
+    "learned": false
+  },
+  {
+    "word": "Assemble",
+    "phonetic": "/əˈsem.bəl/",
+    "meaning": "Lắp ráp",
+    "example": "Robots assemble precision components on line two.",
+    "example_vi": "Robot lắp ráp các linh kiện chính xác trên dây chuyền hai.",
+    "learned": false
+  },
+  {
+    "word": "Manufacture",
+    "phonetic": "/ˌmæn.jəˈfæk.tʃər/",
+    "meaning": "Sản xuất công nghiệp",
+    "example": "This plant can manufacture ten thousand units weekly.",
+    "example_vi": "Nhà máy này có thể sản xuất mười nghìn chiếc mỗi tuần.",
+    "learned": false
+  },
+  {
+    "word": "Dispatch",
+    "phonetic": "/dɪˈspætʃ/",
+    "meaning": "Điều phối, gửi hàng đi",
+    "example": "We dispatch verified orders within twenty-four hours.",
+    "example_vi": "Chúng tôi gửi các đơn hàng đã xác nhận trong 24 giờ.",
+    "learned": false
+  },
+  {
+    "word": "Delivery",
+    "phonetic": "/dɪˈlɪv.ər.i/",
+    "meaning": "Sự giao hàng",
+    "example": "Free delivery applies to orders above fifty dollars.",
+    "example_vi": "Miễn phí giao hàng cho đơn trên năm mươi đô la.",
+    "learned": false
+  },
+  {
+    "word": "Courier",
+    "phonetic": "/ˈkʊr.i.ər/",
+    "meaning": "Nhân viên/dịch vụ chuyển phát",
+    "example": "Send the original passport by trusted courier.",
+    "example_vi": "Hãy gửi hộ chiếu gốc qua dịch vụ chuyển phát uy tín.",
+    "learned": false
+  },
+  {
+    "word": "Freight",
+    "phonetic": "/freɪt/",
+    "meaning": "Hàng hóa vận tải",
+    "example": "Rail freight reduced our carbon footprint significantly.",
+    "example_vi": "Vận tải đường sắt giúp giảm đáng kể lượng khí thải carbon.",
+    "learned": false
+  },
+  {
+    "word": "Customs",
+    "phonetic": "/ˈkʌs.təmz/",
+    "meaning": "Hải quan",
+    "example": "Complete the customs declaration form accurately.",
+    "example_vi": "Hãy điền tờ khai hải quan thật chính xác.",
+    "learned": false
+  },
+  {
+    "word": "Capacity",
+    "phonetic": "/kəˈpæs.ə.ti/",
+    "meaning": "Công suất, sức chứa",
+    "example": "The new factory doubles our production capacity.",
+    "example_vi": "Nhà máy mới tăng gấp đôi công suất sản xuất của chúng tôi.",
+    "learned": false
+  },
+  {
+    "word": "Shortage",
+    "phonetic": "/ˈʃɔː.tɪdʒ/",
+    "meaning": "Sự thiếu hụt",
+    "example": "A chip shortage temporarily slowed laptop assembly.",
+    "example_vi": "Tình trạng thiếu chip tạm thời làm chậm việc lắp ráp laptop.",
+    "learned": false
+  },
+  {
+    "word": "Restock",
+    "phonetic": "/ˌriːˈstɒk/",
+    "meaning": "Nhập bổ sung hàng",
+    "example": "We will restock the bestselling chairs next Tuesday.",
+    "example_vi": "Chúng tôi sẽ nhập thêm mẫu ghế bán chạy vào thứ Ba tới.",
+    "learned": false
+  },
+  {
+    "word": "Itinerary",
+    "phonetic": "/aɪˈtɪn.ər.ər.i/",
+    "meaning": "Lịch trình công tác/chuyến đi",
+    "example": "Check your flight itinerary for any gate updates.",
+    "example_vi": "Hãy kiểm tra lịch trình bay để xem thay đổi cổng ra.",
+    "learned": false
+  },
+  {
+    "word": "Reservation",
+    "phonetic": "/ˌrez.əˈveɪ.ʃən/",
+    "meaning": "Đặt chỗ, đặt phòng trước",
+    "example": "I made a dinner reservation for six clients.",
+    "example_vi": "Tôi đã đặt bàn ăn tối cho sáu khách hàng.",
+    "learned": false
+  },
+  {
+    "word": "Accommodation",
+    "phonetic": "/əˌkɒm.əˈdeɪ.ʃən/",
+    "meaning": "Chỗ ở, nơi lưu trú",
+    "example": "The firm covers hotel accommodation during trips.",
+    "example_vi": "Công ty chi trả chỗ ở khách sạn trong các chuyến công tác.",
+    "learned": false
+  },
+  {
+    "word": "Boarding",
+    "phonetic": "/ˈbɔː.dɪŋ/",
+    "meaning": "Lên máy bay",
+    "example": "Keep your boarding pass handy at the departure gate.",
+    "example_vi": "Hãy cầm sẵn thẻ lên máy bay tại cổng khởi hành.",
+    "learned": false
+  },
+  {
+    "word": "Layover",
+    "phonetic": "/ˈleɪ.əʊ.vər/",
+    "meaning": "Thời gian quá cảnh",
+    "example": "She answered emails during a brief layover in Dubai.",
+    "example_vi": "Cô ấy trả lời email trong lúc quá cảnh ngắn ở Dubai.",
+    "learned": false
+  },
+  {
+    "word": "Baggage",
+    "phonetic": "/ˈbæɡ.ɪdʒ/",
+    "meaning": "Hành lý",
+    "example": "Label every piece of baggage with your work contact.",
+    "example_vi": "Hãy gắn thẻ liên hệ công việc lên mọi kiện hành lý.",
+    "learned": false
+  },
+  {
+    "word": "Shuttle",
+    "phonetic": "/ˈʃʌt.əl/",
+    "meaning": "Xe đưa đón",
+    "example": "The hotel shuttle departs for the airport every hour.",
+    "example_vi": "Xe đưa đón khách sạn khởi hành ra sân bay mỗi giờ.",
+    "learned": false
+  },
+  {
+    "word": "Banquet",
+    "phonetic": "/ˈbæŋ.kwɪt/",
+    "meaning": "Tiệc chiêu đãi",
+    "example": "Over eighty partners attended the anniversary banquet.",
+    "example_vi": "Hơn tám mươi đối tác đã dự tiệc kỷ niệm.",
+    "learned": false
+  },
+  {
+    "word": "Catering",
+    "phonetic": "/ˈkeɪ.tər.ɪŋ/",
+    "meaning": "Dịch vụ cung cấp tiệc/ăn uống",
+    "example": "Book the catering service for Friday's lunch seminar.",
+    "example_vi": "Hãy đặt dịch vụ tiệc cho hội thảo trưa thứ Sáu.",
+    "learned": false
+  },
+  {
+    "word": "Venue",
+    "phonetic": "/ˈven.juː/",
+    "meaning": "Địa điểm tổ chức sự kiện",
+    "example": "The riverside hotel is an ideal conference venue.",
+    "example_vi": "Khách sạn ven sông là địa điểm hội nghị lý tưởng.",
+    "learned": false
+  },
+  {
+    "word": "Voucher",
+    "phonetic": "/ˈvaʊ.tʃər/",
+    "meaning": "Phiếu ăn uống / giảm giá",
+    "example": "Guests received a complimentary coffee voucher.",
+    "example_vi": "Khách mời nhận được phiếu cà phê miễn phí.",
+    "learned": false
+  },
+  {
+    "word": "Commute",
+    "phonetic": "/kəˈmjuːt/",
+    "meaning": "Đi lại hằng ngày đến chỗ làm",
+    "example": "Hybrid work saves staff a long daily commute.",
+    "example_vi": "Làm việc kết hợp giúp nhân viên tiết kiệm quãng đường đi làm.",
+    "learned": false
+  },
+  {
+    "word": "Relocate",
+    "phonetic": "/ˌriː.ləʊˈkeɪt/",
+    "meaning": "Chuyển địa điểm (văn phòng/nhân sự)",
+    "example": "The studio plans to relocate to a larger floor.",
+    "example_vi": "Xưởng thiết kế dự định chuyển sang một tầng rộng hơn.",
+    "learned": false
+  },
+  {
+    "word": "Renovate",
+    "phonetic": "/ˈren.ə.veɪt/",
+    "meaning": "Cải tạo, sửa sang",
+    "example": "Workers will renovate the break room this weekend.",
+    "example_vi": "Thợ sẽ cải tạo phòng nghỉ nhân viên vào cuối tuần này.",
+    "learned": false
+  },
+  {
+    "word": "Deadline-driven",
+    "phonetic": "/ˈded.laɪn ˈdrɪv.ən/",
+    "meaning": "Làm việc theo tiến độ chặt",
+    "example": "Agency teams thrive in a deadline-driven environment.",
+    "example_vi": "Các nhóm agency phát triển tốt trong môi trường áp lực tiến độ.",
+    "learned": false
+  },
+  {
+    "word": "Benchmark",
+    "phonetic": "/ˈbentʃ.mɑːk/",
+    "meaning": "Tiêu chuẩn đối chiếu",
+    "example": "We use industry data as a performance benchmark.",
+    "example_vi": "Chúng tôi dùng dữ liệu ngành làm chuẩn đối chiếu hiệu suất.",
+    "learned": false
+  },
+  {
+    "word": "Initiative",
+    "phonetic": "/ɪˈnɪʃ.ə.tɪv/",
+    "meaning": "Sáng kiến, chương trình mới",
+    "example": "Our green office initiative cut paper use in half.",
+    "example_vi": "Sáng kiến văn phòng xanh đã giảm một nửa lượng giấy dùng.",
+    "learned": false
+  },
+  {
+    "word": "Outcome",
+    "phonetic": "/ˈaʊt.kʌm/",
+    "meaning": "Kết quả đạt được",
+    "example": "Everyone was pleased with the negotiation outcome.",
+    "example_vi": "Mọi người đều hài lòng với kết quả cuộc đàm phán.",
     "learned": false
   }
 ]

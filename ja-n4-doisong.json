@@ -1,0 +1,1602 @@
+[
+  {
+    "word": "料理",
+    "phonetic": "りょうり (ryōri)",
+    "meaning": "Món ăn, nấu ăn",
+    "example": "休日に日本料理を作るのが好きです。",
+    "example_vi": "Tôi thích nấu món ăn Nhật vào ngày nghỉ.",
+    "learned": false
+  },
+  {
+    "word": "食事",
+    "phonetic": "しょくじ (shokuji)",
+    "meaning": "Bữa ăn",
+    "example": "家族みんなで楽しく食事をしました。",
+    "example_vi": "Cả gia đình đã dùng bữa rất vui vẻ.",
+    "learned": false
+  },
+  {
+    "word": "ご飯",
+    "phonetic": "ごはん (gohan)",
+    "meaning": "Cơm, bữa ăn",
+    "example": "朝ご飯は毎日ちゃんと食べます。",
+    "example_vi": "Sáng nào tôi cũng ăn sáng đầy đủ.",
+    "learned": false
+  },
+  {
+    "word": "おかず",
+    "phonetic": "おかず (okazu)",
+    "meaning": "Thức ăn mặn ăn kèm cơm",
+    "example": "今晩のおかずは焼き魚です。",
+    "example_vi": "Món mặn tối nay là cá nướng.",
+    "learned": false
+  },
+  {
+    "word": "味噌汁",
+    "phonetic": "みそしる (misoshiru)",
+    "meaning": "Súp Miso",
+    "example": "温かい味噌汁を飲むとほっとします。",
+    "example_vi": "Uống bát súp Miso ấm nóng thấy thật dễ chịu.",
+    "learned": false
+  },
+  {
+    "word": "お弁当",
+    "phonetic": "おべんとう (obentō)",
+    "meaning": "Cơm hộp Bento",
+    "example": "毎朝自分でお弁当を作っています。",
+    "example_vi": "Mỗi sáng tôi đều tự làm cơm hộp.",
+    "learned": false
+  },
+  {
+    "word": "野菜",
+    "phonetic": "やさい (yasai)",
+    "meaning": "Rau củ",
+    "example": "健康のために野菜をたくさん食べます。",
+    "example_vi": "Tôi ăn nhiều rau củ để giữ gìn sức khỏe.",
+    "learned": false
+  },
+  {
+    "word": "果物",
+    "phonetic": "くだもの (kudamono)",
+    "meaning": "Trái cây",
+    "example": "季節の果物は甘くて美味しいです。",
+    "example_vi": "Trái cây theo mùa vừa ngọt vừa ngon.",
+    "learned": false
+  },
+  {
+    "word": "肉",
+    "phonetic": "にく (niku)",
+    "meaning": "Thịt",
+    "example": "牛肉と豚肉をスーパーで買いました。",
+    "example_vi": "Tôi đã mua thịt bò và thịt heo ở siêu thị.",
+    "learned": false
+  },
+  {
+    "word": "魚",
+    "phonetic": "さかな (sakana)",
+    "meaning": "Cá",
+    "example": "新鮮な魚でお刺身を作ります。",
+    "example_vi": "Tôi làm sashimi bằng cá tươi.",
+    "learned": false
+  },
+  {
+    "word": "卵",
+    "phonetic": "たまご (tamago)",
+    "meaning": "Trứng",
+    "example": "冷蔵庫に卵が三個残っています。",
+    "example_vi": "Trong tủ lạnh còn lại ba quả trứng.",
+    "learned": false
+  },
+  {
+    "word": "豆腐",
+    "phonetic": "とうふ (tōfu)",
+    "meaning": "Đậu phụ",
+    "example": "冷たい豆腐に醤油をかけて食べます。",
+    "example_vi": "Tôi rưới nước tương lên đậu phụ lạnh để ăn.",
+    "learned": false
+  },
+  {
+    "word": "パン",
+    "phonetic": "ぱん (pan)",
+    "meaning": "Bánh mì",
+    "example": "焼きたてのパンのいい匂いがします。",
+    "example_vi": "Có mùi thơm của bánh mì mới nướng.",
+    "learned": false
+  },
+  {
+    "word": "麺",
+    "phonetic": "めん (men)",
+    "meaning": "Mì sợi",
+    "example": "太い麺のうどんが大好きです。",
+    "example_vi": "Tôi rất thích mì udon sợi to.",
+    "learned": false
+  },
+  {
+    "word": "お米",
+    "phonetic": "おこめ (okome)",
+    "meaning": "Gạo",
+    "example": "今年の新米のお米はとても美味しいです。",
+    "example_vi": "Gạo mới năm nay rất ngon.",
+    "learned": false
+  },
+  {
+    "word": "牛乳",
+    "phonetic": "ぎゅうにゅう (gyūnyū)",
+    "meaning": "Sữa bò",
+    "example": "寝る前に温かい牛乳を飲みます。",
+    "example_vi": "Tôi uống sữa ấm trước khi đi ngủ.",
+    "learned": false
+  },
+  {
+    "word": "お茶",
+    "phonetic": "おちゃ (ocha)",
+    "meaning": "Trà",
+    "example": "食後に熱い緑茶を飲みましょう。",
+    "example_vi": "Sau bữa ăn chúng ta uống trà xanh nóng nhé.",
+    "learned": false
+  },
+  {
+    "word": "コーヒー",
+    "phonetic": "こーひー (kōhī)",
+    "meaning": "Cà phê",
+    "example": "朝は必ずコーヒーを一杯飲みます。",
+    "example_vi": "Buổi sáng tôi nhất định uống một tách cà phê.",
+    "learned": false
+  },
+  {
+    "word": "お酒",
+    "phonetic": "おさけ (osake)",
+    "meaning": "Rượu",
+    "example": "友達と居酒屋でお酒を飲みました。",
+    "example_vi": "Tôi đã uống rượu cùng bạn ở quán nhậu Izakaya.",
+    "learned": false
+  },
+  {
+    "word": "お菓子",
+    "phonetic": "おかし (okashi)",
+    "meaning": "Bánh kẹo",
+    "example": "甘いお菓子を食べすぎないようにします。",
+    "example_vi": "Tôi cố gắng không ăn quá nhiều bánh kẹo ngọt.",
+    "learned": false
+  },
+  {
+    "word": "砂糖",
+    "phonetic": "さとう (satō)",
+    "meaning": "Đường",
+    "example": "紅茶に砂糖を少し入れました。",
+    "example_vi": "Tôi đã cho một chút đường vào hồng trà.",
+    "learned": false
+  },
+  {
+    "word": "塩",
+    "phonetic": "しお (shio)",
+    "meaning": "Muối",
+    "example": "スープに塩を少々足してください。",
+    "example_vi": "Hãy thêm một chút muối vào súp.",
+    "learned": false
+  },
+  {
+    "word": "醤油",
+    "phonetic": "しょうゆ (shōyu)",
+    "meaning": "Nước tương",
+    "example": "お寿司に醤油をつけて食べます。",
+    "example_vi": "Tôi chấm sushi với nước tương để ăn.",
+    "learned": false
+  },
+  {
+    "word": "酢",
+    "phonetic": "す (su)",
+    "meaning": "Giấm",
+    "example": "サラダに酢と油をかけました。",
+    "example_vi": "Tôi đã rưới giấm và dầu lên salad.",
+    "learned": false
+  },
+  {
+    "word": "油",
+    "phonetic": "あぶら (abura)",
+    "meaning": "Dầu ăn",
+    "example": "フライパンに油を引いて熱します。",
+    "example_vi": "Đổ dầu vào chảo và làm nóng lên.",
+    "learned": false
+  },
+  {
+    "word": "材料",
+    "phonetic": "ざいりょう (zairyō)",
+    "meaning": "Nguyên liệu",
+    "example": "カレーの材料を全部買い揃えました。",
+    "example_vi": "Tôi đã mua đủ hết nguyên liệu nấu cà ri.",
+    "learned": false
+  },
+  {
+    "word": "メニュー",
+    "phonetic": "めにゅー (menyū)",
+    "meaning": "Thực đơn",
+    "example": "すみません、メニューを見せてください。",
+    "example_vi": "Xin lỗi, vui lòng cho tôi xem thực đơn.",
+    "learned": false
+  },
+  {
+    "word": "注文",
+    "phonetic": "ちゅうもん (chūmon)",
+    "meaning": "Gọi món, đặt hàng",
+    "example": "決まったら注文をお願いします。",
+    "example_vi": "Khi nào chọn xong xin hãy gọi món.",
+    "learned": false
+  },
+  {
+    "word": "お会計",
+    "phonetic": "おかいけい (okaikei)",
+    "meaning": "Tính tiền, thanh toán",
+    "example": "すみません、お会計をお願いします。",
+    "example_vi": "Xin lỗi, cho tôi thanh toán với ạ.",
+    "learned": false
+  },
+  {
+    "word": "割り勘",
+    "phonetic": "わりかん (warikan)",
+    "meaning": "Chia đều tiền ăn",
+    "example": "今日の飲み代は割り勘にしましょう。",
+    "example_vi": "Tiền uống hôm nay chúng ta chia đều nhé.",
+    "learned": false
+  },
+  {
+    "word": "味",
+    "phonetic": "あじ (aji)",
+    "meaning": "Hương vị",
+    "example": "このスープは優しい味がします。",
+    "example_vi": "Món súp này có hương vị rất thanh nhẹ.",
+    "learned": false
+  },
+  {
+    "word": "甘い",
+    "phonetic": "あまい (amai)",
+    "meaning": "Ngọt",
+    "example": "このケーキは甘すぎなくて美味しいです。",
+    "example_vi": "Chiếc bánh này không quá ngọt nên rất ngon.",
+    "learned": false
+  },
+  {
+    "word": "辛い",
+    "phonetic": "からい (karai)",
+    "meaning": "Cay",
+    "example": "辛い料理を食べると汗が出ます。",
+    "example_vi": "Ăn món cay sẽ bị đổ mồ hôi.",
+    "learned": false
+  },
+  {
+    "word": "酸っぱい",
+    "phonetic": "すっぱい (suppai)",
+    "meaning": "Chua",
+    "example": "このレモンはとても酸っぱいです。",
+    "example_vi": "Quả chanh này rất chua.",
+    "learned": false
+  },
+  {
+    "word": "苦い",
+    "phonetic": "にがい (nigai)",
+    "meaning": "Đắng",
+    "example": "ブラックコーヒーは少し苦いです。",
+    "example_vi": "Cà phê đen hơi đắng một chút.",
+    "learned": false
+  },
+  {
+    "word": "しょっぱい",
+    "phonetic": "しょっぱい (shoppai)",
+    "meaning": "Mặn",
+    "example": "塩を入れすぎてしょっぱくなりました。",
+    "example_vi": "Cho nhiều muối quá nên bị mặn mất rồi.",
+    "learned": false
+  },
+  {
+    "word": "薄い",
+    "phonetic": "うすい (usui)",
+    "meaning": "Nhạt (vị), mỏng",
+    "example": "少し味が薄いので醤油を足します。",
+    "example_vi": "Vị hơi nhạt nên tôi thêm nước tương.",
+    "learned": false
+  },
+  {
+    "word": "濃い",
+    "phonetic": "こい (koi)",
+    "meaning": "Đậm đà (vị), đặc",
+    "example": "濃いお茶を入れてくれました。",
+    "example_vi": "Cô ấy đã pha cho tôi một tách trà đậm.",
+    "learned": false
+  },
+  {
+    "word": "新鮮",
+    "phonetic": "しんせん (shinsen)",
+    "meaning": "Tươi ngon",
+    "example": "朝市で新鮮な野菜を買いました。",
+    "example_vi": "Tôi đã mua rau củ tươi ở chợ sáng.",
+    "learned": false
+  },
+  {
+    "word": "腐る",
+    "phonetic": "くさる (kusaru)",
+    "meaning": "Bị ôi thiu, hỏng",
+    "example": "暑いので食べ物がすぐ腐ります。",
+    "example_vi": "Trời nóng nên thức ăn rất nhanh hỏng.",
+    "learned": false
+  },
+  {
+    "word": "焼く",
+    "phonetic": "やく (yaku)",
+    "meaning": "Nướng, áp chảo",
+    "example": "オーブンでパンを焼いています。",
+    "example_vi": "Tôi đang nướng bánh mì trong lò.",
+    "learned": false
+  },
+  {
+    "word": "煮る",
+    "phonetic": "にる (niru)",
+    "meaning": "Kho, hầm, ninh",
+    "example": "野菜と肉を弱火でゆっくり煮ます。",
+    "example_vi": "Hầm rau củ và thịt từ từ với lửa nhỏ.",
+    "learned": false
+  },
+  {
+    "word": "炒める",
+    "phonetic": "いためる (itameru)",
+    "meaning": "Xào",
+    "example": "強火で野菜を手早く炒めます。",
+    "example_vi": "Xào nhanh rau củ trên lửa lớn.",
+    "learned": false
+  },
+  {
+    "word": "揚げる",
+    "phonetic": "あげる (ageru)",
+    "meaning": "Chiên, rán ngập dầu",
+    "example": "天ぷらをカリッと揚げました。",
+    "example_vi": "Tôi đã chiên tempura thật giòn.",
+    "learned": false
+  },
+  {
+    "word": "蒸す",
+    "phonetic": "むす (musu)",
+    "meaning": "Hấp",
+    "example": "さつまいもを柔らかく蒸しました。",
+    "example_vi": "Tôi đã hấp khoai lang thật mềm.",
+    "learned": false
+  },
+  {
+    "word": "沸かす",
+    "phonetic": "わかす (wakasu)",
+    "meaning": "Đun sôi (nước)",
+    "example": "お茶を入れるためにお湯を沸かします。",
+    "example_vi": "Tôi đun sôi nước để pha trà.",
+    "learned": false
+  },
+  {
+    "word": "冷やす",
+    "phonetic": "ひやす (hiyasu)",
+    "meaning": "Làm lạnh, ướp lạnh",
+    "example": "冷蔵庫でスイカを冷やしています。",
+    "example_vi": "Tôi đang ướp lạnh dưa hấu trong tủ lạnh.",
+    "learned": false
+  },
+  {
+    "word": "混ぜる",
+    "phonetic": "まぜる (mazeru)",
+    "meaning": "Trộn đều",
+    "example": "卵と砂糖をよく混ぜてください。",
+    "example_vi": "Hãy trộn đều trứng và đường.",
+    "learned": false
+  },
+  {
+    "word": "切る",
+    "phonetic": "きる (kiru)",
+    "meaning": "Cắt, thái",
+    "example": "包丁で玉ねぎを細かく切ります。",
+    "example_vi": "Dùng dao thái nhỏ hành tây.",
+    "learned": false
+  },
+  {
+    "word": "剥く",
+    "phonetic": "むく (muku)",
+    "meaning": "Gọt vỏ, bóc vỏ",
+    "example": "りんごの皮をきれいに剥きました。",
+    "example_vi": "Tôi đã gọt vỏ táo thật gọn gàng.",
+    "learned": false
+  },
+  {
+    "word": "台所",
+    "phonetic": "だいどころ (daidokoro)",
+    "meaning": "Nhà bếp",
+    "example": "台所を毎日きれいに掃除します。",
+    "example_vi": "Mỗi ngày tôi đều dọn dẹp nhà bếp sạch sẽ.",
+    "learned": false
+  },
+  {
+    "word": "包丁",
+    "phonetic": "ほうちょう (hōchō)",
+    "meaning": "Dao làm bếp",
+    "example": "よく切れる包丁を買いました。",
+    "example_vi": "Tôi đã mua một con dao bếp rất sắc.",
+    "learned": false
+  },
+  {
+    "word": "まな板",
+    "phonetic": "まないた (manaita)",
+    "meaning": "Cái thớt",
+    "example": "肉を切ったあとまな板を洗います。",
+    "example_vi": "Sau khi thái thịt tôi rửa sạch thớt.",
+    "learned": false
+  },
+  {
+    "word": "鍋",
+    "phonetic": "なべ (nabe)",
+    "meaning": "Cái nồi, món lẩu",
+    "example": "寒い夜はみんなで鍋を囲みます。",
+    "example_vi": "Đêm lạnh cả nhà quây quần bên nồi lẩu.",
+    "learned": false
+  },
+  {
+    "word": "フライパン",
+    "phonetic": "ふらいぱん (furaipan)",
+    "meaning": "Chảo rán",
+    "example": "フライパンで目玉焼きを作ります。",
+    "example_vi": "Tôi làm trứng ốp la bằng chảo.",
+    "learned": false
+  },
+  {
+    "word": "皿",
+    "phonetic": "さら (sara)",
+    "meaning": "Cái đĩa",
+    "example": "白いお皿に料理を盛り付けます。",
+    "example_vi": "Tôi bày món ăn lên chiếc đĩa trắng.",
+    "learned": false
+  },
+  {
+    "word": "茶碗",
+    "phonetic": "ちゃわん (chawan)",
+    "meaning": "Bát ăn cơm",
+    "example": "茶碗を落として割ってしまいました。",
+    "example_vi": "Tôi lỡ làm rơi vỡ mất bát cơm.",
+    "learned": false
+  },
+  {
+    "word": "箸",
+    "phonetic": "はし (hashi)",
+    "meaning": "Đôi đũa",
+    "example": "日本人はお箸を使って食べます。",
+    "example_vi": "Người Nhật dùng đũa để ăn.",
+    "learned": false
+  },
+  {
+    "word": "冷蔵庫",
+    "phonetic": "れいぞうこ (reizōko)",
+    "meaning": "Tủ lạnh",
+    "example": "牛乳を冷蔵庫にしまいました。",
+    "example_vi": "Tôi đã cất sữa vào tủ lạnh.",
+    "learned": false
+  },
+  {
+    "word": "電子レンジ",
+    "phonetic": "でんしれんじ (denshirenji)",
+    "meaning": "Lò vi sóng",
+    "example": "お弁当を電子レンジで温めます。",
+    "example_vi": "Tôi hâm nóng cơm hộp bằng lò vi sóng.",
+    "learned": false
+  },
+  {
+    "word": "生活",
+    "phonetic": "せいかつ (seikatsu)",
+    "meaning": "Cuộc sống, sinh hoạt",
+    "example": "日本での生活にもう慣れました。",
+    "example_vi": "Tôi đã quen với cuộc sống ở Nhật rồi.",
+    "learned": false
+  },
+  {
+    "word": "習慣",
+    "phonetic": "しゅうかん (shūkan)",
+    "meaning": "Thói quen, tập quán",
+    "example": "早寝早起きの習慣を身につけたいです。",
+    "example_vi": "Tôi muốn tạo thói quen ngủ sớm dậy sớm.",
+    "learned": false
+  },
+  {
+    "word": "掃除",
+    "phonetic": "そうじ (sōji)",
+    "meaning": "Dọn dẹp vệ sinh",
+    "example": "週末に部屋の大掃除をしました。",
+    "example_vi": "Cuối tuần tôi đã tổng vệ sinh phòng.",
+    "learned": false
+  },
+  {
+    "word": "洗濯",
+    "phonetic": "せんたく (sentaku)",
+    "meaning": "Giặt giũ",
+    "example": "天気がいいので洗濯物を干します。",
+    "example_vi": "Trời đẹp nên tôi phơi đồ giặt.",
+    "learned": false
+  },
+  {
+    "word": "片付ける",
+    "phonetic": "かたづける (katazukeru)",
+    "meaning": "Thu dọn, sắp xếp gọn",
+    "example": "机の上をきれいに片付けました。",
+    "example_vi": "Tôi đã dọn dẹp gọn gàng trên bàn.",
+    "learned": false
+  },
+  {
+    "word": "ゴミ",
+    "phonetic": "ごみ (gomi)",
+    "meaning": "Rác thải",
+    "example": "燃えるゴミは火曜日に出します。",
+    "example_vi": "Rác cháy được sẽ đổ vào thứ Ba.",
+    "learned": false
+  },
+  {
+    "word": "分別",
+    "phonetic": "ぶんべつ (bunbetsu)",
+    "meaning": "Phân loại (rác)",
+    "example": "ゴミの分別ルールを守りましょう。",
+    "example_vi": "Hãy tuân thủ quy tắc phân loại rác.",
+    "learned": false
+  },
+  {
+    "word": "掃除機",
+    "phonetic": "そうじき (sōjiki)",
+    "meaning": "Máy hút bụi",
+    "example": "カーペットに掃除機をかけました。",
+    "example_vi": "Tôi đã hút bụi tấm thảm.",
+    "learned": false
+  },
+  {
+    "word": "洗濯機",
+    "phonetic": "せんたくき (sentakuki)",
+    "meaning": "Máy giặt",
+    "example": "新しい洗濯機はとても静かです。",
+    "example_vi": "Chiếc máy giặt mới chạy rất êm.",
+    "learned": false
+  },
+  {
+    "word": "干す",
+    "phonetic": "ほす (hosu)",
+    "meaning": "Phơi khô",
+    "example": "ベランダに布団を干しました。",
+    "example_vi": "Tôi đã phơi nệm ngoài ban công.",
+    "learned": false
+  },
+  {
+    "word": "畳む",
+    "phonetic": "たたむ (tatamu)",
+    "meaning": "Gấp, xếp (quần áo)",
+    "example": "乾いた服を丁寧に畳みます。",
+    "example_vi": "Tôi gấp gọn gàng quần áo đã khô.",
+    "learned": false
+  },
+  {
+    "word": "アイロン",
+    "phonetic": "あいろん (airon)",
+    "meaning": "Bàn là, bàn ủi",
+    "example": "出かける前にシャツにアイロンをかけます。",
+    "example_vi": "Trước khi ra ngoài tôi ủi áo sơ mi.",
+    "learned": false
+  },
+  {
+    "word": "洗剤",
+    "phonetic": "せんざい (senzai)",
+    "meaning": "Bột giặt, nước rửa chén",
+    "example": "食器用の洗剤がもうすぐなくなります。",
+    "example_vi": "Nước rửa chén sắp hết rồi.",
+    "learned": false
+  },
+  {
+    "word": "水道",
+    "phonetic": "すいどう (suidō)",
+    "meaning": "Nước máy, đường ống nước",
+    "example": "水道の蛇口をしっかり閉めてください。",
+    "example_vi": "Hãy khóa chặt vòi nước máy.",
+    "learned": false
+  },
+  {
+    "word": "ガス",
+    "phonetic": "がす (gasu)",
+    "meaning": "Khí ga",
+    "example": "出かける前にガスの元栓を確認します。",
+    "example_vi": "Trước khi ra ngoài tôi kiểm tra van ga.",
+    "learned": false
+  },
+  {
+    "word": "電気",
+    "phonetic": "でんき (denki)",
+    "meaning": "Điện, đèn điện",
+    "example": "部屋を出るとき電気を消します。",
+    "example_vi": "Khi ra khỏi phòng tôi tắt đèn.",
+    "learned": false
+  },
+  {
+    "word": "家賃",
+    "phonetic": "やちん (yachin)",
+    "meaning": "Tiền thuê nhà",
+    "example": "毎月二十五日に家賃を払います。",
+    "example_vi": "Ngày 25 hàng tháng tôi đóng tiền nhà.",
+    "learned": false
+  },
+  {
+    "word": "引っ越し",
+    "phonetic": "ひっこし (hikkoshi)",
+    "meaning": "Chuyển nhà",
+    "example": "来月新しいアパートへ引っ越しします。",
+    "example_vi": "Tháng sau tôi sẽ chuyển sang căn hộ mới.",
+    "learned": false
+  },
+  {
+    "word": "玄関",
+    "phonetic": "げんかん (genkan)",
+    "meaning": "Lối vào nhà (chỗ để giày)",
+    "example": "玄関で靴を脱いでから上がります。",
+    "example_vi": "Cởi giày ở lối vào rồi mới bước lên nhà.",
+    "learned": false
+  },
+  {
+    "word": "居間",
+    "phonetic": "いま (ima)",
+    "meaning": "Phòng khách",
+    "example": "夜は居間でテレビを見ながらくつろぎます。",
+    "example_vi": "Buổi tối tôi thư giãn xem tivi ở phòng khách.",
+    "learned": false
+  },
+  {
+    "word": "寝室",
+    "phonetic": "しんしつ (shinshitsu)",
+    "meaning": "Phòng ngủ",
+    "example": "寝室のカーテンを閉めて寝ます。",
+    "example_vi": "Tôi kéo rèm phòng ngủ rồi đi ngủ.",
+    "learned": false
+  },
+  {
+    "word": "ベランダ",
+    "phonetic": "べらんだ (beranda)",
+    "meaning": "Ban công",
+    "example": "ベランダで小さな花を育てています。",
+    "example_vi": "Tôi đang trồng vài chậu hoa nhỏ ở ban công.",
+    "learned": false
+  },
+  {
+    "word": "庭",
+    "phonetic": "にわ (niwa)",
+    "meaning": "Khu vườn",
+    "example": "庭の木に毎朝水をあげます。",
+    "example_vi": "Sáng nào tôi cũng tưới nước cho cây trong vườn.",
+    "learned": false
+  },
+  {
+    "word": "階段",
+    "phonetic": "かいだん (kaidan)",
+    "meaning": "Cầu thang",
+    "example": "暗いので階段に気をつけてください。",
+    "example_vi": "Trời tối nên hãy cẩn thận khi đi cầu thang.",
+    "learned": false
+  },
+  {
+    "word": "壁",
+    "phonetic": "かべ (kabe)",
+    "meaning": "Bức tường",
+    "example": "部屋の壁にカレンダーを掛けました。",
+    "example_vi": "Tôi đã treo lịch lên tường phòng.",
+    "learned": false
+  },
+  {
+    "word": "天井",
+    "phonetic": "てんじょう (tenjō)",
+    "meaning": "Trần nhà",
+    "example": "この部屋は天井が高くて開放的です。",
+    "example_vi": "Phòng này trần cao nên rất thoáng.",
+    "learned": false
+  },
+  {
+    "word": "床",
+    "phonetic": "ゆか (yuka)",
+    "meaning": "Sàn nhà",
+    "example": "濡れた雑巾で床を拭きました。",
+    "example_vi": "Tôi đã lau sàn bằng giẻ ướt.",
+    "learned": false
+  },
+  {
+    "word": "鏡",
+    "phonetic": "かがみ (kagami)",
+    "meaning": "Cái gương",
+    "example": "鏡を見て身だしなみを整えます。",
+    "example_vi": "Tôi soi gương chỉnh trang lại diện mạo.",
+    "learned": false
+  },
+  {
+    "word": "時計",
+    "phonetic": "とけい (tokei)",
+    "meaning": "Đồng hồ",
+    "example": "目覚まし時計を六時にセットしました。",
+    "example_vi": "Tôi đặt đồng hồ báo thức lúc 6 giờ.",
+    "learned": false
+  },
+  {
+    "word": "鍵",
+    "phonetic": "かぎ (kagi)",
+    "meaning": "Chìa khóa",
+    "example": "出かけるとき必ず鍵を掛けます。",
+    "example_vi": "Khi ra ngoài tôi nhất định khóa cửa.",
+    "learned": false
+  },
+  {
+    "word": "起きる",
+    "phonetic": "おきる (okiru)",
+    "meaning": "Thức dậy",
+    "example": "今朝はいつもより早く起きました。",
+    "example_vi": "Sáng nay tôi dậy sớm hơn mọi ngày.",
+    "learned": false
+  },
+  {
+    "word": "眠る",
+    "phonetic": "ねむる (nemuru)",
+    "meaning": "Ngủ",
+    "example": "疲れていたのでぐっすり眠れました。",
+    "example_vi": "Vì mệt nên tôi đã ngủ rất say.",
+    "learned": false
+  },
+  {
+    "word": "磨く",
+    "phonetic": "みがく (migaku)",
+    "meaning": "Đánh (răng), lau bóng",
+    "example": "食後は必ず歯を磨きます。",
+    "example_vi": "Sau khi ăn tôi luôn đánh răng.",
+    "learned": false
+  },
+  {
+    "word": "着替える",
+    "phonetic": "きがえる (kigaeru)",
+    "meaning": "Thay quần áo",
+    "example": "家に帰ったらすぐ部屋着に着替えます。",
+    "example_vi": "Về đến nhà tôi thay ngay đồ mặc nhà.",
+    "learned": false
+  },
+  {
+    "word": "出かける",
+    "phonetic": "でかける (dekakeru)",
+    "meaning": "Ra ngoài",
+    "example": "午後から友達と買い物に出かけます。",
+    "example_vi": "Chiều nay tôi ra ngoài mua sắm với bạn.",
+    "learned": false
+  },
+  {
+    "word": "健康",
+    "phonetic": "けんこう (kenkō)",
+    "meaning": "Sức khỏe",
+    "example": "健康が一番大切だと思います。",
+    "example_vi": "Tôi nghĩ sức khỏe là quan trọng nhất.",
+    "learned": false
+  },
+  {
+    "word": "体調",
+    "phonetic": "たいちょう (taichō)",
+    "meaning": "Thể trạng, tình trạng sức khỏe",
+    "example": "今日は少し体調が悪いです。",
+    "example_vi": "Hôm nay sức khỏe tôi hơi không tốt.",
+    "learned": false
+  },
+  {
+    "word": "風邪",
+    "phonetic": "かぜ (kaze)",
+    "meaning": "Cảm cúm",
+    "example": "風邪を引いたので会社を休みました。",
+    "example_vi": "Vì bị cảm nên tôi đã nghỉ làm.",
+    "learned": false
+  },
+  {
+    "word": "熱",
+    "phonetic": "ねつ (netsu)",
+    "meaning": "Cơn sốt",
+    "example": "昨日から三十八度の熱があります。",
+    "example_vi": "Từ hôm qua tôi bị sốt 38 độ.",
+    "learned": false
+  },
+  {
+    "word": "咳",
+    "phonetic": "せき (seki)",
+    "meaning": "Ho",
+    "example": "夜になると咳が止まりません。",
+    "example_vi": "Cứ đến tối là tôi ho không dứt.",
+    "learned": false
+  },
+  {
+    "word": "鼻水",
+    "phonetic": "はなみず (hanamizu)",
+    "meaning": "Sổ mũi",
+    "example": "花粉症で鼻水が出ます。",
+    "example_vi": "Tôi bị sổ mũi do dị ứng phấn hoa.",
+    "learned": false
+  },
+  {
+    "word": "頭痛",
+    "phonetic": "ずつう (zutsū)",
+    "meaning": "Đau đầu",
+    "example": "寝不足のせいで頭痛がします。",
+    "example_vi": "Vì thiếu ngủ nên tôi bị đau đầu.",
+    "learned": false
+  },
+  {
+    "word": "腹痛",
+    "phonetic": "ふくつう (fukutsū)",
+    "meaning": "Đau bụng",
+    "example": "冷たいものを飲みすぎて腹痛になりました。",
+    "example_vi": "Uống đồ lạnh nhiều quá nên tôi bị đau bụng.",
+    "learned": false
+  },
+  {
+    "word": "怪我",
+    "phonetic": "けが (kega)",
+    "meaning": "Vết thương, bị thương",
+    "example": "転びましたが大きい怪我はありませんでした。",
+    "example_vi": "Tôi bị ngã nhưng không bị thương nặng.",
+    "learned": false
+  },
+  {
+    "word": "火傷",
+    "phonetic": "やけど (yakedo)",
+    "meaning": "Bị bỏng",
+    "example": "お湯で指を少し火傷しました。",
+    "example_vi": "Tôi bị bỏng nhẹ ngón tay do nước sôi.",
+    "learned": false
+  },
+  {
+    "word": "薬",
+    "phonetic": "くすり (kusuri)",
+    "meaning": "Thuốc",
+    "example": "食後にこの薬を飲んでください。",
+    "example_vi": "Hãy uống thuốc này sau bữa ăn.",
+    "learned": false
+  },
+  {
+    "word": "注射",
+    "phonetic": "ちゅうしゃ (chūsha)",
+    "meaning": "Tiêm thuốc",
+    "example": "インフルエンザの予防注射を受けました。",
+    "example_vi": "Tôi đã tiêm vắc-xin phòng cúm.",
+    "learned": false
+  },
+  {
+    "word": "診察",
+    "phonetic": "しんさつ (shinsatsu)",
+    "meaning": "Khám bệnh",
+    "example": "医者に丁寧に診察してもらいました。",
+    "example_vi": "Tôi đã được bác sĩ khám rất cẩn thận.",
+    "learned": false
+  },
+  {
+    "word": "入院",
+    "phonetic": "にゅういん (nyūin)",
+    "meaning": "Nhập viện",
+    "example": "祖父が先週から入院しています。",
+    "example_vi": "Ông tôi đã nhập viện từ tuần trước.",
+    "learned": false
+  },
+  {
+    "word": "退院",
+    "phonetic": "たいいん (taiin)",
+    "meaning": "Xuất viện",
+    "example": "元気になって明日退院できます。",
+    "example_vi": "Đã khỏe lại nên ngày mai có thể xuất viện.",
+    "learned": false
+  },
+  {
+    "word": "治る",
+    "phonetic": "なおる (naoru)",
+    "meaning": "Khỏi bệnh, lành vết thương",
+    "example": "薬を飲んだら風邪がすっかり治りました。",
+    "example_vi": "Uống thuốc xong bệnh cảm đã khỏi hẳn.",
+    "learned": false
+  },
+  {
+    "word": "疲れる",
+    "phonetic": "つかれる (tsukareru)",
+    "meaning": "Mệt mỏi",
+    "example": "一日中歩いてとても疲れました。",
+    "example_vi": "Đi bộ cả ngày nên tôi rất mệt.",
+    "learned": false
+  },
+  {
+    "word": "休む",
+    "phonetic": "やすむ (yasumu)",
+    "meaning": "Nghỉ ngơi",
+    "example": "無理をしないで少し休んでください。",
+    "example_vi": "Đừng cố quá sức, hãy nghỉ ngơi một chút.",
+    "learned": false
+  },
+  {
+    "word": "運動",
+    "phonetic": "うんどう (undō)",
+    "meaning": "Tập thể dục, vận động",
+    "example": "毎日三十分くらい運動しています。",
+    "example_vi": "Mỗi ngày tôi tập thể dục khoảng 30 phút.",
+    "learned": false
+  },
+  {
+    "word": "散歩",
+    "phonetic": "さんぽ (sanpo)",
+    "meaning": "Đi dạo",
+    "example": "夕方犬と一緒に散歩します。",
+    "example_vi": "Buổi chiều tôi đi dạo cùng chú chó.",
+    "learned": false
+  },
+  {
+    "word": "睡眠",
+    "phonetic": "すいみん (suimin)",
+    "meaning": "Giấc ngủ",
+    "example": "毎日七時間の睡眠をとるようにしています。",
+    "example_vi": "Tôi cố gắng ngủ đủ 7 tiếng mỗi ngày.",
+    "learned": false
+  },
+  {
+    "word": "食欲",
+    "phonetic": "しょくよく (shokuyoku)",
+    "meaning": "Sự thèm ăn",
+    "example": "夏バテで食欲がありません。",
+    "example_vi": "Vì mệt mỏi mùa hè nên tôi không muốn ăn.",
+    "learned": false
+  },
+  {
+    "word": "お腹",
+    "phonetic": "おなか (onaka)",
+    "meaning": "Cái bụng",
+    "example": "たくさん歩いてお腹がすきました。",
+    "example_vi": "Đi bộ nhiều nên bụng đói rồi.",
+    "learned": false
+  },
+  {
+    "word": "喉",
+    "phonetic": "のど (nodo)",
+    "meaning": "Cổ họng",
+    "example": "喉が渇いたので水を飲みます。",
+    "example_vi": "Khát nước quá nên tôi uống nước.",
+    "learned": false
+  },
+  {
+    "word": "腰",
+    "phonetic": "こし (koshi)",
+    "meaning": "Thắt lưng",
+    "example": "重い荷物を運んで腰が痛いです。",
+    "example_vi": "Mang vác đồ nặng nên tôi bị đau lưng.",
+    "learned": false
+  },
+  {
+    "word": "肩",
+    "phonetic": "かた (kata)",
+    "meaning": "Vai",
+    "example": "パソコンを使いすぎて肩が凝りました。",
+    "example_vi": "Dùng máy tính nhiều quá nên vai bị mỏi cứng.",
+    "learned": false
+  },
+  {
+    "word": "歯医者",
+    "phonetic": "はいしゃ (haisha)",
+    "meaning": "Nha sĩ, phòng khám răng",
+    "example": "虫歯の治療で歯医者に通っています。",
+    "example_vi": "Tôi đang đi nha sĩ để điều trị sâu răng.",
+    "learned": false
+  },
+  {
+    "word": "体温計",
+    "phonetic": "たいおんけい (taionkei)",
+    "meaning": "Nhiệt kế",
+    "example": "体温計で熱を測りました。",
+    "example_vi": "Tôi đã đo nhiệt độ bằng nhiệt kế.",
+    "learned": false
+  },
+  {
+    "word": "マスク",
+    "phonetic": "ますく (masuku)",
+    "meaning": "Khẩu trang",
+    "example": "風邪のときはマスクを着けます。",
+    "example_vi": "Khi bị cảm tôi sẽ đeo khẩu trang.",
+    "learned": false
+  },
+  {
+    "word": "保険証",
+    "phonetic": "ほけんしょう (hokenshō)",
+    "meaning": "Thẻ bảo hiểm y tế",
+    "example": "病院へ行くとき保険証を忘れないでください。",
+    "example_vi": "Khi đi bệnh viện đừng quên mang thẻ bảo hiểm.",
+    "learned": false
+  },
+  {
+    "word": "栄養",
+    "phonetic": "えいよう (eiyō)",
+    "meaning": "Dinh dưỡng",
+    "example": "栄養のバランスを考えて食べます。",
+    "example_vi": "Tôi ăn uống có cân nhắc sự cân bằng dinh dưỡng.",
+    "learned": false
+  },
+  {
+    "word": "ダイエット",
+    "phonetic": "だいえっと (daietto)",
+    "meaning": "Ăn kiêng, giảm cân",
+    "example": "夏に向けてダイエットを始めました。",
+    "example_vi": "Tôi bắt đầu giảm cân để chuẩn bị cho mùa hè.",
+    "learned": false
+  },
+  {
+    "word": "体重",
+    "phonetic": "たいじゅう (taijū)",
+    "meaning": "Cân nặng",
+    "example": "毎朝体重を測っています。",
+    "example_vi": "Sáng nào tôi cũng cân trọng lượng.",
+    "learned": false
+  },
+  {
+    "word": "身長",
+    "phonetic": "しんちょう (shinchō)",
+    "meaning": "Chiều cao",
+    "example": "弟は一年で身長が五センチ伸びました。",
+    "example_vi": "Em trai tôi cao thêm 5 cm trong một năm.",
+    "learned": false
+  },
+  {
+    "word": "アレルギー",
+    "phonetic": "あれるぎー (arerugī)",
+    "meaning": "Dị ứng",
+    "example": "私は卵のアレルギーがあります。",
+    "example_vi": "Tôi bị dị ứng với trứng.",
+    "learned": false
+  },
+  {
+    "word": "服",
+    "phonetic": "ふく (fuku)",
+    "meaning": "Quần áo",
+    "example": "季節に合わせて新しい服を買いました。",
+    "example_vi": "Tôi đã mua quần áo mới phù hợp với mùa.",
+    "learned": false
+  },
+  {
+    "word": "着物",
+    "phonetic": "きもの (kimono)",
+    "meaning": "Áo Kimono",
+    "example": "お正月に綺麗な着物を着ました。",
+    "example_vi": "Dịp năm mới tôi đã mặc bộ Kimono đẹp.",
+    "learned": false
+  },
+  {
+    "word": "靴",
+    "phonetic": "くつ (kutsu)",
+    "meaning": "Giày dép",
+    "example": "歩きやすい靴を選んで履きます。",
+    "example_vi": "Tôi chọn mang đôi giày dễ đi bộ.",
+    "learned": false
+  },
+  {
+    "word": "靴下",
+    "phonetic": "くつした (kutsushita)",
+    "meaning": "Tất, vớ",
+    "example": "寒いので厚い靴下を履きました。",
+    "example_vi": "Vì lạnh nên tôi mang đôi tất dày.",
+    "learned": false
+  },
+  {
+    "word": "帽子",
+    "phonetic": "ぼうし (bōshi)",
+    "meaning": "Cái mũ",
+    "example": "日差しが強いので帽子をかぶります。",
+    "example_vi": "Nắng gắt nên tôi đội mũ.",
+    "learned": false
+  },
+  {
+    "word": "眼鏡",
+    "phonetic": "めがね (megane)",
+    "meaning": "Kính mắt",
+    "example": "本を読むとき眼鏡をかけます。",
+    "example_vi": "Khi đọc sách tôi đeo kính.",
+    "learned": false
+  },
+  {
+    "word": "手袋",
+    "phonetic": "てぶくろ (tebukuro)",
+    "meaning": "Găng tay",
+    "example": "雪の日は手袋がないと手が冷たいです。",
+    "example_vi": "Ngày tuyết rơi không có găng tay thì tay rất lạnh.",
+    "learned": false
+  },
+  {
+    "word": "マフラー",
+    "phonetic": "まふらー (mafurā)",
+    "meaning": "Khăn quàng cổ",
+    "example": "首に暖かいマフラーを巻きました。",
+    "example_vi": "Tôi quấn chiếc khăn ấm quanh cổ.",
+    "learned": false
+  },
+  {
+    "word": "サイズ",
+    "phonetic": "さいず (saizu)",
+    "meaning": "Kích cỡ",
+    "example": "もう少し大きいサイズはありますか。",
+    "example_vi": "Có cỡ lớn hơn một chút không ạ?",
+    "learned": false
+  },
+  {
+    "word": "試着",
+    "phonetic": "しちゃく (shichaku)",
+    "meaning": "Thử đồ",
+    "example": "このジャケットを試着してもいいですか。",
+    "example_vi": "Tôi có thể mặc thử chiếc áo khoác này không?",
+    "learned": false
+  },
+  {
+    "word": "似合う",
+    "phonetic": "にあう (niau)",
+    "meaning": "Hợp, vừa vặn",
+    "example": "その青いワンピースはとても似合っています。",
+    "example_vi": "Chiếc váy xanh đó rất hợp với bạn.",
+    "learned": false
+  },
+  {
+    "word": "流行",
+    "phonetic": "りゅうこう (ryūkō)",
+    "meaning": "Xu hướng, thịnh hành",
+    "example": "今年はこの色が流行しています。",
+    "example_vi": "Năm nay màu này đang là xu hướng.",
+    "learned": false
+  },
+  {
+    "word": "セール",
+    "phonetic": "せーる (sēru)",
+    "meaning": "Đợt giảm giá",
+    "example": "冬のセールでコートを安く買いました。",
+    "example_vi": "Tôi đã mua được áo khoác giá rẻ vào đợt giảm giá mùa đông.",
+    "learned": false
+  },
+  {
+    "word": "返品",
+    "phonetic": "へんぴん (henpin)",
+    "meaning": "Trả hàng",
+    "example": "サイズが合わなかったので返品しました。",
+    "example_vi": "Vì không vừa cỡ nên tôi đã trả lại hàng.",
+    "learned": false
+  },
+  {
+    "word": "交換",
+    "phonetic": "こうかん (kōkan)",
+    "meaning": "Đổi hàng",
+    "example": "別の色に交換してもらえますか。",
+    "example_vi": "Tôi có thể đổi sang màu khác được không?",
+    "learned": false
+  },
+  {
+    "word": "包装",
+    "phonetic": "ほうそう (hōsō)",
+    "meaning": "Gói quà, đóng gói",
+    "example": "プレゼント用に包装をお願いします。",
+    "example_vi": "Vui lòng gói giúp tôi làm quà tặng.",
+    "learned": false
+  },
+  {
+    "word": "配達",
+    "phonetic": "はいたつ (haitatsu)",
+    "meaning": "Giao hàng",
+    "example": "ネットで頼んだ荷物が今日配達されます。",
+    "example_vi": "Đơn hàng đặt trên mạng hôm nay sẽ được giao.",
+    "learned": false
+  },
+  {
+    "word": "宅配便",
+    "phonetic": "たくはいびん (takuhaibin)",
+    "meaning": "Chuyển phát nhanh",
+    "example": "実家から宅配便でみかんが届きました。",
+    "example_vi": "Quýt từ quê được gửi đến qua chuyển phát nhanh.",
+    "learned": false
+  },
+  {
+    "word": "美容院",
+    "phonetic": "びよういん (biyōin)",
+    "meaning": "Tiệm làm tóc",
+    "example": "美容院で髪を短く切りました。",
+    "example_vi": "Tôi đã cắt tóc ngắn ở tiệm làm tóc.",
+    "learned": false
+  },
+  {
+    "word": "クリーニング",
+    "phonetic": "くりーにんぐ (kurīningu)",
+    "meaning": "Giặt khô, giặt ủi",
+    "example": "スーツをクリーニングに出しました。",
+    "example_vi": "Tôi đã mang bộ vest đi giặt khô.",
+    "learned": false
+  },
+  {
+    "word": "修理",
+    "phonetic": "しゅうり (shūri)",
+    "meaning": "Sửa chữa",
+    "example": "壊れた自転車を修理に出しました。",
+    "example_vi": "Tôi đã mang chiếc xe đạp hỏng đi sửa.",
+    "learned": false
+  },
+  {
+    "word": "故障",
+    "phonetic": "こしょう (koshō)",
+    "meaning": "Hỏng hóc",
+    "example": "エアコンが故障して動きません。",
+    "example_vi": "Máy điều hòa bị hỏng không chạy nữa.",
+    "learned": false
+  },
+  {
+    "word": "壊れる",
+    "phonetic": "こわれる (kowareru)",
+    "meaning": "Bị vỡ, bị hỏng",
+    "example": "古い時計がついに壊れてしまいました。",
+    "example_vi": "Chiếc đồng hồ cũ cuối cùng đã hỏng mất rồi.",
+    "learned": false
+  },
+  {
+    "word": "貯金",
+    "phonetic": "ちょきん (chokin)",
+    "meaning": "Tiết kiệm tiền",
+    "example": "毎月少しずつ貯金しています。",
+    "example_vi": "Mỗi tháng tôi tiết kiệm một ít tiền.",
+    "learned": false
+  },
+  {
+    "word": "節約",
+    "phonetic": "せつやく (setsuyaku)",
+    "meaning": "Tiết kiệm (chi tiêu)",
+    "example": "外食を減らして食費を節約します。",
+    "example_vi": "Tôi giảm ăn ngoài để tiết kiệm tiền ăn.",
+    "learned": false
+  },
+  {
+    "word": "無駄",
+    "phonetic": "むだ (muda)",
+    "meaning": "Lãng phí",
+    "example": "電気の無駄遣いをしないようにします。",
+    "example_vi": "Tôi cố gắng không sử dụng điện lãng phí.",
+    "learned": false
+  },
+  {
+    "word": "便利",
+    "phonetic": "べんり (benri)",
+    "meaning": "Tiện lợi",
+    "example": "駅のそばに住むと生活がとても便利です。",
+    "example_vi": "Sống gần nhà ga thì sinh hoạt rất tiện lợi.",
+    "learned": false
+  },
+  {
+    "word": "不便",
+    "phonetic": "ふべん (fuben)",
+    "meaning": "Bất tiện",
+    "example": "近くにスーパーがなくて少し不便です。",
+    "example_vi": "Không có siêu thị gần nhà nên hơi bất tiện.",
+    "learned": false
+  },
+  {
+    "word": "丁寧",
+    "phonetic": "ていねい (teinei)",
+    "meaning": "Cẩn thận, lịch sự",
+    "example": "店員さんがとても丁寧に説明してくれました。",
+    "example_vi": "Nhân viên cửa hàng đã giải thích rất tận tình.",
+    "learned": false
+  },
+  {
+    "word": "親切",
+    "phonetic": "しんせつ (shinsetsu)",
+    "meaning": "Tử tế, thân thiện",
+    "example": "近所の人はみんな親切です。",
+    "example_vi": "Hàng xóm xung quanh ai cũng tốt bụng.",
+    "learned": false
+  },
+  {
+    "word": "普通",
+    "phonetic": "ふつう (futsū)",
+    "meaning": "Bình thường",
+    "example": "平日は普通に七時に起きます。",
+    "example_vi": "Ngày thường tôi vẫn dậy lúc 7 giờ như bình thường.",
+    "learned": false
+  },
+  {
+    "word": "特別",
+    "phonetic": "とくべつ (tokubetsu)",
+    "meaning": "Đặc biệt",
+    "example": "誕生日に特別なレストランへ行きました。",
+    "example_vi": "Ngày sinh nhật tôi đã đến một nhà hàng đặc biệt.",
+    "learned": false
+  },
+  {
+    "word": "必要",
+    "phonetic": "ひつよう (hitsuyō)",
+    "meaning": "Cần thiết",
+    "example": "手続きに印鑑が必要です。",
+    "example_vi": "Cần có con dấu để làm thủ tục.",
+    "learned": false
+  },
+  {
+    "word": "十分",
+    "phonetic": "じゅうぶん (jūbun)",
+    "meaning": "Đầy đủ, đủ",
+    "example": "時間はまだ十分にあります。",
+    "example_vi": "Thời gian vẫn còn rất dư dả.",
+    "learned": false
+  },
+  {
+    "word": "足りる",
+    "phonetic": "たりる (tariru)",
+    "meaning": "Đủ (số lượng, tiền)",
+    "example": "財布の中のお金は足りますか。",
+    "example_vi": "Tiền trong ví có đủ không?",
+    "learned": false
+  },
+  {
+    "word": "約束",
+    "phonetic": "やくそく (yakusoku)",
+    "meaning": "Cuộc hẹn, lời hứa",
+    "example": "友達と映画を見る約束があります。",
+    "example_vi": "Tôi có hẹn đi xem phim với bạn.",
+    "learned": false
+  },
+  {
+    "word": "連絡",
+    "phonetic": "れんらく (renraku)",
+    "meaning": "Liên lạc",
+    "example": "着いたらすぐ連絡してください。",
+    "example_vi": "Khi nào đến nơi hãy liên lạc ngay nhé.",
+    "learned": false
+  },
+  {
+    "word": "返事",
+    "phonetic": "へんじ (henji)",
+    "meaning": "Hồi âm, trả lời",
+    "example": "メールの返事をすぐに書きました。",
+    "example_vi": "Tôi đã viết email trả lời ngay lập tức.",
+    "learned": false
+  },
+  {
+    "word": "相談",
+    "phonetic": "そうだん (sōdan)",
+    "meaning": "Bàn bạc, tâm sự",
+    "example": "困ったときは家族に相談します。",
+    "example_vi": "Lúc khó khăn tôi thường bàn bạc với gia đình.",
+    "learned": false
+  },
+  {
+    "word": "紹介",
+    "phonetic": "しょうかい (shōkai)",
+    "meaning": "Giới thiệu",
+    "example": "友達に美味しい店を紹介してもらいました。",
+    "example_vi": "Tôi được bạn giới thiệu cho một quán ăn ngon.",
+    "learned": false
+  },
+  {
+    "word": "招待",
+    "phonetic": "しょうたい (shōtai)",
+    "meaning": "Mời (đến nhà, tiệc)",
+    "example": "誕生パーティーに友達を招待しました。",
+    "example_vi": "Tôi đã mời bạn bè đến tiệc sinh nhật.",
+    "learned": false
+  },
+  {
+    "word": "お祝い",
+    "phonetic": "おいわい (oiwai)",
+    "meaning": "Chúc mừng, quà mừng",
+    "example": "結婚のお祝いに花を贈りました。",
+    "example_vi": "Tôi đã tặng hoa chúc mừng đám cưới.",
+    "learned": false
+  },
+  {
+    "word": "お見舞い",
+    "phonetic": "おみまい (omimai)",
+    "meaning": "Thăm bệnh",
+    "example": "入院した友達のお見舞いに行きました。",
+    "example_vi": "Tôi đã đi thăm người bạn đang nhập viện.",
+    "learned": false
+  },
+  {
+    "word": "挨拶",
+    "phonetic": "あいさつ (aisatsu)",
+    "meaning": "Chào hỏi",
+    "example": "朝は近所の人に元気に挨拶します。",
+    "example_vi": "Buổi sáng tôi chào hỏi hàng xóm thật tươi tỉnh.",
+    "learned": false
+  },
+  {
+    "word": "お礼",
+    "phonetic": "おれい (orei)",
+    "meaning": "Lời cảm ơn, quà cảm ơn",
+    "example": "手伝ってくれたお礼にお菓子を渡しました。",
+    "example_vi": "Tôi đã tặng bánh kẹo để cảm ơn sự giúp đỡ.",
+    "learned": false
+  },
+  {
+    "word": "謝る",
+    "phonetic": "あやまる (ayamaru)",
+    "meaning": "Xin lỗi",
+    "example": "遅刻したのでみんなに謝りました。",
+    "example_vi": "Vì đến muộn nên tôi đã xin lỗi mọi người.",
+    "learned": false
+  },
+  {
+    "word": "褒める",
+    "phonetic": "ほめる (homeru)",
+    "meaning": "Khen ngợi",
+    "example": "作った料理を家族に褒められました。",
+    "example_vi": "Món ăn tôi nấu được gia đình khen ngợi.",
+    "learned": false
+  },
+  {
+    "word": "叱る",
+    "phonetic": "しかる (shikaru)",
+    "meaning": "Mắng, trách",
+    "example": "母は弟のいたずらを叱りました。",
+    "example_vi": "Mẹ mắng em trai vì trò nghịch ngợm.",
+    "learned": false
+  },
+  {
+    "word": "喜ぶ",
+    "phonetic": "よろこぶ (yorokobu)",
+    "meaning": "Vui mừng",
+    "example": "プレゼントを見てとても喜びました。",
+    "example_vi": "Nhìn thấy món quà cô ấy rất vui mừng.",
+    "learned": false
+  },
+  {
+    "word": "怒る",
+    "phonetic": "おこる (okoru)",
+    "meaning": "Tức giận",
+    "example": "約束を破られて少し怒りました。",
+    "example_vi": "Bị thất hứa nên tôi hơi tức giận.",
+    "learned": false
+  },
+  {
+    "word": "悲しい",
+    "phonetic": "かなしい (kanashii)",
+    "meaning": "Buồn bã",
+    "example": "悲しい映画を見て泣いてしまいました。",
+    "example_vi": "Xem bộ phim buồn nên tôi đã bật khóc.",
+    "learned": false
+  },
+  {
+    "word": "寂しい",
+    "phonetic": "さびしい (sabishii)",
+    "meaning": "Cô đơn",
+    "example": "一人暮らしは最初少し寂しかったです。",
+    "example_vi": "Sống một mình ban đầu có chút cô đơn.",
+    "learned": false
+  },
+  {
+    "word": "恥ずかしい",
+    "phonetic": "はずかしい (hazukashii)",
+    "meaning": "Xấu hổ, ngại ngùng",
+    "example": "人前で失敗して恥ずかしかったです。",
+    "example_vi": "Bị vấp lỗi trước đám đông nên tôi rất ngại.",
+    "learned": false
+  },
+  {
+    "word": "安心",
+    "phonetic": "あんしん (anshin)",
+    "meaning": "Yên tâm",
+    "example": "無事の連絡を聞いて安心しました。",
+    "example_vi": "Nghe tin bình an tôi thấy nhẹ nhõm hẳn.",
+    "learned": false
+  },
+  {
+    "word": "心配",
+    "phonetic": "しんぱい (shinpai)",
+    "meaning": "Lo lắng",
+    "example": "帰りが遅いので母が心配しています。",
+    "example_vi": "Về muộn nên mẹ đang lo lắng.",
+    "learned": false
+  },
+  {
+    "word": "驚く",
+    "phonetic": "おどろく (odoroku)",
+    "meaning": "Ngạc nhiên, bất ngờ",
+    "example": "突然の知らせにとても驚きました。",
+    "example_vi": "Tôi rất bất ngờ trước thông báo đột ngột.",
+    "learned": false
+  },
+  {
+    "word": "楽しむ",
+    "phonetic": "たのしむ (tanoshimu)",
+    "meaning": "Tận hưởng",
+    "example": "週末は趣味の読書を楽しみます。",
+    "example_vi": "Cuối tuần tôi tận hưởng thú vui đọc sách.",
+    "learned": false
+  },
+  {
+    "word": "趣味",
+    "phonetic": "しゅみ (shumi)",
+    "meaning": "Sở thích",
+    "example": "私の趣味は料理と写真です。",
+    "example_vi": "Sở thích của tôi là nấu ăn và chụp ảnh.",
+    "learned": false
+  },
+  {
+    "word": "読書",
+    "phonetic": "どくしょ (dokusho)",
+    "meaning": "Đọc sách",
+    "example": "寝る前に三十分ほど読書をします。",
+    "example_vi": "Trước khi ngủ tôi đọc sách khoảng 30 phút.",
+    "learned": false
+  },
+  {
+    "word": "音楽",
+    "phonetic": "おんがく (ongaku)",
+    "meaning": "Âm nhạc",
+    "example": "料理をしながら好きな音楽を聴きます。",
+    "example_vi": "Tôi nghe bản nhạc yêu thích trong lúc nấu ăn.",
+    "learned": false
+  },
+  {
+    "word": "映画",
+    "phonetic": "えいが (eiga)",
+    "meaning": "Phim ảnh",
+    "example": "週末に映画館で新作を見ました。",
+    "example_vi": "Cuối tuần tôi đã xem phim mới ở rạp.",
+    "learned": false
+  },
+  {
+    "word": "祭り",
+    "phonetic": "まつり (matsuri)",
+    "meaning": "Lễ hội",
+    "example": "夏祭りで花火と屋台を楽しみました。",
+    "example_vi": "Tôi đã tận hưởng pháo hoa và gian hàng ở lễ hội mùa hè.",
+    "learned": false
+  },
+  {
+    "word": "季節感",
+    "phonetic": "きせつかん (kisetsukan)",
+    "meaning": "Cảm giác theo mùa",
+    "example": "日本料理は季節感を大切にします。",
+    "example_vi": "Ẩm thực Nhật Bản rất coi trọng hương vị theo mùa.",
+    "learned": false
+  },
+  {
+    "word": "近所",
+    "phonetic": "きんじょ (kinjo)",
+    "meaning": "Hàng xóm, vùng lân cận",
+    "example": "近所のパン屋はいつも行列ができます。",
+    "example_vi": "Tiệm bánh mì gần nhà lúc nào cũng có hàng dài người xếp hàng.",
+    "learned": false
+  },
+  {
+    "word": "家族",
+    "phonetic": "かぞく (kazoku)",
+    "meaning": "Gia đình",
+    "example": "お正月は家族全員で集まります。",
+    "example_vi": "Dịp năm mới cả gia đình quây quần bên nhau.",
+    "learned": false
+  },
+  {
+    "word": "両親",
+    "phonetic": "りょうしん (ryōshin)",
+    "meaning": "Bố mẹ",
+    "example": "週末に両親へ電話をかけます。",
+    "example_vi": "Cuối tuần tôi gọi điện thoại cho bố mẹ.",
+    "learned": false
+  },
+  {
+    "word": "兄弟",
+    "phonetic": "きょうだい (kyōdai)",
+    "meaning": "Anh chị em",
+    "example": "私は三人兄弟の真ん中です。",
+    "example_vi": "Tôi là con giữa trong gia đình có ba anh chị em.",
+    "learned": false
+  },
+  {
+    "word": "結婚",
+    "phonetic": "けっこん (kekkon)",
+    "meaning": "Kết hôn",
+    "example": "来年春に結婚することになりました。",
+    "example_vi": "Chúng tôi dự định kết hôn vào mùa xuân năm sau.",
+    "learned": false
+  },
+  {
+    "word": "誕生日",
+    "phonetic": "たんじょうび (tanjōbi)",
+    "meaning": "Sinh nhật",
+    "example": "友達の誕生日にケーキを焼きました。",
+    "example_vi": "Tôi đã nướng bánh nhân dịp sinh nhật bạn.",
+    "learned": false
+  },
+  {
+    "word": "幸せ",
+    "phonetic": "しあわせ (shiawase)",
+    "meaning": "Hạnh phúc",
+    "example": "美味しいものを食べるときが一番幸せです。",
+    "example_vi": "Lúc được ăn đồ ngon là lúc hạnh phúc nhất.",
+    "learned": false
+  }
+]
