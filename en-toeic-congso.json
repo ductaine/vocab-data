@@ -1,0 +1,110 @@
+[
+  {
+    "word": "Deadline",
+    "phonetic": "/ˈded.laɪn/",
+    "meaning": "Hạn chót hoàn thành",
+    "example": "Please submit the report before Friday's deadline.",
+    "example_vi": "Vui lòng nộp báo cáo trước hạn chót thứ Sáu.",
+    "topic": "Công sở",
+    "learned": false
+  },
+  {
+    "word": "Collaborate",
+    "phonetic": "/kəˈlæb.ə.reɪt/",
+    "meaning": "Cộng tác, phối hợp",
+    "example": "Our teams collaborate closely on every launch.",
+    "example_vi": "Các nhóm của chúng tôi phối hợp chặt chẽ trong mỗi lần ra mắt.",
+    "topic": "Công sở",
+    "learned": false
+  },
+  {
+    "word": "Agenda",
+    "phonetic": "/əˈdʒen.də/",
+    "meaning": "Chương trình cuộc họp",
+    "example": "I sent the meeting agenda to everyone.",
+    "example_vi": "Tôi đã gửi chương trình cuộc họp cho mọi người.",
+    "topic": "Công sở",
+    "learned": false
+  },
+  {
+    "word": "Prioritize",
+    "phonetic": "/praɪˈɒr.ə.taɪz/",
+    "meaning": "Ưu tiên giải quyết trước",
+    "example": "We must prioritize urgent client requests.",
+    "example_vi": "Chúng ta phải ưu tiên các yêu cầu khẩn cấp từ khách hàng.",
+    "topic": "Công sở",
+    "learned": false
+  },
+  {
+    "word": "Feedback",
+    "phonetic": "/ˈfiːd.bæk/",
+    "meaning": "Phản hồi, góp ý",
+    "example": "Thank you for your helpful feedback today.",
+    "example_vi": "Cảm ơn góp ý hữu ích của bạn hôm nay.",
+    "topic": "Công sở",
+    "learned": false
+  },
+  {
+    "word": "Milestone",
+    "phonetic": "/ˈmaɪl.stəʊn/",
+    "meaning": "Cột mốc quan trọng",
+    "example": "Reaching ten thousand users is a big milestone.",
+    "example_vi": "Đạt mười nghìn người dùng là một cột mốc lớn.",
+    "topic": "Công sở",
+    "learned": false
+  },
+  {
+    "word": "Proposal",
+    "phonetic": "/prəˈpəʊ.zəl/",
+    "meaning": "Đề xuất, bản kế hoạch",
+    "example": "The manager approved our budget proposal.",
+    "example_vi": "Quản lý đã phê duyệt đề xuất ngân sách của chúng tôi.",
+    "topic": "Công sở",
+    "learned": false
+  },
+  {
+    "word": "Schedule",
+    "phonetic": "/ˈskedʒ.uːl/",
+    "meaning": "Lịch trình, sắp xếp lịch",
+    "example": "Let's check the schedule for next week.",
+    "example_vi": "Hãy kiểm tra lịch trình cho tuần tới nhé.",
+    "topic": "Công sở",
+    "learned": false
+  },
+  {
+    "word": "Negotiate",
+    "phonetic": "/nɪˈɡəʊ.ʃi.eɪt/",
+    "meaning": "Đàm phán, thương lượng",
+    "example": "They will negotiate the new contract tomorrow.",
+    "example_vi": "Họ sẽ đàm phán hợp đồng mới vào ngày mai.",
+    "topic": "Công sở",
+    "learned": false
+  },
+  {
+    "word": "Delegate",
+    "phonetic": "/ˈdel.ɪ.ɡeɪt/",
+    "meaning": "Ủy quyền, giao việc",
+    "example": "Good leaders know how to delegate tasks.",
+    "example_vi": "Lãnh đạo giỏi biết cách phân công công việc.",
+    "topic": "Công sở",
+    "learned": false
+  },
+  {
+    "word": "Invoice",
+    "phonetic": "/ˈɪn.vɔɪs/",
+    "meaning": "Hóa đơn thanh toán",
+    "example": "Please pay the invoice within seven days.",
+    "example_vi": "Vui lòng thanh toán hóa đơn trong vòng bảy ngày.",
+    "topic": "Công sở",
+    "learned": false
+  },
+  {
+    "word": "Quarterly",
+    "phonetic": "/ˈkwɔː.tə.li/",
+    "meaning": "Hằng quý (3 tháng/lần)",
+    "example": "We review sales at the quarterly meeting.",
+    "example_vi": "Chúng tôi tổng kết doanh số tại cuộc họp hằng quý.",
+    "topic": "Công sở",
+    "learned": false
+  }
+]

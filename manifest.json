@@ -1,0 +1,39 @@
+{
+  "version": "2.0.0",
+  "updatedAt": "2026-12-18",
+  "packs": [
+    {
+      "id": "en-toeic-congso",
+      "name": "TOEIC 600+ — Công sở",
+      "language": "en",
+      "system": "TOEIC",
+      "level": "600+",
+      "domain": "Công sở",
+      "wordCount": 12,
+      "description": "Từ vựng tiếng Anh văn phòng, họp hành, báo cáo và phối hợp nhóm chuẩn TOEIC 600+.",
+      "file": "en-toeic-congso.json"
+    },
+    {
+      "id": "zh-hsk1-doisong",
+      "name": "HSK 1 — Đời sống hằng ngày",
+      "language": "zh",
+      "system": "HSK",
+      "level": "HSK 1",
+      "domain": "Đời sống",
+      "wordCount": 12,
+      "description": "Từ vựng tiếng Trung giao tiếp cơ bản HSK 1 dùng hằng ngày kèm Pinyin và câu ví dụ song ngữ.",
+      "file": "zh-hsk1-doisong.json"
+    },
+    {
+      "id": "ja-n5-dulich",
+      "name": "JLPT N5 — Du lịch Nhật Bản",
+      "language": "ja",
+      "system": "JLPT",
+      "level": "N5",
+      "domain": "Du lịch",
+      "wordCount": 12,
+      "description": "Từ vựng tiếng Nhật N5 thiết yếu khi đi sân bay, đặt phòng, đi tàu và tham quan tại Nhật.",
+      "file": "ja-n5-dulich.json"
+    }
+  ]
+}

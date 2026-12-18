@@ -1,0 +1,110 @@
+[
+  {
+    "word": "空港",
+    "phonetic": "くうこう (kūkō)",
+    "meaning": "Sân bay",
+    "example": "電車で空港まで行きます。",
+    "example_vi": "Tôi đi tàu điện tới sân bay.",
+    "topic": "Du lịch",
+    "learned": false
+  },
+  {
+    "word": "切符",
+    "phonetic": "きっぷ (kippu)",
+    "meaning": "Vé (tàu, xe)",
+    "example": "駅で新幹線の切符を買います。",
+    "example_vi": "Tôi mua vé tàu Shinkansen ở nhà ga.",
+    "topic": "Du lịch",
+    "learned": false
+  },
+  {
+    "word": "予約",
+    "phonetic": "よやく (yoyaku)",
+    "meaning": "Đặt trước (phòng, bàn)",
+    "example": "京都のホテルを予約しました。",
+    "example_vi": "Tôi đã đặt trước khách sạn ở Kyoto.",
+    "topic": "Du lịch",
+    "learned": false
+  },
+  {
+    "word": "地図",
+    "phonetic": "ちず (chizu)",
+    "meaning": "Bản đồ",
+    "example": "スマホで地図を見ながら歩きます。",
+    "example_vi": "Tôi vừa xem bản đồ trên điện thoại vừa đi bộ.",
+    "topic": "Du lịch",
+    "learned": false
+  },
+  {
+    "word": "お土産",
+    "phonetic": "おみやげ (omiyage)",
+    "meaning": "Quà lưu niệm, đặc sản",
+    "example": "家族にお土産を買いました。",
+    "example_vi": "Tôi đã mua quà lưu niệm cho gia đình.",
+    "topic": "Du lịch",
+    "learned": false
+  },
+  {
+    "word": "駅",
+    "phonetic": "えき (eki)",
+    "meaning": "Nhà ga",
+    "example": "このホテルは駅から近いです。",
+    "example_vi": "Khách sạn này ở gần nhà ga.",
+    "topic": "Du lịch",
+    "learned": false
+  },
+  {
+    "word": "荷物",
+    "phonetic": "にもつ (nimotsu)",
+    "meaning": "Hành lý",
+    "example": "フロントに荷物を預けます。",
+    "example_vi": "Tôi gửi hành lý ở quầy lễ tân.",
+    "topic": "Du lịch",
+    "learned": false
+  },
+  {
+    "word": "写真",
+    "phonetic": "しゃしん (shashin)",
+    "meaning": "Ảnh chụp",
+    "example": "ここで写真を撮ってもいいですか。",
+    "example_vi": "Tôi chụp ảnh ở đây có được không?",
+    "topic": "Du lịch",
+    "learned": false
+  },
+  {
+    "word": "旅行",
+    "phonetic": "りょこう (ryokō)",
+    "meaning": "Chuyến du lịch",
+    "example": "来月日本へ旅行します。",
+    "example_vi": "Tháng sau tôi sẽ đi du lịch Nhật Bản.",
+    "topic": "Du lịch",
+    "learned": false
+  },
+  {
+    "word": "入口",
+    "phonetic": "いりぐち (iriguchi)",
+    "meaning": "Lối vào",
+    "example": "公園の入口で待ちましょう。",
+    "example_vi": "Hãy đợi nhau ở lối vào công viên nhé.",
+    "topic": "Du lịch",
+    "learned": false
+  },
+  {
+    "word": "出口",
+    "phonetic": "でぐち (deguchi)",
+    "meaning": "Lối ra",
+    "example": "東の出口から出てください。",
+    "example_vi": "Xin hãy đi ra từ lối ra phía Đông.",
+    "topic": "Du lịch",
+    "learned": false
+  },
+  {
+    "word": "温泉",
+    "phonetic": "おんせん (onsen)",
+    "meaning": "Suối nước nóng",
+    "example": "寒い日に温泉に入りたいです。",
+    "example_vi": "Ngày lạnh tôi muốn ngâm mình ở suối nước nóng.",
+    "topic": "Du lịch",
+    "learned": false
+  }
+]

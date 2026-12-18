@@ -1,0 +1,110 @@
+[
+  {
+    "word": "习惯",
+    "phonetic": "xíguàn",
+    "meaning": "Thói quen; quen với",
+    "example": "我习惯每天早上喝咖啡。",
+    "example_vi": "Tôi có thói quen uống cà phê mỗi sáng.",
+    "topic": "Đời sống",
+    "learned": false
+  },
+  {
+    "word": "天气",
+    "phonetic": "tiānqì",
+    "meaning": "Thời tiết",
+    "example": "今天的天气非常舒服。",
+    "example_vi": "Thời tiết hôm nay vô cùng dễ chịu.",
+    "topic": "Đời sống",
+    "learned": false
+  },
+  {
+    "word": "高兴",
+    "phonetic": "gāoxìng",
+    "meaning": "Vui vẻ, phấn khởi",
+    "example": "认识你我真的很高兴。",
+    "example_vi": "Quen biết bạn tôi thực sự rất vui.",
+    "topic": "Đời sống",
+    "learned": false
+  },
+  {
+    "word": "朋友",
+    "phonetic": "péngyou",
+    "meaning": "Bạn bè",
+    "example": "周末我和朋友去看电影。",
+    "example_vi": "Cuối tuần tôi đi xem phim cùng bạn bè.",
+    "topic": "Đời sống",
+    "learned": false
+  },
+  {
+    "word": "喜欢",
+    "phonetic": "xǐhuan",
+    "meaning": "Thích, yêu thích",
+    "example": "我很喜欢在雨天听音乐。",
+    "example_vi": "Tôi rất thích nghe nhạc vào ngày mưa.",
+    "topic": "Đời sống",
+    "learned": false
+  },
+  {
+    "word": "时间",
+    "phonetic": "shíjiān",
+    "meaning": "Thời gian",
+    "example": "你今天晚上有时间吗？",
+    "example_vi": "Tối nay bạn có thời gian không?",
+    "topic": "Đời sống",
+    "learned": false
+  },
+  {
+    "word": "休息",
+    "phonetic": "xiūxi",
+    "meaning": "Nghỉ ngơi",
+    "example": "累了就先休息一会儿吧。",
+    "example_vi": "Mệt rồi thì nghỉ ngơi một lát đã nhé.",
+    "topic": "Đời sống",
+    "learned": false
+  },
+  {
+    "word": "方便",
+    "phonetic": "fāngbiàn",
+    "meaning": "Thuận tiện, tiện lợi",
+    "example": "这里坐地铁非常方便。",
+    "example_vi": "Ở đây đi tàu điện ngầm rất tiện lợi.",
+    "topic": "Đời sống",
+    "learned": false
+  },
+  {
+    "word": "准备",
+    "phonetic": "zhǔnbèi",
+    "meaning": "Chuẩn bị",
+    "example": "妈妈正在准备晚饭。",
+    "example_vi": "Mẹ đang chuẩn bị bữa tối.",
+    "topic": "Đời sống",
+    "learned": false
+  },
+  {
+    "word": "帮助",
+    "phonetic": "bāngzhù",
+    "meaning": "Giúp đỡ",
+    "example": "非常感谢你的帮助。",
+    "example_vi": "Vô cùng cảm ơn sự giúp đỡ của bạn.",
+    "topic": "Đời sống",
+    "learned": false
+  },
+  {
+    "word": "身体",
+    "phonetic": "shēntǐ",
+    "meaning": "Sức khỏe, cơ thể",
+    "example": "多运动对身体很有好处。",
+    "example_vi": "Vận động nhiều rất tốt cho sức khỏe.",
+    "topic": "Đời sống",
+    "learned": false
+  },
+  {
+    "word": "回家",
+    "phonetic": "huíjiā",
+    "meaning": "Về nhà",
+    "example": "我每天六点半回家。",
+    "example_vi": "Mỗi ngày tôi về nhà lúc sáu giờ rưỡi.",
+    "topic": "Đời sống",
+    "learned": false
+  }
+]
